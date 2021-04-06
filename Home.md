@@ -1,3 +1,3 @@
-The VSCP wiki is [here](http://www.vscp.org/wiki). 
+The VSCP wiki is temporarily removed.
 
 
