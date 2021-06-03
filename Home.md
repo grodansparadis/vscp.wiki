@@ -1,7 +1,7 @@
 # The VSCP wiki
 
-[[Development]]
-[[Hardware]]
+ - [[Development]]
+ - [[Hardware]]
 
 
 
