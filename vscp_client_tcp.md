@@ -28,14 +28,21 @@ The configuration has the following format
 
 ```json
 {
-    "host": "remote host name on form tcp://127.0.0.1:9598 or stcp://127.0.0.1:9598 (secure),
+    "host": "remote host name on form tcp://127.0.0.1:9598 or stcp://127.0.0.1:9598 (secure)",
     "user": "Username to use to login to the remote server",
     "password": "Password to use to login to the remote host",
     "bpoll": "Set to true to use manual polling",
-    "connection-timeout": 1,
-    "response-timeout": 10,
+    "connection-timeout": 10,
+    "response-timeout": 2000,
     "selected-interface": "FF:EE:DD:CC:BB:AA:99:88:77:66:55:44:33:22:11:00",
     "tls" : {
+        "btls": false,
+        "bverifypeer": flase,
+        "cafile": "CA file",
+        "capath": "Path to CA",
+        "certfile": "cert file",
+        "kefile": "key file",
+        "pwleyfile": "Password key file"
     }
 }
 ```
