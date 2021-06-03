@@ -7,3 +7,36 @@ VSCP over tcp/ip (VSCP link protocol).
 ## Files
  - Header file: [vscp_clinet_tcp.h](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_tcp.h)
  - Implementation file: [vscp_clinet_tcp.cpp](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_tcp.cpp)
+
+## Sample code
+You can find a simple sample [here](https://github.com/grodansparadis/vscp/tree/development/tests/vscp-client-tcp).
+
+## Configuration
+You configure the client by sending a JSON object to it with the 
+
+```c++
+bool initFromJson(const std::string& config)
+```
+
+call. You can also fetch current configuration data with
+
+```c++
+std::string getConfigAsJson(void)
+```
+
+The configuration has the following format
+
+```json
+{
+    "host": "remote host name on form tcp://127.0.0.1:9598 or stcp://127.0.0.1:9598 (secure),
+    "user": "Username to use to login to the remote server",
+    "password": "Password to use to login to the remote host",
+    "bpoll": "Set to true to use manual polling",
+    "connection-timeout": 1,
+    "response-timeout": 10,
+    "selected-interface": "FF:EE:DD:CC:BB:AA:99:88:77:66:55:44:33:22:11:00",
+    "tls" : {
+    }
+}
+```
+
