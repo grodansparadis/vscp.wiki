@@ -7,8 +7,9 @@ The client classes is a common C++ interface to VSCP over different transport me
   - [[vscp_client_tcp]] - VSCP over tcp/ip (VSCP link protocol)
   - [[vscp_client_mqtt]] - VSCP over MQTT.
 
-## Methods
+## Common methods
 
+[[vscp client common methods]]
 ### int connect(void)
 
 Connect to remote server
