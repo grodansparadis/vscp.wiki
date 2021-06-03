@@ -167,7 +167,7 @@ Set configuration from JSON.
 ```c++ 
 connType getType(void)
 ```
-Get connection type. The connetion types are define in the vscp_client_base.h header file as
+Get connection type. The connection types are defined in the [vscp_client_base.h](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_base.h) header file as
 
 ```h
 enum class connType {
@@ -188,6 +188,25 @@ enum class connType {
         RAWMQTT
     };
 ```
+
+_check the header for the latest version_.
+
+#### vscp-client class types
+ - **NONE** - Undefined
+ - **LOCAL** - No connection, can handle files, logs etc 
+ - **TCPIP** - VSCP tcp/ip link protocol.
+ - **CANAL** - The CANAL protocol. This is the same as a VSCP level I driver.
+ - **SOCKETCAN** - VSCP events sent ovr socketcan.
+ - **WS1** - VSCP websocket ws1 protocol.
+ - **WS2** - VSCP websocket ws2 protocol.
+ - **MQTT** - VSCP over MQTT.
+ - **UDP** - VSCP over UDP.
+ - **MULTICAST** - VSCP multicast protocol.
+ - **REST** - VSCP REST interface.
+ - **RS232** - VSCP over serial link.
+ - **RS485** - VSCP over multidrop serial link.
+ - **RAWCAN** - Handle standard CAN and CANFD.
+ - **RAWMQTT** - Handle standard MQTT. 
 
 ---
 
