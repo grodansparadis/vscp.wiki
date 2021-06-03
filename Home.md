@@ -1,3 +1,6 @@
-The VSCP wiki is temporarily removed.
+# The VSCP wiki
+
+[[test]]
+
 
 
