@@ -1,6 +1,6 @@
 # vscp_client_mqtt
 
-VSCP over MATT.
+VSCP over MQTT.
 
 ## Files
  - Header file: [vscp_clinet_tcp.h](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_mqtt.h)
