@@ -1,0 +1,1 @@
+# VSCP C++ Client classes
