@@ -43,6 +43,16 @@ The configuration has the following format
         "certfile": "cert file",
         "kefile": "key file",
         "pwleyfile": "Password key file"
+    },
+    "filter": {
+        "priority-filter": 0,
+        "priority-mask": 0,
+        "class-filter": 0,
+        "class-mask": 0,
+        "type-filter": 0,
+        "type-mask": 0,
+        "guid-filter": "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00",
+        "guid-mask": "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00"
     }
 }
 ```
