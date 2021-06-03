@@ -167,7 +167,27 @@ Set configuration from JSON.
 ```c++ 
 connType getType(void)
 ```
-Get connection type.
+Get connection type. The connetion types are define in the vscp_client_base.h header file as
+
+```h
+enum class connType {
+        NONE=0, 
+        LOCAL, 
+        TCPIP, 
+        CANAL, 
+        SOCKETCAN, 
+        WS1, 
+        WS2, 
+        MQTT, 
+        UDP, 
+        MULTICAST, 
+        REST, 
+        RS232, 
+        RS485, 
+        RAWCAN, 
+        RAWMQTT
+    };
+```
 
 ---
 
