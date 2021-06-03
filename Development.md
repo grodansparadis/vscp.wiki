@@ -1,4 +1,4 @@
 # VSCP Development
 
-[[Helper lib]]
-[[C++ Client classes]]
+ - [[Helper lib]]
+ - [[C++ Client classes]]
