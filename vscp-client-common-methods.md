@@ -8,11 +8,14 @@
 
 The following methods are common to all VSCP client objects/classes.
 
-```c
+---
+
+```c++
 int connect(void)
 ```
-
 Connect to remote server
+
+---
 
 ### int disconnect(void)
 
