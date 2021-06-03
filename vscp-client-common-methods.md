@@ -1,15 +1,16 @@
 # VSCP client base class
 
 ## Files
-
-  - [[vscp_client_tcp]] - VSCP over tcp/ip (VSCP link protocol)
-  - [[vscp_client_mqtt]] - VSCP over MQTT.
+ - Header file: [vscp_clinet_base.h](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_base.h)
+ - Implementation file: [vscp_clinet_base.cpp](https://github.com/grodansparadis/vscp/blob/development/src/vscp/common/vscp_client_base.cpp)
 
 ## Common methods
 
 The following methods are common to all VSCP client objects/classes.
 
-### int connect(void)
+```c
+int connect(void)
+```
 
 Connect to remote server
 
