@@ -1,5 +1,7 @@
 # VSCP C++ Client classes
 
+[[C++ Client classes]]
+
 The client classes is a common C++ interface to VSCP over different transport mediums.
 
 ## Files
