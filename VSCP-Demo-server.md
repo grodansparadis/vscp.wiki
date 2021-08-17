@@ -84,7 +84,9 @@ is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) 
 So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
 
 
-
+| Node/Server | GUID | Sensor index | Description |
+| =========== | :====: | :=====: | ====================== |
+| Raspberry pi 4 | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 |  - | VSCP Daemon running on a Raspberry Pi 3+ |
 
 
 
