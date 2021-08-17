@@ -31,7 +31,7 @@ mosquitto_sub -h demo.vscp.org -p 1883 -t vscp/#
 or use 
 
 ```
-mosquitto_sub -h demo.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/1/2/#
+mosquitto_sub -h demo.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
 ```
 
 to get the current fridge temperature in our kitchen.
@@ -85,12 +85,19 @@ So here is a list of the events and GUID's you may see on the **vscp/#** topic. 
 
 ### Pi4
 
-Currently only the [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) is forwarded to the demo. It connects to some nodes located in our kitchen that control a refrigerator and a fridge among other things.
+Currently only the [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) is forwarded to the demo. It connects to some nodes located in our kitchen that control a refrigerator and a fridge among other things. For a full description follow the pi4 link below.
 
 | Node/Server | GUID | Sensor index | Description |
 | :-----------: | :----: | :------------: | ----------- |
 | [pi4](pi4) | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 |  - | VSCP Daemon running on a Raspberry Pi 3+ |
 | can4vscp | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 |  - | CAN4VSCP CAN driver |
+| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 |  - | [Kelvin NTC10K node]() |
+| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 |  - | CAN4VSCP CAN driver |
+| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 |  - | CAN4VSCP CAN driver |
+| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 |  - | CAN4VSCP CAN driver |
+| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:05 |  - | CAN4VSCP CAN driver |
+
+
 
 
 
