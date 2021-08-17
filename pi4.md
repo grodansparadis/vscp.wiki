@@ -262,7 +262,7 @@ vscp/{{guid}}/{{class}}/{{type}}/{{nickname}}/{{data[0]}}
 
 which will be escaped with real values on publish time as below. 
 
- - {{guid}} will be replaced by the events GUID. FF:FF:FF:FF:FF:FF:FF:FE:60:A4:4C:E7:76:5A:00:01
+ - {{guid}} will be replaced by the events GUID. 
  - {{class}} will be replaced by the events class code. It is possible to use the symbolic name instead.
  - {{type}} will be replaced by the events type code. It is possible to use the symbolic name instead.
  - {{nickname}} will be replaced with the remote nodes id (nickname).
