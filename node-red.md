@@ -2,7 +2,9 @@
 
 To test VSCP with node-red you can use the VSCP demo server located at **demo.vscp.org**. This server has a MQTT broker active for public use at port 1883 which can be accessed with **user**="_vscp_" and **password**="_secret_". Also this server have websocket support on port 9001. The demo server is fully described [here](VSCP-Demo-server).
 
-## Simple example flow
+## Example flows
+
+### Display kitchen temperature
 
 ![](https://github.com/grodansparadis/vscp/blob/master/docs/images/wiki/node-red-kitchen-temp-flow.png?raw=true)
 
@@ -83,9 +85,23 @@ would give all events from the node (heartbeats for instance). Not just temperat
 
 This topic organisation is just one way to do it so don't expect all VSCP MQTT topics to be on this form. How this is setup on the demo server is described [here](VSCP-Demo-server)
 
-### Important
+#### Important
 
 In the above flow we don't care about the unit of the temperature measurement. If we look [in the specification](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str) we see that it is actually there as for all measurement events. In this case set to **1** which is degrees Celsius. [The other unit options](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6) Kelvin (=0) and Fahrenheit (=2) could also be expected here. General code should handle this and don't expect the measurement unit to be in a specific unit as in this simple example. 
+
+### Display kitchen fridge temperature
+
+The flow is the same as the one above. The only difference is the sensor in the topic whish in this case is set to
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/1/1/#
+```
+
+The full flow is
+
+```
+[{"id":"fcfc9205225da3e1","type":"mqtt in","z":"8102f2ad6305cf60","name":"Fridge temperature","topic":"vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/1/1/#","qos":"2","datatype":"json","broker":"5438645a.6577cc","nl":false,"rap":true,"rh":0,"x":170,"y":540,"wires":[["b88d9004557f918b","b764a68b8c2b279a","677ae44fd21716e0"]]},{"id":"df692dc6de983a9d","type":"ui_gauge","z":"8102f2ad6305cf60","name":"Fridge temperature","group":"ff769916b5262def","order":1,"width":"6","height":"4","gtype":"gage","title":"Fridge temperature","label":"Degrees Celsius","format":"{{value}}","min":"-40","max":"20","colors":["#00b500","#e6e600","#ca3838"],"seg1":"-15","seg2":"-10","x":670,"y":540,"wires":[]},{"id":"b88d9004557f918b","type":"debug","z":"8102f2ad6305cf60","name":"","active":false,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","statusVal":"","statusType":"auto","x":490,"y":640,"wires":[]},{"id":"b764a68b8c2b279a","type":"function","z":"8102f2ad6305cf60","name":"","func":"msg.value = msg.payload.measurement.value;\nreturn msg;","outputs":1,"noerr":0,"initialize":"","finalize":"","libs":[],"x":480,"y":540,"wires":[["df692dc6de983a9d"]]},{"id":"677ae44fd21716e0","type":"function","z":"8102f2ad6305cf60","name":"","func":"msg.payload = msg.payload.measurement.value;\nreturn msg;","outputs":1,"noerr":0,"initialize":"","finalize":"","libs":[],"x":480,"y":580,"wires":[["0970931d00cf465d"]]},{"id":"0970931d00cf465d","type":"ui_chart","z":"8102f2ad6305cf60","name":"Fridge temperature","group":"ff769916b5262def","order":5,"width":"11","height":"5","label":"Fridge Temperature","chartType":"line","legend":"false","xformat":"HH:mm","interpolate":"linear","nodata":"No data","dot":false,"ymin":"-30","ymax":"20","removeOlder":"12","removeOlderPoints":"","removeOlderUnit":"3600","cutout":0,"useOneColor":false,"useUTC":false,"colors":["#1d6faa","#aec7e8","#ff7f0e","#2ca02c","#98df8a","#d62728","#ff9896","#9467bd","#c5b0d5"],"outputs":1,"useDifferentColor":false,"x":670,"y":580,"wires":[[]]},{"id":"5438645a.6577cc","type":"mqtt-broker","name":"Local","broker":"localhost","port":"1883","clientid":"lynx","usetls":false,"compatmode":false,"protocolVersion":"4","keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","birthMsg":{},"closeTopic":"","closeQos":"0","closePayload":"","closeMsg":{},"willTopic":"","willQos":"0","willPayload":"","willMsg":{},"sessionExpiry":""},{"id":"ff769916b5262def","type":"ui_group","name":"Brattberg","tab":"a4efd49613773787","order":1,"disp":true,"width":"11","collapse":false},{"id":"a4efd49613773787","type":"ui_tab","name":"Kitchen","icon":"dashboard","disabled":false,"hidden":false}]
+```
 
 ## Tips
 
