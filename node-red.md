@@ -1,5 +1,9 @@
 # node-red
 
+To test VSCP with node-red you can use the VSCP demo server located at **demo.vscp.org**. This server has a MQTT broker active for public use at port 1883 which can be accessed with **user**="_vscp_" and **password**="_secret_". Also this server have websocket support on port 9001.
+
+  
+
 ## Tips
 
 ### Add localtime to event in flow
