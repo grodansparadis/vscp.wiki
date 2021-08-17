@@ -83,6 +83,10 @@ would give all events from the node (heartbeats for instance). Not just temperat
 
 This topic organisation is just one way to do it so don't expect all VSCP MQTT topics to be on this form. How this is setup on the demo server is described [here](VSCP-Demo-server)
 
+### Important
+
+In the above flow we don't care about the unit of the temperature measurement. If we look [in the specification](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str) we see that it is actually there as for all measurement events. In this case set to **1** which is degrees Celsius. [The other unit options](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6) Kelvin (=0) and Fahrenheit (=2) could also be expected here. General code should handle this and don't expect the measurement unit to be in a specific unit as in this simple example. 
+
 ## Tips
 
 ### Add localtime to event in flow
