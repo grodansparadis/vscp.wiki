@@ -91,7 +91,7 @@ In the above flow we don't care about the unit of the temperature measurement. I
 
 ### Display kitchen fridge temperature
 
-The flow is the same as the one above. The only difference is the sensor in the topic whish in this case is set to
+The flow is the same as the one above. The only difference is the sensor (sensorindex=1) in the topic whish in this case is set to
 
 ```
 vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/1/1/#
