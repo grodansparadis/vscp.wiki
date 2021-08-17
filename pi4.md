@@ -2,7 +2,7 @@
 
 This is a Raspberry Pi 3+ running Raspberry Pi OS (Debian Buster) with the latest VSCP daemon installed and among other things have a [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module that connects to a CAN bus that is run to our kitchen on the upper floor of our house. Here there are some nodes that control a refrigerator and a fridge.
 
-The [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module is connected to the VSCP daemon with the level I/CANAL [CAN4VSCP](https://github.com/grodansparadis/vscpl1drv-can4vscp) driver. The configuration file vscpd.json for the VSCP daemon looks like this
+The [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module is connected to the VSCP daemon with the level I/CANAL [CAN4VSCP](https://github.com/grodansparadis/vscpl1drv-can4vscp) driver. The configuration file vscpd.json for the VSCP daemon looks like this 
 
 ```json
 {
@@ -194,6 +194,83 @@ The [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs23
   }
 }
 ```
+
+The file is pretty standard. Full debugging is used. The GUID is set to 
+
+```
+25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00
+```
+
+connection is made to a local in-house Linux server.  Publishing is done in JSON format. Subscription accept all formats (json, string, xml, binary). Server events are published on topic 
+
+```
+vscp-daemon/{{guid}}/
+```
+
+which will translate to
+
+```
+vscp-daemon/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00/
+```
+
+driver info will be published to 
+
+```
+vscp-daemon/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00/drivers
+```
+
+discovery information will be published to
+
+```
+vscp-daemon/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00/discovery
+```
+
+last will is published at
+
+```
+vscp-daemon/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00/will
+```
+
+Server events (like server heartbeast and capability events) are published on topic
+
+```
+vscp-daemon/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00
+```
+
+The entry
+
+```
+"bjsonmeasurementblock": true
+```
+will add a the measurement block to json coded events if the event is a measurement.
+
+All pretty standard.
+
+There is only one driver enabled. The can4vscp level I driver. It uses the udev device /dev/vscp_serial0 which is a serial USB adapter that connects to the Frankfurt CAN4VSCP module and thru it the CAN bus.
+
+```
+"translation": 2
+```
+
+is set for the driver. This will translate received Level I measurement events to Level II measurement events to (CLASS2.MEASUREMENT_STR )[https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str]. Translation settings are described [here](https://grodansparadis.github.io/vscp/#/configuring_the_vscp_daemon?id=config-level1-driver-translation).
+
+Published events are on json form and published on the topic
+
+```
+vscp/{{guid}}/{{class}}/{{type}}/{{nickname}}/{{data[0]}}
+```
+
+which will be escaped with real values on publish time as below. 
+
+ - {{guid}} will be replaced by the events GUID. :ff:
+ - {{class}} will be replaced by the events class code. It is possible to use the symbolic name instead.
+ - {{type}} will be replaced by the events type code. It is possible to use the symbolic name instead.
+ - {{nickname}} will be replaced with the remote nodes id (nickname).
+ - {{data[0]}} will be replaced with data byte zero which for a level II measurement is the sensor index for the sensor the measurement comes from.
+
+A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/publishing_server?id=publishing-server-topic-escapes).
+
+
 
 
 
