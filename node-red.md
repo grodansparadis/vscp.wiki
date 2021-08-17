@@ -24,6 +24,64 @@ Copy to clipboard and import in node-red.
 
 Note that also need to add the user and the password (vscp/secret) to the security tab of the MQTT  control.
 
+### The topic
+
+The subscribe topic may need an explanation. It is set to
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/1/4/#
+```
+
+The 
+
+```
+25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01
+```
+
+is the GUID for the node that publish the events we are interested in. In this case 
+
+```
+25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00
+```
+
+is assigned to a CAN driver [CAN4VSCP](https://github.com/grodansparadis/vscpl1drv-can4vscp) and the **01** at the end of the GUID is one of a nodes on the bus. In this case a [Kelvin NTC10K module](https://github.com/grodansparadis/can4vscp_kelvin_ntc10k).
+
+The 
+
+```
+1040/6
+```
+
+says that we are interested only in temperature events from the node.
+
+The
+```
+1
+```
+
+is for node with nickname 1. and the
+
+```
+4
+```
+
+is for sensor 4 on this board. Changing this to
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/1040/6/#
+```
+
+would give us all temperature event from all sensors of the node.
+
+Changing it to 
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:01/#
+```
+
+would give all events from the node (heartbeats for instance). Not just temperature events.
+
+This topic organisation is just one way to do it so don't expect all VSCP MQTT topics to be on this form. How this is setup on the demo server is described [here](VSCP-Demo-server)
 
 ## Tips
 
