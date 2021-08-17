@@ -83,7 +83,7 @@ is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) 
 
 So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
 
-### (pi4)[pi4]
+### Pi4
 
 Currently only the [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) is forwarded to the demo. It connects to some nodes located in our kitchen that control a refrigerator and a fridge among other things.
 
