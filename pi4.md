@@ -186,7 +186,8 @@ The [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs23
               "prop2": "value"
             }
           }
-       }
+        }
+      }
     ],
     "level2": [
     ]
