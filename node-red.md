@@ -4,11 +4,14 @@ To test VSCP with node-red you can use the VSCP demo server located at **demo.vs
 
 ## Simple example flow
 
-![](https://github.com/grodansparadis/vscp/docs/images/log.jpg)
+![](https://github.com/grodansparadis/vscp/blob/master/docs/images/wiki/node-red-kitchen-temp-flow.png?raw=true)
+
 
 This is a simple flow that display the temperature in our kitchen. The temperature is displayed in a gauge as well as in a diagram and looks like this
 
+![](https://github.com/grodansparadis/vscp/blob/master/docs/images/wiki/node-red-kitchen-temperature-gauge.png?raw=true)
 
+![](https://github.com/grodansparadis/vscp/blob/master/docs/images/wiki/node-red-kitchen-temperature-diagram.png?raw=true)
   
 
 ## Tips
