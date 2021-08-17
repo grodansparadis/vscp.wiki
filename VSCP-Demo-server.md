@@ -85,7 +85,7 @@ So here is a list of the events and GUID's you may see on the **vscp/#** topic. 
 
 
 | Node/Server | GUID | Sensor index | Description |
-| =========== | :====: | :=====: | ====================== |
+| =========== | ==== | ============ | ====================== |
 | Raspberry pi 4 | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 |  - | VSCP Daemon running on a Raspberry Pi 3+ |
 
 
