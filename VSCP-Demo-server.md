@@ -77,7 +77,11 @@ For the demo server the [Grodans Paradis AB assigned GUID](https://grodansparadi
 25:00:00:00:00:00:00:00:00:00:00:00:Y1:Y2:XX:XX
 ```
 
-is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) for it's own use as node id's (nickname id's). The Y1:Y2 byte s are used for devices and drivers. Y1 is server specific, each server has a different value here. The Y2 byte is zero for the server itself and 1-255 for drivers. Btw you can request your own GUID series by sending a mail to [guid@vscp.org](mailto:guid@vscp.org)
+is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) for it's own use as node id's (nickname id's). The Y1:Y2 byte s are used for devices and drivers. Y1 is server specific, each server has a different value here. The Y2 byte is zero for the server itself and 1-255 for drivers. Btw you can request your own GUID series by sending a mail to [guid@vscp.org](mailto:guid@vscp.org) or use one of the [available series](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_globally_unique_identifiers).
+
+**note**: The above is the schema we use in our house. You are free to setup any schema you like in your own setup of course. There is millions of possibilities.
+
+So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
 
 
 
