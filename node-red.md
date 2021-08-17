@@ -1,6 +1,13 @@
 # node-red
 
-To test VSCP with node-red you can use the VSCP demo server located at **demo.vscp.org**. This server has a MQTT broker active for public use at port 1883 which can be accessed with **user**="_vscp_" and **password**="_secret_". Also this server have websocket support on port 9001. The demo server is fully described [here](VSCP-Demo-server)
+To test VSCP with node-red you can use the VSCP demo server located at **demo.vscp.org**. This server has a MQTT broker active for public use at port 1883 which can be accessed with **user**="_vscp_" and **password**="_secret_". Also this server have websocket support on port 9001. The demo server is fully described [here](VSCP-Demo-server).
+
+## Simple example flow
+
+![](https://github.com/grodansparadis/vscp/highenddiscover.jpg)
+
+This is a simple flow that display the temperature in our kitchen. The temperature is displayed in a gauge as well as in a diagram and looks like this
+
 
   
 
