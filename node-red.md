@@ -4,7 +4,7 @@ To test VSCP with node-red you can use the VSCP demo server located at **demo.vs
 
 ## Simple example flow
 
-![](https://github.com/grodansparadis/vscp/docs/images/highenddiscovery.jpg)
+![](https://github.com/grodansparadis/vscp/docs/images/log.jpg)
 
 This is a simple flow that display the temperature in our kitchen. The temperature is displayed in a gauge as well as in a diagram and looks like this
 
