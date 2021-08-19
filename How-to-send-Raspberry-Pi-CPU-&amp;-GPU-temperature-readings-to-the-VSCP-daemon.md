@@ -75,6 +75,7 @@ mosquitto_sub -h demo.vscp.org -u vscp -P secret -p 1883 -t vscp/FF:FF:FF:FF:FF:
 
 If you subscribe to _vscp/#_ you get a lot of real time data. You can even see our actual fridge and refrigerator temperatures. See the [[VSCP-Demo-server]] section of this wiki for more information on what the events are.
 
+Info about the machine is here [[pi1]]
 
 
 
