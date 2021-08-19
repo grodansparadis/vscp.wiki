@@ -4,8 +4,8 @@ For a remote Raspberry Pi, the CPU and GPU temperatures, can be valuable informa
 
 We will use two scripts for this. 
 
- - [send_pi_cpu_temp.py](https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/send_cpu_temp). Which send the current CPU temperature to a remote VSCP Daemon.
- - [send_pi_gpu_temp.py](https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/send_gpu_temp). Which send the current GPU temperature to a remote VSCP Daemon.
+ - [send_pi_cpu_temp.py](https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/send_pi_cpu_temp.py). Which send the current CPU temperature to a remote VSCP Daemon.
+ - [send_pi_gpu_temp.py](https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/send_pi_gpu_temp.py). Which send the current GPU temperature to a remote VSCP Daemon.
 
 Both needs
 
