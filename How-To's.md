@@ -10,4 +10,4 @@ Sorry for the lack of content here but things will be moved here as we go and I 
   - [[How to send Raspberry Pi CPU & GPU temperature readings to the VSCP daemon]]
 
 ## Hardware
-  - [The story about an old Fridge](https://grodansparadis.com/wordpress/wp-admin/post.php?post=1384)
+  - [The story about an old Fridge](https://grodansparadis.com/wordpress/?p=5251)
