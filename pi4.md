@@ -270,8 +270,10 @@ which will be escaped with real values on publish time as below.
 
 A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/publishing_server?id=publishing-server-topic-escapes).
 
+## VSCP nodes on Pi4
 
-
-
+| GUID                                            | Description |
+| :---------------------------------------------: | ----------- |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 | This is the Raspberry Pi itself. Heartbeats on similar use this GUID. |
 
 
