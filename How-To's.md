@@ -11,3 +11,6 @@ Sorry for the lack of content here but things will be moved here as we go and I 
 
 ## Hardware
   - [The story about an old Fridge](https://grodansparadis.com/wordpress/?p=5251)
+  - [Refrigerator project, part 1 + 2](https://grodansparadis.com/wordpress/?p=2324)
+  - [Refrigerator project, part 3](https://grodansparadis.com/wordpress/?p=2327)
+  - [Refrigerator project, part 4](https://grodansparadis.com/wordpress/?p=2343)
