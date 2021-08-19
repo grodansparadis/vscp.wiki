@@ -272,7 +272,7 @@ A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/
 
 ## VSCP nodes on Pi4
 
-The following events are published to the demo servers (demo.vscp.org and test.mosquitto.org)[Demo Server]. Events are publish to a topic that is built in the following way
+The following events are published to the demo servers [demo.vscp.org and test.mosquitto.org](Demo Server). Events are publish to a topic that is built in the following way
 
 ```
 vscp/guid/class/type/nodeid/data byte 0
