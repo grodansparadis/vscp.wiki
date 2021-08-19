@@ -48,13 +48,15 @@ Last in the file you see the eight byte 1-wire sensor addresses (ROM x).  VSCP h
 
 We use a Python script called **sendvalues** ([sendvalues.py here](https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/sendvalues.py)) to send the temperature values to the VSCP daemon (server). The script needs the hostname for the server where the VSCP daemon is installed, and username and password for a user that have access to the tcp/ip interface.
 
-**note** If your VSCP Daemon has a version greater or equal to 15.0.0 you need to install the tcp/ip server driver ([vscpl2drv-tcpipsrv](https://github.com/grodansparadis/vscpl2drv-tcpipsrv))to get a tcp/ip interface. This was built into the server in earlier versions.
+> **note** If your VSCP Daemon has a version greater or equal to 15.0.0 you need to install the tcp/ip server driver ([vscpl2drv-tcpipsrv](https://github.com/grodansparadis/vscpl2drv-tcpipsrv))to get a tcp/ip interface. This was built into the server in earlier versions.
 
 The sendvalues script expect digitemp data on standard input and we want to use cron to send temperature readings on regular intervals so construct a cron-file with the following content
 
 ```bash
 * * * * * root cd /root;digitemp_DS2490 -a -q | ./sendvalues.py 192.168.1.7 admin secret
 ```
+
+> Replace the digitemp executable with the one you use and change _/root_ to the folder where you have your sendvalues script.
 
 And then we copy the file to _/etc/cron.d_. This is all we need to do. Temperature readings for the connected 1-wire sensors will now be sent every minute to the VSCP daemon for further processing.
 
