@@ -272,6 +272,27 @@ A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/
 
 ## VSCP nodes on Pi4
 
+The following events are published to the demo servers (demo.vscp.org and test.mosquitto.org)[Demo Server]. Events are publish to a topic that is built in the following way
+
+```
+vscp/guid/class/type/nodeid/data byte 0
+```
+
+For measurements data byte 0 will be the same as the sensorindex for the sensor originating the measurement value. For example the fridge temperature will be published on topic
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1
+```
+
+So subscribing to this topic on the demo server will get you live fridge temperature values. The kitch3en temperature on the other hand is on the sensor with index=4 so subscribing to topic
+
+```
+vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/4
+```
+
+will get you the live temperatures in our kitchen.
+
+
 | GUID                                            | Description |
 | :---------------------------------------------: | ----------- |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 | This is the Raspberry Pi itself. Heartbeats on similar use this GUID. |
