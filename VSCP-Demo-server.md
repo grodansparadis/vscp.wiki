@@ -83,19 +83,16 @@ is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) 
 
 So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
 
-### Pi4
+### Events on the Demo server
 
-Currently only the [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) is forwarded to the demo. It connects to some nodes located in our kitchen that control a refrigerator and a fridge among other things. For a full description follow the pi4 link below.
+Live data is currently pushed from the following sources.
 
-| Node/Server | GUID | Sensor index | Description |
-| :-----------: | :----: | :------------: | ----------- |
-| [pi4](pi4) | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 |  - | VSCP Daemon running on a Raspberry Pi 3+ |
-| can4vscp | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 |  - | CAN4VSCP CAN driver |
-| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 |  - | [Kelvin NTC10K node]() |
-| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 |  - | CAN4VSCP CAN driver |
-| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 |  - | CAN4VSCP CAN driver |
-| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 |  - | CAN4VSCP CAN driver |
-| - | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:05 |  - | CAN4VSCP CAN driver |
+  - VSCP events from [[Pi1]] - Misc sensing (inside/outside temperature).
+  - VSCP events from [[Pi2]] - Misc sensing (inside/outside temperature).
+  - VSCP events from [[Pi3]] - Weather station data.
+  - VSCP events from [[Pi4]] - Fridge and refrigerator control in our kitchen.
+  - VSCP events from [[Pi5]] - Furnace control and water usage in our house.
+  - VSCP events from [[Pi6]] - Electrical usage.
 
 
 
