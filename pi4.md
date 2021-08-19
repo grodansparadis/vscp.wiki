@@ -276,7 +276,7 @@ A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/
 | :---------------------------------------------: | ----------- |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 | This is the Raspberry Pi itself. Heartbeats on similar use this GUID. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 | GUID for CAN4VSCP driver. |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 | GUID for node Kelvin NTC10K inside fridge with nickname=1.<br><br>There is three temperature sensors.<br> Sensorindex=0 for on board sensor.<br>Ssensorindex=1 for  fridge temperature.<br>Sensorindex=2 for compressor temperature.<br> Sensorindex=4 for kitchen temperature. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 | GUID for node Kelvin NTC10K inside fridge with nickname=1.<br><br>There is three temperature sensors.<br>Sensorindex=0 for the on board temperature sensor.<br>Ssensorindex=1 for the fridge temperature sensor.<br>Sensorindex=2 for the compressor temperature sensor.<br> Sensorindex=4 for kitchen temperature sensor. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 | GUID for node with nickname=2 |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 | GUID for node with nickname=3 --- |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 | GUID for node with nickname=4 |
