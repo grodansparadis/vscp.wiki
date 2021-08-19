@@ -1,6 +1,6 @@
 # How to send Raspberry Pi CPU & GPU temperature readings to the VSCP daemon
 
-For a remote Raspberry Pi, the CPU and GPU temperatures, can be valuable information to monitor to get insights about the health of the remote hardware. So sending this information to a VSCP Damon so it can be further processed and/or logged there or further down in node-red or other software can be useful. Especially as it is very easy to accomplish.
+For a remote Raspberry Pi, the CPU and GPU temperatures, can be valuable information to monitor to get insights about the health of the remote hardware. So sending this information to a VSCP Damon so it can be further processed and/or logged there or handled further down the chain in node-red or other software can be very useful. Especially as it is very easy to accomplish.
 
 We will use two scripts for this. 
 
