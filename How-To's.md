@@ -4,4 +4,4 @@ Sorry for the lack of content here but things will be moved here as we go and I 
 
 ## Python scripts
 
-  - [[How to send Digitemp readings to VSCP daemon]]
+  - [[How to send Digitemp 1-wire readings to the VSCP daemon]]
