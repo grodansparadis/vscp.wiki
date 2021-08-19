@@ -34,6 +34,8 @@ https://github.com/grodansparadis/vscp-samples/blob/master/samples/python/send_p
 
 will give you temperature readings every minute for all the sensor attached to the 1-wire bus.
 
+> **note** If your VSCP Daemon has a version greater or equal to 15.0.0 you need to install the tcp/ip server driver ([vscpl2drv-tcpipsrv](https://github.com/grodansparadis/vscpl2drv-tcpipsrv))to get a tcp/ip interface. This was built into the server in earlier versions.
 
+An alternative method is to use a VSCP driver to do this work. Check the [vscpl2drv-lmsensors](https://github.com/grodansparadis/vscpl2drv-lmsensors) it can take the content of any file and report it as a VSCP event.
 
 
