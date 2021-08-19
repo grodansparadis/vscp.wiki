@@ -2,9 +2,9 @@
 
 > If you want to use Digitemp see the page [[How to send Digitemp readings to the VSCP daemon]]
 
-The Raspberry Pi (and other Linux systems, can read sensor data from a 1-wire bus if enabled. Where convenient if you want to collect temperature form a number of locations.
+The Raspberry Pi (and other Linux systems, can read sensor data from a 1-wire bus if enabled. This is very convenient if you want to collect temperature data form a number of locations.
 
-On Raspberry Pi you use **raspi-config** to enable 1-wire support (_Interface Options/p7_). This document will use Raspberry Pi as an example. The method to enable the functionality may be different on other platforms. When this is configured (a restart is needed) you can see the connected sensors in the _/sys/bus/w1/devices/_ folder. An available DS18B20 temperature sensor will as an example be listed as something like _28-000003e75a74_. You can see the current temperature by issuing
+On Raspberry Pi you use **raspi-config** to enable 1-wire support (_Interface Options/p7_). This document will use Raspberry Pi as an example. The method to enable the functionality may be different on other platforms. When this is configured (a restart is needed) you can see the connected sensors under the _/sys/bus/w1/devices/_ folder. A DS18B20 temperature sensor will as an example be listed as something like _28-000003e75a74_. You can see the current temperature by issuing
 
 ```bash
 cat /sys/bus/w1/devices/28-000003e75a74/w1_slave
@@ -24,7 +24,7 @@ The script [python send_pi_onewire.py](https://github.com/grodansparadis/vscp-sa
 python send_pi_onewire.py 192.168.1.7 admin secret
 ```
 
-That is host address, username and password to login with to the tcp/ip interface of that VSCP daemon.
+That is supply the host address for the VSCP daemon, username and password to login with to the tcp/ip interface of that VSCP daemon.
 
 Adding this to a file in _/etc/cron.d_ on the form
 
