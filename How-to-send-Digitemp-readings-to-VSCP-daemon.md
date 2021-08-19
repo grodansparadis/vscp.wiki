@@ -1,6 +1,6 @@
 # How to send Digitemp 1-wire readings to the VSCP daemon
 
-[Digitemp](https://www.digitemp.com/) by Brian C. Lane has been a popular tool to read 1-wire temperature sensors like the [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) for many years now and it is still around. Digitemp does not use the 1-wire support available in the Linux Kernel but instead use USB och serial adapters.
+[Digitemp](https://www.digitemp.com/) by _Brian C. Lane_ has been a popular tool to read 1-wire temperature sensors like the [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) for many years now and it is still around. Digitemp does not use the 1-wire support available in the Linux Kernel but instead use USB och serial adapters.
 
 The software is available mainly for Linux but also an unsupported Windows version is available. We describe the Debian distribution Linux version in this document. 
 
