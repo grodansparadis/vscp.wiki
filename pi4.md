@@ -281,7 +281,7 @@ A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 | GUID for node with nickname=3. [Paris relay module](https://github.com/grodansparadis/can4vscp_paris) controlling relay in the fridge. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 | GUID for node with nickname=4. [Beijing I/O module](https://github.com/grodansparadis/can4vscp_beijing) in refrigerator. Controls compressor and light on refrigerator. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:05 | GUID for node with nickname=5, [Kelvin NTC10K](https://github.com/grodansparadis/can4vscp_kelvin_ntc10k) in refrigerator.<br> There is three temperature sensors.<br>Sensorindex=0 for on board sensor.<br>Sensorindex=1 for upper cabin.<br>Sensorindex=2 for lower cabin. |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:00:00 | Heartbeat from Pi4 |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:00:01 | CPU temperature of Pi4 |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:00:02 | GPU Temperature of Pi4 |
+| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:00 | Heartbeat from Pi4 |
+| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:01 | CPU temperature of Pi4 |
+| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:02 | GPU Temperature of Pi4 |
 
