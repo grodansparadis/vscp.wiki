@@ -42,7 +42,7 @@ For this _howto_ to work you need to change the **LOG_FORMAT** line to
 LOG_FORMAT "%R %.2C"
 ```
 
-Last in the file you see the eight byte 1-wire sensor addresses (ROM x).  VSCP has the ability to create a VSCP GUID from this address (described [here](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_globally_unique_identifiers?id=predefined-vscp-guid39s)). In the digitemp configuration file the addresses are store least significant byte first and VSCP store everything most significant byte first,  so the the above address should be reversed to be fitted in a VSCP 1-wire GUID, but no other changes are needed in the configuration file for this. It is handle by the script and no change to the Digitemp configuration needs to be done for this.
+Last in the file you see the eight byte 1-wire sensor addresses (ROM x).  VSCP has the ability to create a VSCP GUID from this address (described [here](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_globally_unique_identifiers?id=predefined-vscp-guid39s)). In the digitemp configuration file the addresses are stored least significant byte first and VSCP store everything most significant byte first,  so the the above address should be reversed to be fitted in a VSCP 1-wire GUID, but no other changes are needed in the configuration file for this. It is handle by the script and no change to the Digitemp configuration needs to be done for this. But a good thing to remember.
 
 ## The sendvalues script
 
