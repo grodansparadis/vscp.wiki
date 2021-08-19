@@ -275,10 +275,10 @@ A full list of topic escapes are [here](https://grodansparadis.github.io/vscp/#/
 | GUID                                            | Description |
 | :---------------------------------------------: | ----------- |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 | This is the Raspberry Pi itself. Heartbeats on similar use this GUID. |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 | GUID for CAN4VSCP driver. |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 | GUID for node Kelvin NTC10K inside fridge with nickname=1.<br><br>There is three temperature sensors.<br>Sensorindex=0 for the on board temperature sensor.<br>Ssensorindex=1 for the fridge temperature sensor.<br>Sensorindex=2 for the compressor temperature sensor.<br> Sensorindex=4 for kitchen temperature sensor. |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 | GUID for node with nickname=2 |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 | GUID for node with nickname=3 --- |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 | GUID for node with nickname=4 |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:05 | GUID for node with nickname=5, Kelvin NTC10K in refrigerator. There is three temperature sensors. Sensorindex=0 for on board sensor, sensorindex=1 for upper cabin, sensorindex=2 for lower cabin. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 | GUID for Level I [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp). |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 | GUID for node [Kelvin NTC10K](https://github.com/grodansparadis/can4vscp_kelvin_ntc10k) module inside fridge with nickname=1.<br><br>There is three temperature sensors.<br>Sensorindex=0 for the on board temperature sensor.<br>Sensorindex=1 for the fridge temperature sensor.<br>Sensorindex=2 for the compressor temperature sensor.<br> Sensorindex=4 for kitchen temperature sensor. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 | GUID for node with nickname=2. [Paris relay module](https://github.com/grodansparadis/can4vscp_paris) controlling relays for workshop lights. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 | GUID for node with nickname=3. [Paris relay module](https://github.com/grodansparadis/can4vscp_paris) controlling relay in the fridge. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:04 | GUID for node with nickname=4. [Beijing I/O module](https://github.com/grodansparadis/can4vscp_beijing) in refrigerator. Controls compressor and light on refrigerator. |
+| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:05 | GUID for node with nickname=5, [Kelvin NTC10K](https://github.com/grodansparadis/can4vscp_kelvin_ntc10k) in refrigerator. There is three temperature sensors. Sensorindex=0 for on board sensor, sensorindex=1 for upper cabin, sensorindex=2 for lower cabin. |
 
