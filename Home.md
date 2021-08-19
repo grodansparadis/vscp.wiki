@@ -5,6 +5,7 @@
  - [[Demo]]
  - [[node-red]]
  - [[MQTT]]
+ - [[CAN]]
  - [[How To's]]
 
 
