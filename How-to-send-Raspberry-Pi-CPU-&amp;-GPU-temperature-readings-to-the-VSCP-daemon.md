@@ -73,7 +73,7 @@ to see realtime CPU data from an old first version  Raspberry Pi here at my offi
 mosquitto_sub -h demo.vscp.org -u vscp -P secret -p 1883 -t vscp/FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:02/#
 ```
 
-If you subscribe to _vscp/#_ you get a lot of real time data. You can even see our actual fridge and refrigerator temperatures. See the demo section of this wiki for more information on what the events are.
+If you subscribe to _vscp/#_ you get a lot of real time data. You can even see our actual fridge and refrigerator temperatures. See the [[Demo Server]] section of this wiki for more information on what the events are.
 
 
 
