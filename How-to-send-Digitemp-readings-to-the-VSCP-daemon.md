@@ -6,6 +6,12 @@ The software is available mainly for Linux but also an unsupported Windows versi
 
 To make use of the software you must must have a 1-wire adapter. The [ds9097u](https://se.farnell.com/maxim-integrated-products/ds9097u-s09/1-tr-dig-com-port-adapter-rs232/dp/2518750?CMP=KNC-GSE-GEN-KWL-No-Audience-08-Oct-20&mckv=KnoEGS95_dc|pcrid|471667924705|&gclid=CjwKCAjwgviIBhBkEiwA10D2jwj6E1txli638X-zcDXSsnemoTXQUZWvjw_xTaQsfQVkSYvGUb9eLBoCAxcQAvD_BwE) is the only option today if you want to buy a ready made adapter. There has been a USB adapter, DS2490, also but I am not sure if it still is on the market. I personally use this adapter. Search the Internet for information on how to build your own. There is some info [here](https://www.edaboard.com/threads/1-wire-to-rs232-serial-interface.259862/)
 
+Install digitemp with
+
+```
+sudo apt install digitemp
+```
+
 Digitemp actually is three executables
 
  * digitemp_DS2490  - Interfaces DS2490 USB adapter.
