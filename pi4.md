@@ -1,6 +1,6 @@
 # Raspberry Pi node pi4
 
-This is a _Raspberry Pi 2B_ 1.1 (1G) running Raspberry Pi OS (Debian Buster) with the latest VSCP daemon installed and among other things have a [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module that connects to a CAN bus that is run to our kitchen on the upper floor of our house. Here there are some nodes that control a refrigerator and a fridge.
+This is a _Raspberry Pi 2B (1GB) version 1.1_ running Raspberry Pi OS (Debian Buster) with the latest VSCP daemon installed and among other things have a [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module that connects to a CAN bus that is run to our kitchen on the upper floor of our house. Here there are some nodes that control a refrigerator and a fridge.
 
 The [Frankfurt RS-232](https://github.com/grodansparadis/can4vscp_frankfurt_rs232) module is connected to the VSCP daemon with the level I/CANAL [CAN4VSCP](https://github.com/grodansparadis/vscpl1drv-can4vscp) driver. The configuration file vscpd.json for the VSCP daemon looks like this 
 
