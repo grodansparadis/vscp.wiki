@@ -109,6 +109,32 @@ log_facility 5
 websockets_log_level 0xffff
 ```
 
+## Create a mosquitto service file for systemv
+
+```
+[Unit]
+Description=Mosquitto MQTT Broker
+Documentation=man:mosquitto.conf(5) man:mosquitto(8)
+After=network.target
+Wants=network.target
+
+[Service]
+#Type=notify
+#NotifyAccess=main
+ExecStart=/usr/local/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+ExecStartPre=/bin/mkdir -m 740 -p /var/log/mosquitto
+ExecStartPre=/bin/chown mosquitto: /var/log/mosquitto
+ExecStartPre=/bin/mkdir -m 740 -p /var/run/mosquitto
+ExecStartPre=/bin/chown mosquitto: /var/run/mosquitto
+
+[Install]
+WantedBy=multi-user.target
+```
+
+name it mosquitto.service and save it in /etc/systemv/system
+
 
 
 
