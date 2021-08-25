@@ -4,7 +4,8 @@ Server running Debian Buster
 
 ## GUID's originating from this machine
 
-^  GUID  ^  Description  ^
+| GUID | Description |
+| :---: | ---------- |
 | 25:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00 | Lynx server |
 | 25:00:00:00:00:00:00:00:00:00:00:00:00:00:00:01 | SMHI Forecast |
 | 25:00:00:00:00:00:00:00:00:00:00:00:00:00:00:02 | YR Forecast |
