@@ -2,36 +2,36 @@
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
-| ``25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx`` | [Lynx](lynx) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:01:00:xx:xx` | [Wolf](wolf) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:02:00:xx:xx` | [Beaglebone1](beaglebone1) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:03:00:xx:xx | [Pi1 Daemon](pi1) |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx | [Pi1 machine](pi1) 
-| 25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx | [Pi2 VSCP Daemon](pi2) |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx | [Pi2 machine](pi2) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx | Pi2 - CAN4VSCP interface (Temperatures) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx | [Pi3 VSCP Daemon](pi3) |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx | [Pi3 machine](pi3) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx | [Pi4 VSCP Daemon](pi4) |
-| FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:xx:xx | [Pi4 machine](pi4) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx | Pi4 - CAN4VSCP interface (Kitchen) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx | Pi4 - Level I logger interface |
-| 25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx | [Pi5 VSCP Daemon](pi5) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx | [Pi6 VSCP Daemon](pi6) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:09:00:xx:xx | [Pi7 VSCP Daemon](pi7) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0A:00:xx:xx | [Pi8 VSCP Daemon](pi8) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0B:00:xx:xx | [Pi9 VSCP Daemon](pi9) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0C:00:xx:xx | [Pi10 VSCP Daemon](pi10) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx | [Pi11 VSCP Daemon](pi11) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0E:00:xx:xx | [Pi12 VSCP Daemon](pi12) |
-| 25:00:00:00:00:00:00:00:00:00:00:00:0F:00:xx:xx | Reserved |
-| 25:00:00:00:00:00:00:00:00:00:00:00:10:00:xx:xx | Reserved |
-| 25:00:00:00:00:00:00:00:00:00:00:00:11:00:xx:xx | Reserved |
-| 25:00:00:00:00:00:00:00:00:00:00:00:20:00:xx:xx | vscp1 server VSCP Daemon |
-| 25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx | vscp2 server VSCP Daemon |
-| 25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx | vscp3 server VSCP Daemon |
-| FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx | Tasmota in Bedroom |
-| FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx | Tasmota in cold cellar |
-| FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx | Tasmota in garage |
-| FF:FF:FF:FF:FF:FF:FF:FE:5C:CF:7F:07:76:03:xx:xx | Postbox ESP8266 |
+| `25:00:00:00:00:00:00:00:00:00:00:00:03:00:xx:xx` | [Pi1 Daemon](pi1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx` | [Pi1 machine](pi1) 
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - CAN4VSCP interface (Temperatures) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | [Pi3 VSCP Daemon](pi3) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx` | [Pi4 VSCP Daemon](pi4) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:xx:xx` | [Pi4 machine](pi4) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - CAN4VSCP interface (Kitchen) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx` | Pi4 - Level I logger interface |
+| `25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx` | [Pi5 VSCP Daemon](pi5) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:09:00:xx:xx` | [Pi7 VSCP Daemon](pi7) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0A:00:xx:xx` | [Pi8 VSCP Daemon](pi8) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0B:00:xx:xx` | [Pi9 VSCP Daemon](pi9) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0C:00:xx:xx` | [Pi10 VSCP Daemon](pi10) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx` | [Pi11 VSCP Daemon](pi11) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0E:00:xx:xx` | [Pi12 VSCP Daemon](pi12) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0F:00:xx:xx` | Reserved |
+| `25:00:00:00:00:00:00:00:00:00:00:00:10:00:xx:xx` | Reserved |
+| `25:00:00:00:00:00:00:00:00:00:00:00:11:00:xx:xx` | Reserved |
+| `25:00:00:00:00:00:00:00:00:00:00:00:20:00:xx:xx` | vscp1 server VSCP Daemon |
+| `25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx` | vscp2 server VSCP Daemon |
+| `25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx` | vscp3 server VSCP Daemon |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in Bedroom |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx` | Tasmota in cold cellar |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in garage |
+| `FF:FF:FF:FF:FF:FF:FF:FE:5C:CF:7F:07:76:03:xx:xx` | Postbox ESP8266 |
 
