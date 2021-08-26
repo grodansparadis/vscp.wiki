@@ -5,7 +5,10 @@ The VSCP demo server is located at **demo.vscp.org**  It is to be used for demo 
 ```
 demo.vscp.org
 tcp/ip port 1883 - no TLS, need authentication
+tcp/ip port 8883 . TLS, need authentication
 websocket port 9001 - no TLS, need authentication
+websocket port 9901 - TLS, need authentication
+
 username: vscp
 password: secret
 ```
