@@ -8,11 +8,6 @@ listener 1883
 allow_anonymous false
 password_file /etc/mosquitto/password
 
-#listener 8883
-#cafile /etc/mosquitto/certs/ca.crt
-#certfile /etc/mosquitto/certs/server.crt
-#keyfile /etc/mosquitto/certs/server.key
-#include_dir /etc/mosquitto/conf.d
 listener 8883
 allow_anonymous false
 password_file /etc/mosquitto/password
