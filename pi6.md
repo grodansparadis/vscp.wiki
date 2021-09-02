@@ -23,26 +23,26 @@
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:01` | Power meter energy in |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:02` | Power meter reactive energy out |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:03` | Power meter reactive energy in |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:04` | Active effect out |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:05` | Active effect in |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:06` | Reactive effect out |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:07` | Reactive effect in |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:08` | Active effect out L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:09` | Active effect out L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0A` | Active effect out L3 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0B` | Active effect in L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0C` | Active effect in L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0D` | Active effect in L3 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0E` | Reactive effect out L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0F` | Reactive effect out L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:10` | Reactive effect out L3 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:11` | Reactive effect in L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:12` | Reactive effect in L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:13` | Reactive effect in L3 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:14` | Voltage L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:15` | Voltage L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:16` | Voltage L3 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:17` | Current L1 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:18` | Current L2 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:19` | Current L3 |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:04` | Active effect out. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:05` | Active effect in. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:06` | Reactive effect out. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:07` | Reactive effect in. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:08` | Active effect out L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:09` | Active effect out L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0A` | Active effect out L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0B` | Active effect in L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0C` | Active effect in L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0D` | Active effect in L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0E` | Reactive effect out L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0F` | Reactive effect out L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:10` | Reactive effect out L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:11` | Reactive effect in L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:12` | Reactive effect in L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:13` | Reactive effect in L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:14` | Voltage L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:15` | Voltage L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:16` | Voltage L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:17` | Current L1. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:18` | Current L2. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:19` | Current L3. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
 
