@@ -44,5 +44,5 @@
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:16` | **Voltage L3**. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:17` | **Current L1**. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:18` | **Current L2**. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:19` | **Current L3v. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:19` | **Current L3**. See [config file](https://github.com/grodansparadis/vscpl2drv-energy-p1/blob/main/resources/linux/energyp1.json) |
 
