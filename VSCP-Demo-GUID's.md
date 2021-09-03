@@ -56,5 +56,5 @@
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:04` | UV Index |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:05` | Battery voltage |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:06` | Dew point  |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07` | Feels like temp |
+| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07` | "Feels like" temperature |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:08` | RSSI |
