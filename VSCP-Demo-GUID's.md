@@ -33,9 +33,20 @@
 | `25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx` | vscp2 server VSCP Daemon |
 | `25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx` | vscp3 server VSCP Daemon |
 
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in Bedroom |
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx` | Tasmota in cold cellar |
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in garage |
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:5C:CF:7F:07:76:03:xx:xx` | Postbox ESP8266 |
 
 ## Soft services
