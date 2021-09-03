@@ -305,5 +305,5 @@ will get you the live temperatures in our kitchen.
 | FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:00 | Heartbeat from Pi4 |
 | FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:01 | CPU temperature of Pi4 |
 | FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:02 | GPU Temperature of Pi4 |
-| FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:00 | Readings from a Silicon Labs Bluetooth Sensorpuck. RSSI, Humidity, Temperature, Ambient light, UV index Battery voltage in our server room.<br> **Note** that this GUID is fully transparently based on the Bluetooth id of the Sensorpuck.<br> Software is here <https://github.com/grodansparadis/vscp-python-sensorpuck> |
+
 
