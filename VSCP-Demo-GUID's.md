@@ -38,3 +38,16 @@
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:02` | YR Weather forecasts |
 | `25:00:00:00:00:00:00:00:00:00:00:00:33:00:00:03` | NOA Weather forecasts |
 
+## Sensor puck
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
+| FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:00 | Main GUID for the senor puck device |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:01 | Temperature |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:02 | Humidity  |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:03 | Light intensity |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:04 | UV Index |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:05 | Battery voltage |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:06 | Dew point  |
+|  FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07 | Feels like temp |
+| FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:08 | RSSI |
