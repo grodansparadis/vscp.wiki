@@ -1,7 +1,7 @@
 # VSCP Demo GUID's
 
 ## Why?
-I (Åke, maintainer of VSCP) has decided to put most of the data generated in our house to the VSCP demo MQTT broker. Why? you may ask. The reason is to make real time VSCP data available to experiment with, without having a local hardware setup available. 
+I (Åke, maintainer of VSCP) has decided to put most of the data generated in our house/office out  to the VSCP demo MQTT broker. Why? you may ask. The reason is to make real time VSCP data available to experiment with, without having a local hardware setup available. I will also try to describe the setups but this may take some time.
 
 ## Servers and sensor nodes
 
@@ -14,7 +14,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx` | [Pi1 machine](pi1) 
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - CAN4VSCP interface (Temperatures) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | [Pi3 VSCP Daemon](pi3) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx` | [Pi4 VSCP Daemon](pi4) |
@@ -29,7 +29,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:00` | Heartbeat from Pi4 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:01` | CPU temperature of Pi4 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:02` | GPU Temperature of Pi4 |
-| `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - CAN4VSCP interface (Kitchen) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Kitchen) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx` | Pi4 - Level I logger interface |
 | `25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx` | [Pi5 VSCP Daemon](pi5) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
