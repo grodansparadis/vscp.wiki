@@ -1,5 +1,8 @@
 # VSCP Demo GUID's
 
+## Why?
+I (Åke, maintainer of VSCP) has decided to put most of the data generated in our house to the VSCP demo MQTT broker. Why? you may ask. The reason is to make real time VSCP data available to experiment with, without having a local hardware setup available. 
+
 ## Servers and sensor nodes
 
 | GUID | Description (hardware name) |
