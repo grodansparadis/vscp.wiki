@@ -19,8 +19,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx` | [Pi4 VSCP Daemon](pi4) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:xx:xx` | [Pi4 machine](pi4) This is the Raspberry Pi itself. Heartbeats on similar use this GUID. Address is based on IP address |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00 | |
-| 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00 | GUID for Level I [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp). |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00` | |
+| '25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:00' | GUID for Level I [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp). |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01 | GUID for node [Kelvin NTC10K](https://github.com/grodansparadis/can4vscp_kelvin_ntc10k) module inside fridge with nickname=1.<br><br>There is three temperature sensors.<br>Sensorindex=0 for the on board temperature sensor.<br>Sensorindex=1 for the fridge temperature sensor.<br>Sensorindex=2 for the compressor temperature sensor.<br> Sensorindex=4 for kitchen temperature sensor. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:02 | GUID for node with nickname=2. [Paris relay module](https://github.com/grodansparadis/can4vscp_paris) controlling relays for workshop lights. |
 | 25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:03 | GUID for node with nickname=3. [Paris relay module](https://github.com/grodansparadis/can4vscp_paris) controlling relay in the fridge. |
