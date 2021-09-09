@@ -12,7 +12,9 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
-| `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) VSCP Dameon |
+| `FF:FF:FF:FF:FF:FF:FF:FE:00:1F:29:35:61:6C:xx:xx` | [Lynx](lynx) Machine |
+| `FF:FF:FF:FF:FF:FF:FF:FE:00:1F:29:35:61:6C:00:00` | [Lynx](lynx) Heartbeat |
 
 ---
 
