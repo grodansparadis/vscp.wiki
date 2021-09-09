@@ -72,7 +72,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 | Class | Type | Sensorindex | Description |
 | :-----: | :----: | :-----------: | ----------- |
-| 1040 | 6 | 0 | Temperature in garage from BME680 (C) |
+| [1040](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str) | 6 | 0 | Temperature in garage from BME680 (C) |
 | 1040 | 35 | 1 | Humidity in garage from BME680 (%) |
 | 1040 | 12 | 2 | Raw pressure in garage from BME680 (Pa) |
 | 1040 | 12 | 3 | Sea level pressure in garage from BME680 (Pa) |
