@@ -5,18 +5,70 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 
 ## Servers and sensor nodes
 
+### Lynx server 
+
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) |
+
+### Wolf server
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:01:00:xx:xx` | [Wolf](wolf) |
+
+### Beaglebone black 1
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:02:00:xx:xx` | [Beaglebone1](beaglebone1) |
+
+### Raspberry Pi 1
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:03:00:xx:xx` | [Pi1 Daemon](pi1) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx` | [Pi1 machine](pi1) 
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx` | [Pi1 machine](pi1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:00` | [Pi1 heartbeat](pi1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:01` | [Pi1 CPU temperature](pi1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:02` | [Pi1 GPU temperature](pi1) |
+
+### Raspberry Pi 2
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
+
+### Raspberry Pi 3
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | [Pi3 VSCP Daemon](pi3) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | Pi3 Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | Pi3 CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | Pi3 GPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | BME680 garage (temp,pressure,hygrometer,gas) |	
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | Mounting box temperature (Garage) 1-wire |
+
+#### Events
+
+| Class | Type | Sensorindex | Description |
+| ----- | ---- | ----------- | ----------- |
+| 1040 | 6 | 0 | Temperature in garage from BEM680 (C) |
+| 1040 | 35 | 1 | Humidity in garage from BME680 (%) |
+| 1040 | 12 | 2 | Raw pressure in garage from BME680 (Pa) |
+| 1040 | 12 | 3 | Sea level pressure in garage from BME680 (Pa) |
+| 1040 | 18 | 4 | Gas concentration in garage from BME680 (Ohm) |
+| 1040 | 51 | 5 | Altitude (calculated) in garage from BME680 (m) |
+| 1040 | 49 | 6 | Dew point in garage from BME680 (C) |
+
+### Raspberry Pi 4
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx` | [Pi4 VSCP Daemon](pi4) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:xx:xx` | [Pi4 machine](pi4) This is the Raspberry Pi itself. Heartbeats on similar use this GUID. Address is based on IP address |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:00:00:00` | |
@@ -31,41 +83,109 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:02` | GPU Temperature of Pi4 |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Kitchen) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx` | Pi4 - Level I logger interface |
+
+### Raspberry Pi 5
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx` | [Pi5 VSCP Daemon](pi5) |
+
+### Raspberry Pi 6
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
+
+### Raspberry Pi 7
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:09:00:xx:xx` | [Pi7 VSCP Daemon](pi7) |
+
+### Raspberry Pi 8
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0A:00:xx:xx` | [Pi8 VSCP Daemon](pi8) |
+
+### Raspberry Pi 9
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0B:00:xx:xx` | [Pi9 VSCP Daemon](pi9) |
+
+### Raspberry Pi 10
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0C:00:xx:xx` | [Pi10 VSCP Daemon](pi10) |
+
+### Raspberry Pi 11
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx` | [Pi11 VSCP Daemon](pi11) |
+
+### Raspberry Pi 12
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0E:00:xx:xx` | [Pi12 VSCP Daemon](pi12) |
+
+### Misc
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0F:00:xx:xx` | Reserved |
 | `25:00:00:00:00:00:00:00:00:00:00:00:10:00:xx:xx` | Reserved |
 | `25:00:00:00:00:00:00:00:00:00:00:00:11:00:xx:xx` | Reserved |
+
+### vscp1
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:20:00:xx:xx` | vscp1 server VSCP Daemon |
+
+### vscp2
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx` | vscp2 server VSCP Daemon |
+
+### vscp3
+
+| GUID | Description (hardware name) |
+| ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx` | vscp3 server VSCP Daemon |
 
-## Tasmota based device in main bedroom
+### Tasmota based device in main bedroom
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in Bedroom |
 
-## Tasmota based device in cold cellar
+### Tasmota based device in cold cellar
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx` | Tasmota in cold cellar |
 
-## Tasmota based device in cold cellar
+### Tasmota based device in cold cellar
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in garage |
 
-## ESP8266 base device in postbox
+### ESP8266 base device in postbox
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:5C:CF:7F:07:76:03:xx:xx` | Postbox ESP8266 |
+
+#### Events
+
+| Class | Type | Description |
+| ----- | ---- | ----------- |
+| 10 | 6 | Temperature (C) |
+| 10 | 15 | Battery voltage (V) |
+| 15: 6 | Signal strength (dBm) |
 
 ## Soft services
 
