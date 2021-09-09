@@ -3,6 +3,9 @@
 ## Why?
 I (Åke, maintainer of VSCP) has decided to put most of the data generated in our house/office out  to the VSCP demo MQTT broker. Why? you may ask. The reason is to make real time VSCP data available to experiment with, without having a local hardware setup available. I will also try to describe the setups but this may take some time.
 
+## Where
+Ths sensor data is published to the demo.vscp.org broker and to the test.mosquitto.org broker. Connect info is [here]()
+
 ## Servers and sensor nodes
 
 ### Lynx server 
