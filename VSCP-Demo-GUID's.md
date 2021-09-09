@@ -262,7 +262,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 | Class/Type | Sensorindex | Description |
 | :---------: | :-------: | ----------- |
-| [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6) | Temperature (C) |
+| [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6) | 0 | Temperature (C) |
 | [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_ELECTRICAL_POTENTIAL=15](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type15) | 0 | Battery voltage (V) |
 | [CLASS1.DATA=15, VSCP_TYPE_DATA_SIGNAL_QUALITY=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type5) | 0 | Signal strength (dBm) |
 
