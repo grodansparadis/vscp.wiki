@@ -108,7 +108,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:01` | [Pi6](pi6) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:02` | [Pi6](pi6) GPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:03` | Pi6 Air temperature 1-wire (C) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:04` | Pi6 Illuminance (lux) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:04` | Pi6 Illuminance west (lux) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:05` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
 
@@ -135,6 +135,14 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0C:00:xx:xx` | [Pi10 VSCP Daemon](pi10) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:xx:xx` | [Pi10 machine](pi10) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:00` | [Pi10](pi10) Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:01` | [Pi10](pi10) CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:02` | [Pi10](pi10) GPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:03` | [Pi10](pi10) Ground temperature (1-wire) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:04` | [Pi10](pi10) Air temperature (1-wire) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:05` | [Pi10](pi10) Illuminance East (lux) |
+
 
 ### Raspberry Pi 11
 
@@ -147,6 +155,10 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0E:00:xx:xx` | [Pi12 VSCP Daemon](pi12) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:xx:xx` | [Pi12 machine](pi12) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:00:00` | [Pi12](pi12) Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:00:01` | [Pi12](pi12) CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:00:02` | [Pi12](pi12) GPU temperature |
 
 ### Misc
 
