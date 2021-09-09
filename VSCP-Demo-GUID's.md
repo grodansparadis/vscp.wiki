@@ -41,7 +41,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
 
-### Raspberry Pi 3
+### (Raspberry Pi 3)[Pi3]
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
@@ -57,7 +57,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 
 | Class | Type | Sensorindex | Description |
 | ----- | ---- | ----------- | ----------- |
-| 1040 | 6 | 0 | Temperature in garage from BEM680 (C) |
+| 1040 | 6 | 0 | Temperature in garage from BME680 (C) |
 | 1040 | 35 | 1 | Humidity in garage from BME680 (%) |
 | 1040 | 12 | 2 | Raw pressure in garage from BME680 (Pa) |
 | 1040 | 12 | 3 | Sea level pressure in garage from BME680 (Pa) |
