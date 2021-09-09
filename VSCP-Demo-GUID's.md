@@ -4,13 +4,13 @@
 I (Åke, maintainer of VSCP) has decided to put most of the data generated in our house/office out  to the VSCP demo MQTT broker. Why? you may ask. The reason is to make real time VSCP data available to experiment with, without having a local hardware setup available. I will also try to describe the setups but this may take some time.
 
 ## Where
-Ths sensor data is published to the demo.vscp.org broker and to the test.mosquitto.org broker. Connect info is here [[VSCP Demo server]]
+The sensor data is published to the _demo.vscp.org_ broker and also to the _test.mosquitto.org_ broker. Connect info is here [[VSCP Demo server]]
 
 ## Servers and sensor nodes
 
 ### Lynx server 
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) VSCP Dameon |
 | `FF:FF:FF:FF:FF:FF:FF:FE:00:1F:29:35:61:6C:xx:xx` | [Lynx](lynx) Machine |
@@ -20,7 +20,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Wolf server
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:01:00:xx:xx` | [Wolf](wolf) |
 
@@ -28,7 +28,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Beaglebone black 1
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:02:00:xx:xx` | [Beaglebone1](beaglebone1) |
 
@@ -36,7 +36,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 1
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:03:00:xx:xx` | [Pi1 Daemon](pi1) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:xx:xx` | [Pi1 machine](pi1) |
@@ -48,7 +48,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 2
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
@@ -58,7 +58,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 3
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | [Pi3 VSCP Daemon](pi3) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
@@ -71,7 +71,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 #### Events
 
 | Class | Type | Sensorindex | Description |
-| ----- | ---- | ----------- | ----------- |
+| :-----: | :----: | :-----------: | ----------- |
 | 1040 | 6 | 0 | Temperature in garage from BME680 (C) |
 | 1040 | 35 | 1 | Humidity in garage from BME680 (%) |
 | 1040 | 12 | 2 | Raw pressure in garage from BME680 (Pa) |
@@ -88,7 +88,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 4
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:00:xx:xx` | [Pi4 VSCP Daemon](pi4) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0a:11:62:xx:xx` | [Pi4 machine](pi4) This is the Raspberry Pi itself. Heartbeats on similar use this GUID. Address is based on IP address |
@@ -109,7 +109,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 5
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx` | [Pi5 VSCP Daemon](pi5) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:xx:xx` | [Pi5 machine](pi5)  |
@@ -121,7 +121,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 6
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:xx:xx` | [Pi6 machine](pi6)  |
@@ -137,7 +137,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 7
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:09:00:xx:xx` | [Pi7 VSCP Daemon](pi7) |
 
@@ -145,7 +145,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 8
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0A:00:xx:xx` | [Pi8 VSCP Daemon](pi8) |
 
@@ -153,7 +153,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 9
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0B:00:xx:xx` | [Pi9 VSCP Daemon](pi9) |
 
@@ -161,7 +161,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 10
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0C:00:xx:xx` | [Pi10 VSCP Daemon](pi10) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:xx:xx` | [Pi10 machine](pi10) |
@@ -176,7 +176,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 11
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx` | [Pi11 VSCP Daemon](pi11) |
 
@@ -184,7 +184,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Raspberry Pi 12
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0E:00:xx:xx` | [Pi12 VSCP Daemon](pi12) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:xx:xx` | [Pi12 machine](pi12) |
@@ -196,7 +196,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Misc
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0F:00:xx:xx` | Reserved |
 | `25:00:00:00:00:00:00:00:00:00:00:00:10:00:xx:xx` | Reserved |
@@ -206,7 +206,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### vscp1
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:20:00:xx:xx` | vscp1 server VSCP Daemon |
 
@@ -214,7 +214,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### vscp2
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx` | vscp2 server VSCP Daemon |
 
@@ -222,7 +222,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### vscp3
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx` | vscp3 server VSCP Daemon |
 
@@ -230,44 +230,47 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ### Tasmota based device in main bedroom
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in Bedroom |
 
 ----
 
 ### Tasmota based device in cold cellar
-| GUID | Description (hardware name) |
+
+| GUID | Description |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx` | Tasmota in cold cellar |
 
 ---
 
 ### Tasmota based device in cold cellar
-| GUID | Description (hardware name) |
+
+| GUID | Description |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in garage |
 
 ---
 
 ### ESP8266 base device in postbox
-| GUID | Description (hardware name) |
+
+| GUID | Description |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:5C:CF:7F:07:76:03:xx:xx` | Postbox ESP8266 |
 
 #### Events
 
-| Class | Type | Description |
-| ----- | ---- | ----------- |
-| 10 | 6 | Temperature (C) |
-| 10 | 15 | Battery voltage (V) |
-| 15: 6 | Signal strength (dBm) |
+| Class | Type | Sensorindex | Description |
+| :-----: | :----: | :-------: | ----------- |
+| 10 | 6 | 0 | Temperature (C) |
+| 10 | 15 | 0 | Battery voltage (V) |
+| 15: 6 | 0 | Signal strength (dBm) |
 
 ---
 
 ## Soft services
 
-| GUID | Description (hardware name) |
+| GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:01` | SMHI Weather forecasts |
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:02` | YR Weather forecasts |
@@ -277,7 +280,7 @@ Ths sensor data is published to the demo.vscp.org broker and to the test.mosquit
 
 ## Sensor puck
 
-| GUID | Description (hardware name) |
+| GUID | Description  |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:00` | Readings from a Silicon Labs Bluetooth Sensorpuck. RSSI, Humidity, Temperature, Ambient light, UV index and Battery voltage in our server room. Note that this GUID is fully transparently based on the Bluetooth id of the Sensor puck.
 Software is here https://github.com/grodansparadis/vscp-python-sensorpuck |
