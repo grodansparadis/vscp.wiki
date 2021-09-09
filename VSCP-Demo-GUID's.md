@@ -262,9 +262,9 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 | Class | Type | Sensorindex | Description |
 | :-----: | :----: | :-------: | ----------- |
-| 10 | 6 | 0 | Temperature (C) |
-| 10 | 15 | 0 | Battery voltage (V) |
-| 15: 6 | 0 | Signal strength (dBm) |
+| [10](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement) | [6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6) | 0 | Temperature (C) |
+| [10](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement) | [15](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type15) | 0 | Battery voltage (V) |
+| [15](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data) | [6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type5) | 0 | Signal strength (dBm) |
 
 ---
 
@@ -292,3 +292,4 @@ Software is here https://github.com/grodansparadis/vscp-python-sensorpuck |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:06` | Dew point  |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:08` | RSSI |
+
