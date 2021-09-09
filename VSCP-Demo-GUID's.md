@@ -41,7 +41,7 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
 
-### (Raspberry Pi 3)[Pi3]
+### Raspberry Pi 3
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
@@ -50,8 +50,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | Pi3 Heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | Pi3 CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | Pi3 GPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | BME680 garage (temp,pressure,hygrometer,gas) |	
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | Mounting box temperature (Garage) 1-wire |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | BME680 garage (temp,pressure,hygrometer,gas, dew-point, altitude) |	
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
 
 #### Events
 
@@ -64,6 +64,10 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | 1040 | 18 | 4 | Gas concentration in garage from BME680 (Ohm) |
 | 1040 | 51 | 5 | Altitude (calculated) in garage from BME680 (m) |
 | 1040 | 49 | 6 | Dew point in garage from BME680 (C) |
+
+  Wind direction
+  Wind Speed
+  Rain
 
 ### Raspberry Pi 4
 
@@ -89,12 +93,24 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:07:00:xx:xx` | [Pi5 VSCP Daemon](pi5) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:xx:xx` | [Pi5 machine](pi5)  |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:00` | [Pi5](pi5) heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:01` | [Pi5](pi5) CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:02` | [Pi5](pi5) GPU temperature |
 
 ### Raspberry Pi 6
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:xx:xx` | [Pi6 machine](pi6)  |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:00` | [Pi6](pi6) heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:01` | [Pi6](pi6) CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:02` | [Pi6](pi6) GPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:03` | Pi6 Air temperature 1-wire (C) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:04` | Pi6 Illuminance (lux) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:05` | Reserved |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
 
 ### Raspberry Pi 7
 
