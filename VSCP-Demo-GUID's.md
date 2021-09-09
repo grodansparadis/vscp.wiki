@@ -71,14 +71,14 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 #### Events
 
 | Class/Type | Sensorindex | Description |
-| :--------: | :---------: | ----------- |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6)  | 0 | Temperature in garage from BME680 (C) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 35 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type35)  | 1 | Humidity in garage from BME680 (%) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 2 | Raw pressure in garage from BME680 (Pa) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 3 | Sea level pressure in garage from BME680 (Pa) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 18 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type18)  | 4 | Gas concentration in garage from BME680 (Ohm) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 51 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type51)  | 5 | Altitude (calculated) in garage from BME680 (m) |
-| [class=CLASS2.MEASUREMENT_STR, 1040, Type=VSCP_TYPE_MEASUREMENT_TEMPERATURE, 49 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type49)  | 6 | Dew point in garage from BME680 (C) |
+| -------- | :---------: | ----------- |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6)  | 0 | Temperature in garage from BME680 (C) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=35 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type35)  | 1 | Humidity in garage from BME680 (%) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 2 | Raw pressure in garage from BME680 (Pa) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 3 | Sea level pressure in garage from BME680 (Pa) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=18 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type18)  | 4 | Gas concentration in garage from BME680 (Ohm) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=51 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type51)  | 5 | Altitude (calculated) in garage from BME680 (m) |
+| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=49 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type49)  | 6 | Dew point in garage from BME680 (C) |
 
   - Wind direction
   - Wind Speed
