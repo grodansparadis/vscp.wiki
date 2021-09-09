@@ -11,17 +11,23 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:00:00:xx:xx` | [Lynx](lynx) |
 
+---
+
 ### Wolf server
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:01:00:xx:xx` | [Wolf](wolf) |
 
+---
+
 ### Beaglebone black 1
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:02:00:xx:xx` | [Beaglebone1](beaglebone1) |
+
+---
 
 ### Raspberry Pi 1
 
@@ -33,6 +39,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:01` | [Pi1 CPU temperature](pi1) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:02` | [Pi1 GPU temperature](pi1) |
 
+---
+
 ### Raspberry Pi 2
 
 | GUID | Description (hardware name) |
@@ -40,6 +48,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
+
+---
 
 ### Raspberry Pi 3
 
@@ -65,9 +75,11 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | 1040 | 51 | 5 | Altitude (calculated) in garage from BME680 (m) |
 | 1040 | 49 | 6 | Dew point in garage from BME680 (C) |
 
-  Wind direction
-  Wind Speed
-  Rain
+  - Wind direction
+  - Wind Speed
+  - Rain
+
+---
 
 ### Raspberry Pi 4
 
@@ -88,6 +100,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Kitchen) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx` | Pi4 - Level I logger interface |
 
+---
+
 ### Raspberry Pi 5
 
 | GUID | Description (hardware name) |
@@ -97,6 +111,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:00` | [Pi5](pi5) heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:01` | [Pi5](pi5) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:02` | [Pi5](pi5) GPU temperature |
+
+---
 
 ### Raspberry Pi 6
 
@@ -112,11 +128,15 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:05` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
 
+---
+
 ### Raspberry Pi 7
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:09:00:xx:xx` | [Pi7 VSCP Daemon](pi7) |
+
+---
 
 ### Raspberry Pi 8
 
@@ -124,11 +144,15 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0A:00:xx:xx` | [Pi8 VSCP Daemon](pi8) |
 
+---
+
 ### Raspberry Pi 9
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0B:00:xx:xx` | [Pi9 VSCP Daemon](pi9) |
+
+---
 
 ### Raspberry Pi 10
 
@@ -143,12 +167,15 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:04` | [Pi10](pi10) Air temperature (1-wire) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:05` | [Pi10](pi10) Illuminance East (lux) |
 
+---
 
 ### Raspberry Pi 11
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx` | [Pi11 VSCP Daemon](pi11) |
+
+---
 
 ### Raspberry Pi 12
 
@@ -160,6 +187,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:00:01` | [Pi12](pi12) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:E4:5F:01:41:A5:F8:00:02` | [Pi12](pi12) GPU temperature |
 
+---
+
 ### Misc
 
 | GUID | Description (hardware name) |
@@ -168,11 +197,15 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `25:00:00:00:00:00:00:00:00:00:00:00:10:00:xx:xx` | Reserved |
 | `25:00:00:00:00:00:00:00:00:00:00:00:11:00:xx:xx` | Reserved |
 
+---
+
 ### vscp1
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:20:00:xx:xx` | vscp1 server VSCP Daemon |
+
+---
 
 ### vscp2
 
@@ -180,11 +213,15 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:21:00:xx:xx` | vscp2 server VSCP Daemon |
 
+---
+
 ### vscp3
 
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:22:00:xx:xx` | vscp3 server VSCP Daemon |
+
+---
 
 ### Tasmota based device in main bedroom
 
@@ -192,15 +229,21 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in Bedroom |
 
+----
+
 ### Tasmota based device in cold cellar
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:31:D0:xx:xx` | Tasmota in cold cellar |
 
+---
+
 ### Tasmota based device in cold cellar
 | GUID | Description (hardware name) |
 | ---- | --------------------------- |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:01:94:07:2F:6A:xx:xx` | Tasmota in garage |
+
+---
 
 ### ESP8266 base device in postbox
 | GUID | Description (hardware name) |
@@ -215,6 +258,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | 10 | 15 | Battery voltage (V) |
 | 15: 6 | Signal strength (dBm) |
 
+---
+
 ## Soft services
 
 | GUID | Description (hardware name) |
@@ -222,6 +267,8 @@ I (Åke, maintainer of VSCP) has decided to put most of the data generated in ou
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:01` | SMHI Weather forecasts |
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:02` | YR Weather forecasts |
 | `25:00:00:00:00:00:00:00:00:00:00:00:33:00:00:03` | NOA Weather forecasts |
+
+---
 
 ## Sensor puck
 
