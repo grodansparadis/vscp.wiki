@@ -67,7 +67,6 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | Pi3 GPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | BME680 garage (temp,pressure,hygrometer,gas, dew-point, altitude) |	
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
-
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | Wind Speed Sparc Fun sensor (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:02` | Wind Speed Pro (Analog) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | Wind Speed Pro (Count) |
