@@ -74,6 +74,15 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:05` | Wind Direction Pro (Analog) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:06` | Rain sensor Sparc Fun (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:07` | Rain sensor ESP32 (Count) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:08` | Windspeed daily Max (Sparc Fun) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:09` | Windspeed daily Min (Sparc Fun) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0A` | Windspeed daily Average (Sparc Fun |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0B` | Windspeed daily Max (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0C` | Windspeed daily Min (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0D` | Windspeed daily average (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0E` | Windspeed daily Max (Pro cnt) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0F` | Windspeed daily Min (Pro cnt) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:10` | Windspeed daily average (Pro cnt) |
 
 #### Events
 
