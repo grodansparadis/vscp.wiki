@@ -58,31 +58,32 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 ### Raspberry Pi 3
 
-| GUID | Description |
-| ---- | --------------------------- |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | [Pi3 VSCP Daemon](pi3) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | [Pi3 machine](pi3) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | Pi3 Heartbeat |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | Pi3 CPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | Pi3 GPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | BME680 garage (temp,pressure,hygrometer,gas, dew-point, altitude) |	
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | Wind Speed Sparc Fun sensor (Count) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:02` | Wind Speed Pro (Analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | Wind Speed Pro (Count) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:04` | Wind Direction Sparc Fun (Analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:05` | Wind Direction Pro (Analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:06` | Rain sensor Sparc Fun (Count) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:07` | Rain sensor ESP32 (Count) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:08` | Windspeed daily Max (Sparc Fun) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:09` | Windspeed daily Min (Sparc Fun) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0A` | Windspeed daily Average (Sparc Fun |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0B` | Windspeed daily Max (Pro analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0C` | Windspeed daily Min (Pro analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0D` | Windspeed daily average (Pro analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0E` | Windspeed daily Max (Pro cnt) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0F` | Windspeed daily Min (Pro cnt) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:10` | Windspeed daily average (Pro cnt) |
+| GUID | Sensor index | Description |
+| :----: | :-----------: |--------------------------- |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | - | [Pi3 VSCP Daemon](pi3) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | - | [Pi3 machine](pi3) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | 0 | Pi3 Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | 0 | Pi3 CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | 0 | Pi3 GPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 0 | BME680 garage (temp,pressure,hygrometer,gas, dew-point, altitude) |	
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | 0 | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 0 |  Wind Speed Sparc Fun sensor (Count) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:02` | 0 |  Wind Speed Pro (Analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 0 | Wind Speed Pro (Count) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 1 | Windspeed daily Max (Pro cnt) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 2 |  Windspeed daily Min (Pro cnt) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 3 |  Windspeed daily average (Pro cnt) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:04` | 0 |  Wind Direction Sparc Fun (Analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:05` | 0 |  Wind Direction Pro (Analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:06` | 0 |  Rain sensor Sparc Fun (Count) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:07` | 0 |  Rain sensor ESP32 (Count) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:08` | 0 |  Windspeed daily Max (Sparc Fun) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:09` | 0 |  Windspeed daily Min (Sparc Fun) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0A` | 0 |  Windspeed daily Average (Sparc Fun |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0B` | 0 |  Windspeed daily Max (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0C` | 0 |  Windspeed daily Min (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:0D` | 0 |  Windspeed daily average (Pro analog) |
+
 
 #### Events
 
