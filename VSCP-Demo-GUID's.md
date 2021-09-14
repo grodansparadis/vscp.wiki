@@ -293,3 +293,5 @@ Software is here https://github.com/grodansparadis/vscp-python-sensorpuck |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:08` | RSSI |
 
+---
+
