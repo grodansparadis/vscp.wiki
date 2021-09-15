@@ -292,7 +292,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:01` | SMHI Weather forecasts |
 | `25:00:00:00:00:00:00:00:00:00:00:00:31:00:00:02` | YR Weather forecasts |
-| `25:00:00:00:00:00:00:00:00:00:00:00:33:00:00:03` | NOA Weather forecasts |
+| `25:00:00:00:00:00:00:00:00:00:00:00:33:00:00:03` | NOAA Weather forecasts |
 
 ---
 
