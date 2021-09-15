@@ -182,8 +182,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:00` | [Pi10](pi10) Heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:01` | [Pi10](pi10) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:02` | [Pi10](pi10) GPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:03` | [Pi10](pi10) Ground temperature (1-wire) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:04` | [Pi10](pi10) Air temperature (1-wire) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:03` | [Pi10](pi10) Ground temperature (1-wire). This sensor is located about 0.3 meters under the ground. |
+| `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:04` | [Pi10](pi10) Air temperature (1-wire). This sensor is located in the free air about 1 meter above the  ground sensor. |
 | `FF:FF:FF:FF:FF:FF:FF:FE:60:E3:27:1D:75:C3:00:05` | [Pi10](pi10) Illuminance East (lux) |
 
 ---
