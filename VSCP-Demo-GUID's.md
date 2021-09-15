@@ -65,7 +65,13 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | 0 | Pi3 Heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | 0 | Pi3 CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | 0 | Pi3 GPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 0 | BME680 garage (temp,pressure,hygrometer,gas, dew-point, altitude) |	
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 0 | Temperature in garage from BME680 (C) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6)|	
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 1 | Humidity in garage from BME680 (%) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=35 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type35)|
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 2 | Raw pressure in garage from BME680 (Pa) -  [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 3 | Sea level pressure in garage from BME680 (Pa) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)|
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 4 | Gas concentration in garage from BME680 (Ohm) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=18 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type18) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 5 | Altitude (calculated) in garage from BME680 (m) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=51 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type51) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 6 | Dew point in garage from BME680 (C) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=49 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type49) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | 0 | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 0 | Wind Speed Sparc Fun sensor (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 1 | Windspeed daily Max (Sparc Fun) |
