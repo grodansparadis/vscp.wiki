@@ -61,6 +61,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | GUID | Sensor index | Description |
 | :----: | :-----------: |--------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | - | [Pi3 VSCP Daemon](pi3) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:01:xx:xx` | - | [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) and devices on CAN4VSCP bus. |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | - | [Pi3 machine](pi3) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | 0 | Pi3 Heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | 0 | Pi3 CPU temperature |
@@ -96,19 +97,6 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 #### Events
 
-| Class/Type | Sensorindex | Description |
-| -------- | :---------: | ----------- |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6)  | 0 | Temperature in garage from BME680 (C) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=35 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type35)  | 1 | Humidity in garage from BME680 (%) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 2 | Raw pressure in garage from BME680 (Pa) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12)  | 3 | Sea level pressure in garage from BME680 (Pa) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=18 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type18)  | 4 | Gas concentration in garage from BME680 (Ohm) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=51 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type51)  | 5 | Altitude (calculated) in garage from BME680 (m) |
-| [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=49 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type49)  | 6 | Dew point in garage from BME680 (C) |
-
-  - Wind direction
-  - Wind Speed
-  - Rain
 
 ---
 
