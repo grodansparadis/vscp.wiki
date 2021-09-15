@@ -44,6 +44,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:01` | [Pi1 CPU temperature](pi1) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:40:59:96:00:02` | [Pi1 GPU temperature](pi1) |
 
+
 ---
 
 ### Raspberry Pi 2
@@ -53,6 +54,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
+| `FF:FF:FF:FF:FF:FF:FF:FF:61:00:08:01:92:AF:A8:10` | Digitemp DS2489 onewire reading - Green House |
+| `FF:FF:FF:FF:FF:FF:FF:FF:3C:00:08:01:92:9D:3D:10` | Digitemp DS2490 onewire reading - Office |
 
 ---
 
