@@ -72,7 +72,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 4 | Gas concentration in garage from BME680 (Ohm) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRICAL_RESISTANCE=18 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type18) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 5 | Altitude (calculated) in garage from BME680 (m) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ALTITUDE=51 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type51) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 6 | Dew point in garage from BME680 (C) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_DEWPOINT=49 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type49) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | 0 | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | 0 | upper temperature (Garage). NTC sensor |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:04` | 4 | Mounting box temperature (Garage). 1-wire sensor (DS18B20) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 0 | Wind Speed Sparc Fun sensor (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 1 | Windspeed daily Max (Sparc Fun) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:01` | 2 | Windspeed daily Min (Sparc Fun) |
