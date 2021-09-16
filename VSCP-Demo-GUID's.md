@@ -86,7 +86,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:02` | 0 | Wind Speed Pro (Analog) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:02` | 1 | Windspeed 24h Max (Pro analog) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 2 | Windspeed 24h Min (Pro analog) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:04` | 3 | Windspeed 24h average (Pro analog) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 3 | Windspeed 24h average (Pro analog) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 0 | Wind Speed Pro (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 1 | Windspeed 24h Max (Pro cnt) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:03` | 2 |  Windspeed 24h Min (Pro cnt) |
