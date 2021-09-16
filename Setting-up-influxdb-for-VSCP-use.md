@@ -62,15 +62,16 @@ Create  a bucket _vscptest_ we can use for some testing. You will delete it late
 
 ## Step 5 - Add some VSCP data
 
-Full info about adding data is [here]()
+Full info about adding data to influx is [here]()
 
-Before we can do anything useful we need to add some VSCP data to the bucket
+Before we can do anything useful we need to add some VSCP data to the bucket we created above.
 
 ## Step 6 - Query data
 
-Full info is [here](https://docs.influxdata.com/influxdb/v2.0/query-data/execute-queries/influx-query/)
+Full influx query info is [here](https://docs.influxdata.com/influxdb/v2.0/query-data/execute-queries/influx-query/)
 
 
+to be continure ....
 
 
 
