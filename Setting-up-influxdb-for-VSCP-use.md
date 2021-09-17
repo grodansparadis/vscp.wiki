@@ -173,6 +173,7 @@ from(bucket: "temperatures")
   |> mean()
 ```
 
+You can read more about transforming data [here](https://docs.influxdata.com/influxdb/v2.0/query-data/get-started/transform-data/).
 
 ## Step 7 - Delete the test bucket
 
