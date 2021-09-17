@@ -85,13 +85,13 @@ influx bucket list
 
 ## Step 5 - Add some (VSCP) data
 
-Full info about adding data to influx is [here](https://docs.influxdata.com/influxdb/v2.0/write-data/)
+Full info about adding data to influx is [here](https://docs.influxdata.com/influxdb/v2.0/write-data/) and [here](https://www.influxdata.com/blog/getting-started-writing-data-to-influxdb/)
 
 Before we can do anything useful we need to add some VSCP data to the bucket we created above. There are different formats you can enter data. One is the [line protocol](https://docs.influxdata.com/influxdb/v2.0/reference/syntax/line-protocol/). Flux is another way.
 
 The line format is simple to understand it is built like this
 
-measurement,tagpair,tagpair... filedpat,fieldpar,fieldpar timestamp
+measurement,tag-pair,tag-pair... field-pair,field-par,field-par timestamp
 
 Tags are value pairs that are indexed and therefore suitable for selection and search. Field are data belonging to a record. You can search on fields also but the search is much less efficient then on tags.
 
@@ -109,13 +109,24 @@ temp_garage,guid=FF:FF:FF:FF:FF:FF:FF:F5:11:00:00:00:00:00:00:03,sensorindex=0,u
   - **zone** Is the zone this sensor is located in.
   - **subzone** Is the subzone this sensor is located in.
 
+You can use the CLI to
 
+```
+influx write \
+  -b bucketName \
+  -o orgName \
+  -p ns \
+  --format=lp
+  -f /path/to/myLineProtocolData.txt
+```
+
+All you need to use influx write is to specify your bucket name -b, your org name -o, and your timestamp precision  -o, the format of your file. In our example, our file is in line protocol or --format=lp, and the path to your file. csv (comma separated values) is the other format.
 
 ## Step 6 - Query data
 
-Full influx query info is [here](https://docs.influxdata.com/influxdb/v2.0/query-data/execute-queries/influx-query/)
+Full influx query info is [here](https://docs.influxdata.com/influxdb/v2.0/query-data/execute-queries/influx-query/) and [here](https://docs.influxdata.com/influxdb/v2.0/query-data/)
 
-## Step XX - Delete the test bucket
+## Step 7 - Delete the test bucket
 
 Remove the test bucket with
 
