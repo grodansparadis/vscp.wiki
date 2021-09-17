@@ -126,6 +126,14 @@ All you need to use influx write is to specify your bucket name -b, your org nam
 
 Full influx query info is [here](https://docs.influxdata.com/influxdb/v2.0/query-data/execute-queries/influx-query/) and [here](https://docs.influxdata.com/influxdb/v2.0/query-data/)
 
+Show guid,value and unit for the temperature bucket in the last 10 minutes
+
+```
+from(bucket: "temperatures")
+  |> range(start: -10m)
+  |> keep(columns: ["guid","_value","unit"])
+```
+
 ## Step 7 - Delete the test bucket
 
 Remove the test bucket with
