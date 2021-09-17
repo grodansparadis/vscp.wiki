@@ -159,6 +159,21 @@ from(bucket: "temperatures")
 
 will also specify the sensor of the device which we want values from.
 
+You can get mean values over 5m intervales with
+
+```
+from(bucket: "temperatures")
+  |> range(start: -1h)
+  |> keep(columns: ["_time","guid","_value","sensorindex"])
+  |> filter(fn: (r) =>
+    r.guid == "25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02" and
+    r.sensorindex == "4"
+  )
+  |> window(every: 5m)
+  |> mean()
+```
+
+
 ## Step 7 - Delete the test bucket
 
 Remove the test bucket with
