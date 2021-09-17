@@ -134,6 +134,31 @@ from(bucket: "temperatures")
   |> keep(columns: ["guid","_value","unit"])
 ```
 
+Data for all sensors will be displays. With
+
+```
+from(bucket: "temperatures")
+  |> range(start: -10m)
+  |> keep(columns: ["guid","sensorindex","value"])
+  |> filter(fn: (r) =>
+    r.guid == "25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02" 
+  )
+```
+
+we will only get values for device 25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02. If it have several sensors (with different sensorindex) we will get all of them.
+
+```
+from(bucket: "temperatures")
+  |> range(start: -10m)
+  |> keep(columns: ["guid","sensorindex","value"])
+  |> filter(fn: (r) =>
+    r.guid == "25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02" and
+    r.sensorindex == "4"
+  )
+```
+
+will also specify the sensor of the device which we want values from.
+
 ## Step 7 - Delete the test bucket
 
 Remove the test bucket with
