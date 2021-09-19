@@ -50,13 +50,20 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 ### Raspberry Pi 2
 
-| GUID | Description |
-| ---- | --------------------------- |
-| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | [Pi2 VSCP Daemon](pi2) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | [Pi2 machine](pi2) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:04:01:xx:xx` | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:00` | Temperature Air south |
-
+| GUID | Sensorindex | Description |
+| :----: | :---------: |--------------------------- |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:00:xx:xx` | -- | [Pi2 VSCP Daemon](pi2) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:xx:xx` | -- | [Pi2 machine](pi2) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:01:xx:xx` | -- | Pi2 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Temperatures) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:00:00` | 0 | Pi2 Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:00:01` | 0 | Pi2 CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:C9:69:7A:00:02` | 0 | Pi2 GPU temperature |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 0 | Temperature Office |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 1 | Temperature Air south |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 2 | Temperature programmers desk |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 3 | Temperature lab desk |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 4 | Temperature Compost 1 |
+| `25:00:00:00:00:00:00:00:00:00:00:00:04:1:00:02` | 5 | Temperature Compost 2 |
 
 ---
 
