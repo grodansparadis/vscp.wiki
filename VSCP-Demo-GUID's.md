@@ -71,6 +71,10 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 | GUID | Sensor index | Description |
 | :----: | :-----------: |--------------------------- |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | - | [Pi3 machine](pi3) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | 0 | Pi3 Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | 0 | Pi3 CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | 0 | Pi3 GPU temperature |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:xx:xx` | - | [Pi3 VSCP Daemon](pi3) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:01:xx:xx` | - | [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) and devices on CAN4VSCP bus. |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:01` | 0 | Fist Rate Wind Speed (raw data) - [Accra counter module](https://www.grodansparadis.com/accra/accra.html) |
@@ -79,12 +83,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02` | 0 | Temperature Garage Upper - [Kelvin NTC10K module](https://www.grodansparadis.com/kelvinntc10k/kelvin_ntc10ka.html) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:02` | 4 | Temperature Garage Lower - [Kelvin NTC10K module](https://www.grodansparadis.com/kelvinntc10k/kelvin_ntc10ka.html) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:03` | 0 | Sparc Fun wind direction (raw data) - [Vilnius A/D module](https://www.grodansparadis.com/vilnius/vilnius.html) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:03` | 1 | First Rate Wind direction (raw data) - [Accra counter module](https://www.grodansparadis.com/accra/accra.html) |
-| `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:03` | 2 | First Rate Wind speed (raw data) - [Accra counter module](https://www.grodansparadis.com/accra/accra.html) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:xx:xx` | - | [Pi3 machine](pi3) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:00` | 0 | Pi3 Heartbeat |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:01` | 0 | Pi3 CPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:02` | 0 | Pi3 GPU temperature |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:03` | 1 | First Rate Wind direction (raw data) - [Vilnius A/D module](https://www.grodansparadis.com/accra/accra.html) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:05:01:00:03` | 2 | First Rate Wind speed (raw data) - [Vilnius A/D module](https://www.grodansparadis.com/accra/accra.html) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 0 | Temperature in garage from BME680 (C) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type6)|	
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 1 | Humidity in garage from BME680 (%) - [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_HUMIDITY=35 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type35)|
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:AF:06:38:00:03` | 2 | Raw pressure in garage from BME680 (Pa) -  [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_PRESSURE=12 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type12) |
