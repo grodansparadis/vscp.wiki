@@ -212,6 +212,9 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | GUID | Description |
 | ---- | --------------------------- |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:xx:xx` | [Pi11 VSCP Daemon](pi11) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:00` | [Pi11 VSCP Daemon](pi11) Heartbeat |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:01` | [Pi11 VSCP Daemon](pi11) CPU Temperature |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:02` | [Pi11 VSCP Daemon](pi11) GPU Temperature |
 
 ---
 
