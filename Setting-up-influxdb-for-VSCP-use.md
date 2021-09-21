@@ -175,6 +175,10 @@ from(bucket: "temperatures")
 
 You can read more about transforming data [here](https://docs.influxdata.com/influxdb/v2.0/query-data/get-started/transform-data/).
 
+## Step 8 - SQL Data
+
+influxdb can join data with SQL queries as described [here](https://docs.influxdata.com/influxdb/v2.0/query-data/flux/sql/?t=SQLite#join-sql-data-with-data-in-influxdb). This is perfect for VSCP where a lot of data is  stored in SQL format. 
+
 ## Step 7 - Delete the test bucket
 
 Remove the test bucket with
