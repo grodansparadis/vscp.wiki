@@ -1,1 +1,1 @@
-The VSCP Project (https://www.vscp.org) - Copyright © 2000-2021 Åke Hedman, [Grodans Paradis AB](https://www.grodansparadis.com)
+The VSCP Project (https://www.vscp.org) - Copyright © 2000-2021 Åke Hedman, [the VSCP Project](https://www.vscp.org)
