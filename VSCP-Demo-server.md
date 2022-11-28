@@ -28,13 +28,13 @@ sudo apt install mosquitto-clients
 After installation you can subscribe to events published on all VSCP topics with
 
 ```
-mosquitto_sub -h demo.vscp.org -p 1883 -t vscp/#
+mosquitto_sub -u vscp -P secret -h demo.vscp.org -p 1883 -t vscp/#
 ```
 
 or use 
 
 ```
-mosquitto_sub -h demo.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
+mosquitto_sub -u vscp -P secret -h demo.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
 ```
 
 to get the current fridge temperature in our kitchen.
