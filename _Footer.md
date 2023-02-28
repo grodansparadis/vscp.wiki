@@ -1,1 +1,1 @@
-The VSCP Project (https://www.vscp.org) - Copyright © 2000-2022 Åke Hedman, [the VSCP Project](https://www.vscp.org)
+The VSCP Project (https://www.vscp.org) - Copyright © 2000-2023 Åke Hedman, [the VSCP Project](https://www.vscp.org)
