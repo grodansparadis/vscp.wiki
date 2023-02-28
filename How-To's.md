@@ -10,11 +10,14 @@ Sorry for the lack of content here but things will be moved here as we go and I 
   - [[How to send Raspberry Pi CPU & GPU temperature readings to the VSCP daemon]]
 
 ## Hardware
+  - [HAN P1 interface](https://grodansparadis.com/wordpress/?p=5039) - Smart Power Meter
   - [The story about an old Fridge](https://grodansparadis.com/wordpress/?p=5251)
   - [Refrigerator project, part 1 + 2](https://grodansparadis.com/wordpress/?p=2324)
   - [Refrigerator project, part 3](https://grodansparadis.com/wordpress/?p=2327)
   - [Refrigerator project, part 4](https://grodansparadis.com/wordpress/?p=2343)
 
 ## Tools
+
 ### Influxdb
   - [[Setting up influxdb for VSCP use]]
+  - [Influxdb and letsencrypt](https://grodansparadis.com/wordpress/?p=5342)  
