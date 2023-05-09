@@ -10,7 +10,7 @@
 ## CAN4VSCP
 
   - **Q**: Why is the bitrate for CAN4VSCP 125 kbps and not variable.
-  - **A**: The thought is to minimize parameters a user has to set when installing units. Now connect a device to the bus and it will work. 125 kbps give 500 meter for the network, a reasonable speed, and is not that critical with terminations (yes they should still be there at both ends). 
+  - **A**: The thought is to minimize parameters a user has to set when installing units. Now connect a device to the bus and it will work. 125 kbps give 500 meter for the network, a reasonable speed, and is not that critical with terminations (yes they should still be there at both ends but things might work also without them). 
 
 ## Raspberry Pi
 
