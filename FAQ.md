@@ -1,5 +1,12 @@
 # FAQ - Frequently Asked Questions
 
+## VSCP Protocol
+  - **Q**: How does the register abstraction model map to my firmwares variables and data.
+  - **A**: The first thing to understand is that the register abstraction model **is an abstraction**. It is just a way to present and handle data. In VSCP everything is present as bytes in this register space and we can implement two operations to read/write these bytes. But this does **not** have to be the same as the way you firmware store things. Take for instance a signed 32-bit value that is used in your application. You work with this value in your code as an int32_t but when presenting the value to the outer world it should be presented as four bytes with MSB in the firsts byte. This is true for writing the variable as well as reading it. Note also that VSCP uses big endian byte order and you application may use little endian. Upper layers of VSCP handle strings, floats etc by combining the bytes in register space.
+
+  - **Q**: Why is the register space there
+  - **A**: A register with byte width can be handle by lower end firmware as well as higher end firmware. All you need to handle it is to implement a read and a write function. Even the lowest possible setup usually can handle this. Mapping other data and variables onto this register space let capable and not so capable systems handle application data. The standard register space provide info to let higher end tools to get access to this space.
+
 ## CAN4VSCP
 
   - **Q**: Why is the bitrate for CAN4VSCP 125 kbps and not variable.
