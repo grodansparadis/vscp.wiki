@@ -19,4 +19,6 @@
 
 ## MQTT
   - **Q**: The vscp daemon is disconnected periodically from the MQTT broker.
-  - **A**: You may have two MQTT clients using the same clientID. That’s not allowed and MQTT will immediately disconnect one of the clients,
+  - **A**: You may have two MQTT clients using the same clientID. That’s not allowed and MQTT will immediately disconnect one of the clients. 
+           Check that all drivers and each daemon or other client thta connects to the same MQTT broker have unique client id's. If you leave 
+           client id's blank random ones will be generated for you wgich prevent this problem but may make it harder to debug problems.
