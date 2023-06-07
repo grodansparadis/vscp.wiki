@@ -7,6 +7,11 @@
   - **Q**: Why is the register space there
   - **A**: A register with byte width can be handle by lower end firmware as well as higher end firmware. All you need to handle it is to implement a read and a write function. Even the lowest possible setup usually can handle this. Mapping other data and variables onto this register space let capable and not so capable systems handle application data. The standard register space provide info to let higher end tools to get access to this space.
 
+## VSCP Daemon
+
+  - **Q**: Debugging a running VSCP daemon.
+  - **A**: You can investigate the log if the seruce with **journalctl -feu vscpd.service** most of the time you get a clue of the problem from this. Also the logfiles under /var/log/vscp is helpful. You can increase the debug level as of your needs in the config files. If you still get stuck you can get help on the [VSCP discussion list](https://groups.google.com/g/vscp-very-simple-control-protocol).
+
 ## CAN4VSCP
 
   - **Q**: Why is the bitrate for CAN4VSCP 125 kbps and not variable.
