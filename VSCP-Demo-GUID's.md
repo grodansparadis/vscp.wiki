@@ -251,6 +251,16 @@ vscpData[2] - Input states
 | 6 | Unused |
 | 7 | PIR Office door |
 
+#### Temperatures CLASS2.MEASUREMENT, TYPE=Temperature (1040/6)
+
+**GUID:** 25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:02
+
+From 1-Wire sensor on Raspberry Pi
+
+| Sensor index | Description |
+| ----- | ----------- |
+| 6 | Temperature in degrees Celsius main entrance |
+| 0 | Temperature in degrees Celsius office entrance |
 
 ---
 
