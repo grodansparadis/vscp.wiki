@@ -216,6 +216,21 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:01` | [Pi11 VSCP Daemon](pi11) CPU Temperature |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:02` | [Pi11 VSCP Daemon](pi11) GPU Temperature |
 
+#### CLASS1.INFORMATION, TYPE=ON
+
+PIR and Door sensors
+
+| Index | Description |
+| ----- | ----------- |
+| 0 | Office door sensor |
+| 1 | Cellar door upper sensor|
+| 2 | Front door sensor |
+| 3 | Unused |
+| 4 | PIR Upper Cellar door |
+| 5 | PIR Main entrance |
+| 6 | Unused |
+| 7 | PIR Office door |
+
 ---
 
 ### Raspberry Pi 12
