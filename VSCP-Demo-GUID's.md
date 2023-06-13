@@ -218,6 +218,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 
 #### CLASS1.INFORMATION, TYPE=ON (20,3) and CLASS1.INFORMATION, TYPE=OFF (20,4)
 
+**GUID:** 25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01
+
 PIR and door sensors value change
 
 | Index | Description |
@@ -232,6 +234,8 @@ PIR and door sensors value change
 | 7 | PIR Office door |
 
 #### CLASS1.DATA, TYPE=I/O (15,1)
+
+**GUID:* 25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01
 
 PIR and door sensors status (every second)
 
