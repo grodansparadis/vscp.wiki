@@ -216,9 +216,9 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:01` | [Pi11 VSCP Daemon](pi11) CPU Temperature |
 | `25:00:00:00:00:00:00:00:00:00:00:00:0D:00:00:02` | [Pi11 VSCP Daemon](pi11) GPU Temperature |
 
-#### CLASS1.INFORMATION, TYPE=ON
+#### CLASS1.INFORMATION, TYPE=ON (20,3) and CLASS1.INFORMATION, TYPE=OFF (20,4)
 
-PIR and Door sensors
+PIR and door sensors value change
 
 | Index | Description |
 | ----- | ----------- |
@@ -230,6 +230,27 @@ PIR and Door sensors
 | 5 | PIR Main entrance |
 | 6 | Unused |
 | 7 | PIR Office door |
+
+#### CLASS1.DATA, TYPE=I/O (15,1)
+
+PIR and door sensors status (every second)
+
+CLASS1.DATA, Type=1, I/O
+vscpData[0] - Datacoding
+vscpData[1] - Output states
+vscpData[2] - Input states
+
+| Bit | Description |
+| ----- | ----------- |
+| 0 | Office door sensor |
+| 1 | Cellar door upper sensor|
+| 2 | Front door sensor |
+| 3 | Unused |
+| 4 | PIR Upper Cellar door |
+| 5 | PIR Main entrance |
+| 6 | Unused |
+| 7 | PIR Office door |
+
 
 ---
 
