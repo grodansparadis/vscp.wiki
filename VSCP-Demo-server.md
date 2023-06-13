@@ -1,6 +1,6 @@
 # VSCP Demo server
 
-** The demo server is currently not on line, please use [](test.mosquitto.org) instead. **
+** The demo server is currently not on line, please use [test.mosquitto.org](test.mosquitto.org) instead. **
 
 The VSCP demo server is located at **demo.vscp.org**  It is to be used for demo purposes only. It can't be used for mission critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
 
