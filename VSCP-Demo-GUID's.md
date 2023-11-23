@@ -280,6 +280,19 @@ From 1-Wire sensor on Raspberry Pi
 
 ---
 
+### Rock1 - Rock 4C+
+
+| GUID | Description |
+| ---- | --------------------------- |
+| `25:00:00:00:00:00:00:00:00:00:00:00:0F:00:xx:xx` | [rock1 VSCP Daemon](rock1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:2E:F2:AB:AE:22:B0:xx:xx` | [rock1 machine](rock1) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:2E:F2:AB:AE:22:B0:00:00` | [rock1] Heartbeat |
+| `FF:FF:FF:FF:FF:FF:FF:FE:2E:F2:AB:AE:22:B0:00:01` | [rock1] CPU temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:2E:F2:AB:AE:22:B0:00:02` | [rock1] GPU temperature |
+
+---
+
+
 ### Misc
 
 | GUID | Description |
