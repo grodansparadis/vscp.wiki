@@ -2,6 +2,7 @@
 
  - [[Development]]
  - [[Hardware]]
+ - [[VSCP Works+]]
  - [[Demo]]
  - [[node-red]]
  - [[MQTT]]
