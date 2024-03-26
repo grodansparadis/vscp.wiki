@@ -13,5 +13,8 @@ Set the configuration string for the driver. This string is defined for each dri
 This is a 32-bit value that you can set for the driver. Bits have different meaning for different CANAL drivers. You can enter the value as hexadecimal by preceding the value with "ox" or binary by preceding the value with "0b" or octal by précising the value with "0o" or just as a decimal value.
 
 ## Data rate
-Rarely used but can be used to set data rate for the driver.  The parameter is normally set in the configuration string.
+Rarely used but can be used to set data rate for the driver.  The parameter is normally set in the configuration string. The test button can be used to see if the driver really is a CANAL driver and that it is available.
+
+## Filter wizard
+You can use the filter wizard to set an incoming filter (or use the input fields directly). It consists of a filter and a mask.
 
