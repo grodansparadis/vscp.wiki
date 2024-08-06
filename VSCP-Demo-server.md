@@ -86,6 +86,19 @@ is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) 
 
 So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
 
+## Python sample
+
+The following is a python sample using the [paho.mqtt library](https://pypi.org/project/paho-mqtt/). It subscribes to events from some PIR and door sensors that send [CLASS1.INFORMATION ON/OFF events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3) when triggered. Sensor index is in the first byte, and you can find more information about which sensor is which [here](https://github.com/grodansparadis/vscp/wiki/VSCP-Demo-GUID%27s#raspberry-pi-11)
+
+If you subscribe to 
+
+    client.subscribe("vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/15/1/#", 0) 
+
+you will get a [CLASS1.DATA, I/O event](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type1) each second that holds the current state for the sensors.
+
+Two ways to get the same information.
+
+
 ```php
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
@@ -113,6 +126,7 @@ if __name__ == '__main__':
 
     client.subscribe("vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/20/3/#", 0) // ON
     client.subscribe("vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/20/4/#", 0) // OFF
+    #client.subscribe(""vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/15/1/#",0) // Sensor state
 
     while client.loop() == 0:
       pass
