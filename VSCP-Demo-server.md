@@ -1,13 +1,9 @@
 # VSCP Demo server
 
------
-**The demo server is currently not available, please use [test.mosquitto.org](test.mosquitto.org) until we can setup a new demo server.**
------
-
-The VSCP demo server is located at **demo.vscp.org**  It is to be used for demo purposes only. It can't be used for mission critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
+The VSCP demo server is located at **mqtt.vscp.org**  It is to be used for demo purposes only. It can't be used for mission-critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
 
 ```
-demo.vscp.org
+mqtt.vscp.org
 tcp/ip port 1883 - no TLS, need authentication
 tcp/ip port 8883 . TLS, need authentication
 websocket port 9001 - no TLS, need authentication
@@ -23,22 +19,22 @@ password: secret
 
 #### Mosquitto
 
-On linux install mosquitto client package with 
+On Linux install mosquitto client package with 
 
 ```
 sudo apt install mosquitto-clients
 ```
 
-After installation you can subscribe to events published on all VSCP topics with
+After installation, you can subscribe to events published on all VSCP topics with
 
 ```
-mosquitto_sub -u vscp -P secret -h demo.vscp.org -p 1883 -t vscp/#
+mosquitto_sub -u vscp -P secret -h mqtt.vscp.org -p 1883 -t vscp/#
 ```
 
 or use 
 
 ```
-mosquitto_sub -u vscp -P secret -h demo.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
+mosquitto_sub -u vscp -P secret -h mqtt.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
 ```
 
 to get the current fridge temperature in our kitchen.
@@ -89,6 +85,41 @@ is used as a basis for all GUID's. A driver use the two LSB bytes (XX:XX above) 
 **note**: The above is the schema we use in our house. You are free to setup any schema you like in your own setup of course. There is millions of possibilities.
 
 So here is a list of the events and GUID's you may see on the **vscp/#** topic. I will add to this list as we go.
+
+```php
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+A small example subscriber
+"""
+import paho.mqtt.client as paho
+
+def on_message(mosq, obj, msg):
+    print("%-20s %d %s" % (msg.topic, msg.qos, msg.payload))
+    mosq.publish('pong', 'ack', 0)
+
+def on_publish(mosq, obj, mid):
+    pass
+
+if __name__ == '__main__':
+    client = paho.Client()
+    client.on_message = on_message
+    client.on_publish = on_publish
+
+    client.username_pw_set(username="vscp", password="secret")
+
+    #client.tls_set('root.ca', certfile='c1.crt', keyfile='c1.key')
+    client.connect("mqtt.vscp.org", 1883, 60)
+
+    client.subscribe("vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/20/3/#", 0) // ON
+    client.subscribe("vscp/25:00:00:00:00:00:00:00:00:00:00:00:0D:02:00:01/20/4/#", 0) // OFF
+
+    while client.loop() == 0:
+      pass
+
+# vi: set fileencoding=utf-8 :
+
+```
 
 ### Events on the Demo server
 
