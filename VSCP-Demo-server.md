@@ -145,6 +145,7 @@ Live data is currently pushed from the following sources.
   - VSCP events from [[Pi4]] - Fridge and refrigerator control in our kitchen.
   - VSCP events from [[Pi5]] - Furnace control and water usage in our house.
   - VSCP events from [[Pi6]] - Electrical usage.
+  - VSCP events from [[Pi11]] - Door and PIR sensors.
 
 
 
