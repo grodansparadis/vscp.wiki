@@ -103,7 +103,7 @@ Two ways to get the same information.
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-A small example subscriber
+A simple VSCP demo server MQTT subscriber
 """
 import paho.mqtt.client as paho
 
