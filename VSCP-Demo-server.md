@@ -99,7 +99,7 @@ you will get a [CLASS1.DATA, I/O event](https://grodansparadis.github.io/vscp-do
 Two ways to get the same information.
 
 
-```php
+```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
@@ -137,9 +137,9 @@ if __name__ == '__main__':
 
 ### node.js example
 
-This sample subscribe to a temperature event for the garage that is sent from the sensor every minute. See the code for mor info.
+This sample subscribes to a temperature event for the garage that is sent from the sensor every minute. See the code for mor info.
 
-```
+```node.js
 /*
   This sample connects to the VSCP demo mqtt server and subscribe to events from a
   sensor located in the upper floor of the garage.
