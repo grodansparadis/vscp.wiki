@@ -1,6 +1,8 @@
-# VSCP Demo server
+# VSCP Demo servers
 
-The VSCP demo server is located at **mqtt.vscp.org**  It is to be used for demo purposes only. It can't be used for mission-critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
+The demo server is located at https://demo.vscp.org  You gave some simple demos here.
+
+The VSCP demo MQTT server is located at **mqtt.vscp.org**  It is to be used for demo purposes only. It can't be used for mission-critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
 
 ```
 mqtt.vscp.org
