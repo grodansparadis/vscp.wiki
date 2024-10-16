@@ -177,6 +177,13 @@ Event is sent from a Kelvin NTC10K when the boiler core temp is below the set hy
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
 
+#### Count - [CLASS1.MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement) 0x000A, 10
+Type: [COUNT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type1) 0x0001, 1
+
+**GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:05
+
+Warm water usage counter value. One count for every ten liters.
+
 ---
 
 ### Raspberry Pi 6
