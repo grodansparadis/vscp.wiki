@@ -135,8 +135,10 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:00` | Heartbeat from Pi4 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:01` | CPU temperature of Pi4 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:0A:11:62:00:02` | GPU Temperature of Pi4 |
+| `25:00:00:00:00:00:00:00:00:00:00:00:06:02:00:08` | BME680 sensor |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:01:xx:xx` | Pi4 - [CAN4VSCP driver](https://github.com/grodansparadis/vscpl1drv-can4vscp) interface (Kitchen) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:06:02:xx:xx` | Pi4 - Level I logger interface |
+
 
 ---
 
