@@ -150,13 +150,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:01` | [Pi5](pi5) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:02` | [Pi5](pi5) GPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:03` | [Pi5](pi5) Furnace smoke gas temperature. |
-| `FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06` | Kelvin module: Sensorindex = 1, Boiler core temperature |
-| `FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06` | Kelvin module: Sensorindex = 2, Boiler container temperature |
-| `FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06` | Kelvin module: Sensorindex = 3, Warm water out temperature |
-| `FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06` | Kelvin module: Sensorindex = 4, Cold water out temperature |
-| `FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06` | Kelvin module: Sensorindex = 5, Washing room temperature |
 
-#### Temperatures CLASS§.MEASUREMENT, TYPE=Temperature (10/6)
+#### Temperatures CLASS1.MEASUREMENT, TYPE=Temperature (10/6)
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
 
@@ -169,6 +164,18 @@ Reading from Kelvin NTC10K module
 | 3 | Warm water out temperature in degrees Celsius. |
 | 4 | Cold water out temperature in degrees Celsius. |
 | 5 | Washing room temperature in degrees. |
+
+#### Turn off - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) 0x0006, 6
+
+Event is sent from a Kelvin NTC10K when the boiler core temp is above the set max value. It is sent every second as long as this condition holds. Nodes that acknowledge this event (here a Paris relay node) respond with a Class: [CLASS1.INFORMATION](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information) 0x0014, 20,  Type: [ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type5) 0x0005, 5, event.
+
+**GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
+
+#### Turn on - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) 0x0005, 5
+
+Event is sent from a Kelvin NTC10K when the boiler core temp is below the set hysteresis value. It is sent every second as long as this condition holds. Nodes that acknowledge this event (here a Paris relay node) respond with a Class: [CLASS1.INFORMATION](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information) 0x0014, 20,  Type: [ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3) 0x0003, 3, event.
+
+**GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
 
 ---
 
