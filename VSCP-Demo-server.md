@@ -39,7 +39,7 @@ or use
 mosquitto_sub -u vscp -P secret -h mqtt.vscp.org -p 1883 -t vscp/25:00:00:00:00:00:00:00:00:00:00:00:06:01:00:01/1040/6/1/2/#
 ```
 
-to get the current fridge temperature in our kitchen.
+to get the current fridge temperature in our kitchen (**60 second update interval**).
 
 #### MQTT.js
 
