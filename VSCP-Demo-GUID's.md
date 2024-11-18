@@ -111,7 +111,9 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:06` | 0 |  Rain sensor Sparc Fun (Count) |
 | `25:00:00:00:00:00:00:00:00:00:00:00:05:00:01:07` | 0 |  Rain sensor ESP32 (Count) |
 
+### Modules
 
+### Events
 
 
 #### Events
@@ -178,19 +180,21 @@ Reading from Kelvin NTC10K module
 | 4 | Cold water out temperature in degrees Celsius. |
 | 5 | Washing room temperature in degrees. |
 
-#### Turn off - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) 0x0006, 6
+#### Events 
+
+##### Turn off - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) 0x0006, 6
 
 Event is sent from a Kelvin NTC10K when the boiler core temp is above the set max value. It is sent every second as long as this condition holds. Nodes that acknowledge this event (here a Paris relay node) respond with a Class: [CLASS1.INFORMATION](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information) 0x0014, 20,  Type: [ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type5) 0x0005, 5, event.
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
 
-#### Turn on - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) 0x0005, 5
+##### Turn on - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) 0x0005, 5
 
 Event is sent from a Kelvin NTC10K when the boiler core temp is below the set hysteresis value. It is sent every second as long as this condition holds. Nodes that acknowledge this event (here a Paris relay node) respond with a Class: [CLASS1.INFORMATION](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information) 0x0014, 20,  Type: [ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3) 0x0003, 3, event.
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
 
-#### Count - [CLASS1.MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement) 0x000A, 10
+##### Count - [CLASS1.MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement) 0x000A, 10
 Type: [COUNT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type1) 0x0001, 1
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:05
@@ -212,6 +216,10 @@ Warm water usage counter value. One count for every ten liters.
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:04` | Pi6 Illuminance west (lux) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:05` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
+
+#### Modules
+
+#### Events
 
 ---
 
