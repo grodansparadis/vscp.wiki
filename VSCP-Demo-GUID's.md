@@ -153,6 +153,17 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:02` | [Pi5](pi5) GPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:03` | [Pi5](pi5) Furnace smoke gas temperature. |
 
+#### Modules
+
+| nodeid | Module |
+| ---- | --------------------------- |
+| 1 | Beijing IO Controller |
+| 2 | Vilnius A/D module |
+| 3 | Kelvin NTC10K (furnace) |
+| 4 | Paris Relay controller (water, exterior lamp) |
+| 5 | Accra Counter module (water) |
+| 6 | Kelvin NTC10K (water) |
+
 #### Temperatures CLASS1.MEASUREMENT, TYPE=Temperature (10/6)
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
