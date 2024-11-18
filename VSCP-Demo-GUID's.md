@@ -166,6 +166,8 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | 5 | Accra Counter module (water) |
 | 6 | Kelvin NTC10K (water) |
 
+#### Events 
+
 #### Temperatures CLASS1.MEASUREMENT, TYPE=Temperature (10/6)
 
 **GUID:** FF:FF:FF:FF:FF:FF:FF:F5:01:00:00:00:00:00:00:06
@@ -180,7 +182,7 @@ Reading from Kelvin NTC10K module
 | 4 | Cold water out temperature in degrees Celsius. |
 | 5 | Washing room temperature in degrees. |
 
-#### Events 
+
 
 ##### Turn off - [CLASS1.CONTROL](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control) 0x001E, 30, Type: [TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) 0x0006, 6
 
