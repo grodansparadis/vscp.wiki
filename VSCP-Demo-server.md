@@ -22,6 +22,8 @@ The tcp/ip server interface is located at **vscp1.vscp.org** och the VSCP standa
 
 Info about the tcp/ip interface driver for the [VSCP daemon](https://grodansparadis.github.io/vscp/#/) can be found [here](https://github.com/grodansparadis/vscpl2drv-tcpipsrv)
 
+obid of sent events are set to the client-id of the tcp/ip interface if set to zero. 
+
 ```
 Server: vscp1.vscp.org
 Port: 9598
