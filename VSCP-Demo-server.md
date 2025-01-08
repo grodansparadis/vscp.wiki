@@ -18,7 +18,7 @@ password: secret
 ```
 ## tcp/ip
 
-The tcp/ip server interface is located at **vscp1.vscp.org** och the VSCP standard port **9598**.  Username is **vscp** and password is **secret**. The tcp/ip interface subscribe to the **vscp/#** topic of the demo mqtt server so events generated in the demo setup can also ve fetched from the tcp/ip interface. All tcp/ip clients also subscribe/publish to a topic **tcpipsrv** so VSCP events published here on binary,text, JSON or XML format will appear on the tcp/ip channels as well as events sent on the tcp/ip interface.
+The tcp/ip server interface is located at **vscp1.vscp.org** och the VSCP standard port **9598**.  Username is **vscp** and password is **secret**. The tcp/ip interface subscribe to the **vscp/#** topic of the demo mqtt server so events generated in the demo setup can also ve fetched from the tcp/ip interface. All tcp/ip clients also subscribe/publish to a topic **tcpipsrv** so VSCP events published here on binary, text, JSON or XML format will appear on the tcp/ip channels as well as events sent on the tcp/ip interface.
 
 Info about the tcp/ip interface driver for the [VSCP daemon](https://grodansparadis.github.io/vscp/#/) can be found [here](https://github.com/grodansparadis/vscpl2drv-tcpipsrv)
 
@@ -29,6 +29,14 @@ Server: vscp1.vscp.org
 Port: 9598
 user: vscp
 pass: secret
+
+Publish topics
+--------------
+tcpipdrv        Common subscribe and publish topic. Subscribe accepts all formats. Publish is JSON.
+tcpipdrv.json   Publish sent event on tycp/ip channel on JSON format
+tcpipdrv-xml    Publish sent event on tycp/ip channel on XML format
+tcpipdrv-str    Publish sent event on tycp/ip channel on string format
+tcpipdrv-bin    Publish sent event on tycp/ip channel on binary format
 ```
 
 ## Clients
