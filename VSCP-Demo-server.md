@@ -2,7 +2,9 @@
 
 The demo server is located at https://demo.vscp.org  You gave some simple demos here.
 
-The VSCP demo MQTT server is located at **mqtt.vscp.org**  It is to be used for demo purposes only. It can't be used for mission-critical tasks. Also https://test.mosquitto.org is available. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
+## MQTT
+
+The VSCP demo MQTT server is located at **mqtt.vscp.org**  It is to be used for demo purposes only. It can't be used for mission-critical tasks. A mirror is available at the [test.mosquitto.org](https://test.mosquitto.org/) server )same topics as described below). Follow the link info about ports etc.
 
 ```
 mqtt.vscp.org
@@ -14,6 +16,9 @@ websocket port 9901 - TLS, need authentication
 username: vscp
 password: secret
 ```
+## tcp/ip
+
+The tcp/ip server interface is located at **vscp1.vscp.org** och the VSCP standard port 9598.  Username is **vscp** and password is **secret**. The tcp/ip interface subscribe to the **vscp/#** topic of the demo mqtt server so events generated in the demo setup can also ve fetched from the tcp/ipo interface. All tcp/ip clients also subscribe/publish to a topic **tcpipsrv** so VSCP events published here on binary,text, JSON or XML format will appear on the tcp/ip channels as well as events sent on the tcp/ip interface.
 
 ## Clients
 
