@@ -6,7 +6,7 @@ CAN4VSCP is a CAN based bus. This is the same communication system that is used 
 
 CAT5e cable or better should be used. The most important thing with the selected cable is that CANH/CANL should be on a twisted pair.
 
-{{:rj11.png?300|}}
+
 
 ## Pinout RJ-XX 
 
@@ -24,13 +24,13 @@ CAN4VSCP modules use an RJ-45 contact to connect to the communication bus. Norma
 | 8	|  GND	|	|	| RJ-45	| Brown |
 
 
-!()[https://grodansparadis.github.io/vscp-doc-spec/images/0_home_akhe_vscp_spec_images_rj45.jpg]
+![](https://grodansparadis.github.io/vscp-doc-spec/images/0_home_akhe_vscp_spec_images_rj45.jpg)
 
 ## Termination 
 
 The CAN4VSCP bus should be terminated with a 120 ohms resistor at both ends of the bus.
 
-{{:wiki:2014-03-17_11-30-20.png|}}
+![](https://www.grodansparadis.com/images/2014-03-17_11-30-20.png) 
 
 Terminators are needed to cancel signal echos in the cable. In short, you get less noise in the cable if you use them. It is recommended to use them even if at 125 kbit it is possible that your bus will work correctly anyway in a silent environment.
 
@@ -38,7 +38,7 @@ Terminators are needed to cancel signal echos in the cable. In short, you get le
 
 CAN4VSCP always communicate with 125 Kbps. This means that if you use a good quality cable, it can be up to a maximum of 500 meters using AWG24 or similar (CAT5). Actual length depend on the environment and other parameters. Drops with a maximum length of 24 meters can be taken from this cable, and the sum of all drops must not exceed a total of 120 meters.
 
-{{:wiki:drops.jpg|}}
+![](https://www.grodansparadis.com/images/drops.jpg)
 
 ## Best practice
 
@@ -58,24 +58,24 @@ Corrigan's classic paper)[http://www.ti.com/lit/an/slla270/slla270.pdf] is the f
 
 ## Practical 
 
-{{:wiki:can4vscp_cabling1.jpg?600|}}
+![](https://www.grodansparadis.com/images/can4vscp_cabling1.jpg)
 
-The easiest and cheapest way to connect CAN4VSCP devices together is to use standard Ethernet cables and connectors. Use one [[https://www.google.se/search?q=t-connector+rj-45&biw=1366&bih=601&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIgL2hhpSSyAIVBN4sCh157AWK#imgrc=I7Ez8qKrK3OYmM%3A|T-connector]] at each node and use a short [[https://www.google.se/search?q=patch+cable&source=lnms&tbm=isch&sa=X&ved=0CAcQ_AUoAWoVChMI6JuQm5SSyAIVwloUCh18FAdt&biw=1366&bih=601#imgrc=3-xVBl7-ssJn1M%3A|patch cable]] (must be >= 0.3m) to connect to the node. And then use standard Ethernet cables to connect [[http://www.frogshop.se/index.php?route=product/product&path=62_63&product_id=61|T-connectors]] together. Each T-connector counts as a drop in your wiring budget.
+The easiest and cheapest way to connect CAN4VSCP devices together is to use standard Ethernet cables and connectors. Use one T-connector at each node and use a short patch cable (should be >= 0.3m) to connect to the node. And then use standard Ethernet cables to connect T-connectors together. Each T-connector counts as a drop in your wiring budget.
 
-{{:wiki:can4vscp_cabling4.jpg?600|}}
+![](https://www.grodansparadis.com/images/can4vscp_cabling4.jpg)
 
-You must remember to add a [[http://www.frogshop.se/index.php?route=product/product&path=62_63&product_id=71|terminator]] at both ends (the last t-connectors on your bus).
+You must remember to add a terminator at both ends (the last t-connectors on your bus).
 
-{{:wiki:terminator_small.jpg?600|}}
+![](https://www.grodansparadis.com/images/terminator_small.jpg)
 
-This is how our ready-made [[http://www.frogshop.se/index.php?route=product/product&path=62_63&product_id=71|terminator]] looks like.
+This is how our ready-made RJ-45 terminator looks like.
 
-{{:wiki:can4vscp_cabling6.jpg?600|}}
+![](https://www.grodansparadis.com/images/can4vscp_cabling6.jpg)
 
 This is a setup for two devices.
 
-{{:rj45-breakout_explained.png?600|}}
+![](https://www.grodansparadis.com/images/rj45-breakout_explained.png)
 
-Somewhere you have to supply power to the bus. This is easily solved with a [[http://www.frogshop.se/index.php?route=product/product&path=62_63&product_id=60|RJ45 terminal block]] as of above which you just add to one [[http://www.frogshop.se/index.php?route=product/product&path=62_63&product_id=61|T-connector block]] just as a node.
+Somewhere you have to supply power to the bus. This is easily solved with a RJ45 terminal block as of above, which you just add to one T-connector block just as a node.
 
-A guide on troubleshooting CAN can be found [[http://www.esd-electronics-usa.com/Shared/Library/CAN-Troubleshooting-Guide.pdf|here]] and [[http://www.esd-electronics-usa.com/CAN-Bus-Troubleshooting-Guide.html|here]]
+A guide on troubleshooting CAN can be found [here](http://www.esd-electronics-usa.com/Shared/Library/CAN-Troubleshooting-Guide.pdf) and [here]http://www.esd-electronics-usa.com/CAN-Bus-Troubleshooting-Guide.html)
