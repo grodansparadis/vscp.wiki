@@ -24,13 +24,13 @@ CAN4VSCP modules use an RJ-45 contact to connect to the communication bus. Norma
 | 8	|  GND	|	|	| RJ-45	| Brown |
 
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images/0_home_akhe_vscp_spec_images_rj45.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images/0_home_akhe_vscp_spec_images_rj45.jpg)
 
 ## Termination 
 
 The CAN4VSCP bus should be terminated with a 120 ohms resistor at both ends of the bus.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//2014-03-17_11-30-20.png) 
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//2014-03-17_11-30-20.png) 
 
 Terminators are needed to cancel signal echos in the cable. In short, you get less noise in the cable if you use them. It is recommended to use them even if at 125 kbit it is possible that your bus will work correctly anyway in a silent environment.
 
@@ -38,7 +38,7 @@ Terminators are needed to cancel signal echos in the cable. In short, you get le
 
 CAN4VSCP always communicate with 125 Kbps. This means that if you use a good quality cable, it can be up to a maximum of 500 meters using AWG24 or similar (CAT5). Actual length depend on the environment and other parameters. Drops with a maximum length of 24 meters can be taken from this cable, and the sum of all drops must not exceed a total of 120 meters.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images/drops.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images/drops.jpg)
 
 ## Best practice
 
@@ -58,23 +58,23 @@ Corrigan's classic paper)[http://www.ti.com/lit/an/slla270/slla270.pdf] is the f
 
 ## Practical 
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//can4vscp_cabling1.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//can4vscp_cabling1.jpg)
 
 The easiest and cheapest way to connect CAN4VSCP devices together is to use standard Ethernet cables and connectors. Use one T-connector at each node and use a short patch cable (should be >= 0.3m) to connect to the node. And then use standard Ethernet cables to connect T-connectors together. Each T-connector counts as a drop in your wiring budget.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//can4vscp_cabling4.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//can4vscp_cabling4.jpg)
 
 You must remember to add a terminator at both ends (the last t-connectors on your bus).
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//terminator_small.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//terminator_small.jpg)
 
 This is how our ready-made RJ-45 terminator looks like.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//can4vscp_cabling6.jpg)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//can4vscp_cabling6.jpg)
 
 This is a setup for two devices.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//rj45-breakout_explained.png)
+![](https://raw.githubusercontent.com/grodansparadis/vscp/refs/heads/master/docs/images//rj45-breakout_explained.png)
 
 Somewhere you have to supply power to the bus. This is easily solved with a RJ45 terminal block as of above, which you just add to one T-connector block just as a node.
 
