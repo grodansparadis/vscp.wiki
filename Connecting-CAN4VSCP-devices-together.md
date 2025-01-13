@@ -40,7 +40,7 @@ CAN4VSCP always communicate with 125 Kbps. This means that if you use a good qua
 
 {{:wiki:drops.jpg|}}
 
-## Best practice =====
+## Best practice
 
 Even if it is possible to have cable lengths up to 500 meters, it is better to stay at shorter distances to have some margins. Here are some guidelines for a reliable set up
 
