@@ -24,7 +24,7 @@ CAN4VSCP modules use an RJ-45 contact to connect to the communication bus. Norma
 | 8	|  GND	|	|	| RJ-45	| Brown |
 
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//0_home_akhe_vscp_spec_images_rj45.jpg)
+![](https://grodansparadis.github.io/vscp-doc-spec/images/0_home_akhe_vscp_spec_images_rj45.jpg)
 
 ## Termination 
 
@@ -38,7 +38,7 @@ Terminators are needed to cancel signal echos in the cable. In short, you get le
 
 CAN4VSCP always communicate with 125 Kbps. This means that if you use a good quality cable, it can be up to a maximum of 500 meters using AWG24 or similar (CAT5). Actual length depend on the environment and other parameters. Drops with a maximum length of 24 meters can be taken from this cable, and the sum of all drops must not exceed a total of 120 meters.
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images//drops.jpg)
+![](https://grodansparadis.github.io/vscp-doc-spec/images/drops.jpg)
 
 ## Best practice
 
