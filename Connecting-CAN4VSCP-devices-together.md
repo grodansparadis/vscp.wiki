@@ -78,4 +78,4 @@ This is a setup for two devices.
 
 Somewhere you have to supply power to the bus. This is easily solved with a RJ45 terminal block as of above, which you just add to one T-connector block just as a node.
 
-A guide on troubleshooting CAN can be found [here](http://www.esd-electronics-usa.com/Shared/Library/CAN-Troubleshooting-Guide.pdf) and [here]http://www.esd-electronics-usa.com/CAN-Bus-Troubleshooting-Guide.html)
+A guide on troubleshooting CAN can be found [here](http://www.esd-electronics-usa.com/CAN-Bus-Troubleshooting-Guide.html)
