@@ -24,7 +24,7 @@ CAN4VSCP modules use an RJ-45 contact to connect to the communication bus. Norma
 | 8	|  GND	|	|	| RJ-45	| Brown |
 
 
-![](https://grodansparadis.github.io/vscp-doc-spec/images/0_home_akhe_vscp_spec_images_rj45.jpg)
+![](https://grodansparadis.github.io/vscp-doc-spec/images//0_home_akhe_vscp_spec_images_rj45.jpg)
 
 ## Termination 
 
