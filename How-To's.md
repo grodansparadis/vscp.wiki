@@ -32,4 +32,4 @@ Sorry for the lack of content here but things will be moved here as we go and I 
 
 ## Misc
 
-  - [Logging fridge temperature to ThingsSpeak](Logging fridge temperature to ThingsSpeak)
+  - [Logging fridge temperature to ThingsSpeak](logging-fridge-temperature-to-thingsspeak)
