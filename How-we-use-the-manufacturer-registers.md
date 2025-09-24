@@ -1,8 +1,9 @@
-# How we use the manufacturer registers
+# How Grodans Paradis AB use the manufacturer registers
 
-The //Manufacturer device ID// and the //Manufacturer sub device ID// registers which are in the register range 137-144 (0x89-0x90) are example of registers set by the manufacturer. These eight positions can be used in any way a manufacturer of modules like, and on this page we define how we use them. Others may have a totally different use.
+The **Manufacturer device ID** and the **Manufacturer sub device ID** registers which are in the register range 137-144 (0x89-0x90) are example of registers set by the manufacturer. These eight positions can be used in any way a manufacturer of modules like, and on this page we define how we use them. Others may have a totally different use.
 
-^ Register ^ Name ^ Description of use ^
+| Register | Name | Description of use |
+| -------- | ---- | ------------------ |
 | 137/0x89 | Manufacturer device ID | Year when this device was manufactured. |
 | 138/0x8A | Manufacturer device ID | Month of year when this device was manufactured. |
 | 139/0x8B | Manufacturer device ID | Day of month when this device was manufactured. |
