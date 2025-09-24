@@ -9,3 +9,4 @@ There is a lot of VSCP hardware available.
  - [Alphabetic list of VSCP modules](Alfabetic-list-of-VSCP-modules)
  - [Bootloaders](bootloaders)
  - [connecting can4vscp devices together](connecting-can4vscp-devices-together)
+ - [[Zeus expansion interface]]
