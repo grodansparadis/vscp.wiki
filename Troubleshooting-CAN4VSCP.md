@@ -6,7 +6,7 @@ When things does not work, we have to search for the reason for why it does not 
 ## Power 
 
 ### Power or no power? 
-Power is the first thing to check when everything is wrong.  If the power lamp (RED LED) on the module lights up, the power is probably OK. If not, you definitely have a power problem. If you have your bus connected with a CAT-5 or similar network cable, you should have 9-28V on the orange/orange-white/green-white cables and 0V on the brown/brown/white/green cables. You have the complete pinout [[http://www.vscp.org/docs/vscpspec/doku.php?id=physical_level_lower_level_protocols#vscp_over_can_can4vscp|here]].
+Power is the first thing to check when everything is wrong.  If the power lamp (RED LED) on the module lights up, the power is probably OK. If not, you definitely have a power problem. If you have your bus connected with a CAT-5 or similar network cable, you should have 9-28V on the orange/orange-white/green-white cables and 0V on the brown/brown/white/green cables. You have the complete pinout [here](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_over_can_can4vscp?id=rj-xx-pin-out).
 
 Just besides the RJ-45 connector on most CAN4VSCP modules, you can find a pin list where the bus power and ground is available. They are on the outer pins on this pin list. Check the schema for your unit.
 
