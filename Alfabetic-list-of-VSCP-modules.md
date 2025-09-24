@@ -1,8 +1,9 @@
 # Alphabetic list of VSCP modules 
 
-If you make VSCP modules, feel free to add them here.
-
 This is an alphabetic list of VSCP modules. 
+
+_If you make VSCP modules, feel free to add them here._
+
 
 ## A 
   * [[http://www.grodansparadis.com/accra/accra.html|Accra]] - General CAN4VSCP based counter module.
