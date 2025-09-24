@@ -2,6 +2,7 @@
 
 ## CAN4VSCP
   - [[Connecting CAN4VSCP devices together]]
+  - [[Troubleshooting CAN4VSCP]]
   - [[How we use the manufacturer registers]]
 
 ## Tools
