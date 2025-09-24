@@ -27,3 +27,9 @@ Sorry for the lack of content here but things will be moved here as we go and I 
 ### Influxdb
   - [[Setting up influxdb for VSCP use]]
   - [Influxdb and letsencrypt](https://grodansparadis.com/wordpress/?p=5342)  
+
+----
+
+## Misc
+
+  - [Logging fridge temperature to ThingsSpeak](Logging fridge temperature to ThingsSpeak)
