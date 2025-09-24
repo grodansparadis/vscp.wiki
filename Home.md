@@ -6,7 +6,7 @@
  - [[Demo]]
  - [[node-red]]
  - [[MQTT]]
- - [[CAN]]
+ - [[CAN4VSCP]]
  - [[How To's]]
  - [[FAQ]]
 
