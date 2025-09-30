@@ -11,7 +11,7 @@ For power, the board supply Vin (9V-28V) and +3.3V and ground. All boards using 
 | 3 | TX, Serial output from processor. |
 | 4 | RX, Serial input to processor. |
 | 5 | SCK - SPI or I2C clock |
-| 6 | MISO - SPI data in to processor. |
+| 6 | MISO - SPI data in to processor or I²C data (SDA). |
 | 7 | MOSI - SPI data our from processor. |
 | 8 | AN0 - Analog input 0 |
 | 9 | AN1 - Analog input 1 |
