@@ -88,7 +88,7 @@ The MDF of a Blinky points to pages defined below for information about a specif
   - [[blinky-info-url-register-2]]
   - [[blinky-info-url-register-3]]
   - [[blinky-info-url-register-4]]
-  - [[blinky-info-url-register-5]]
+  - [[blinky-info-url-register-4]]
   - [[blinky-info-url-register-6]]
   - [[blinky-info-url-register-6]]
   - [[blinky-info-url-register-6]]
