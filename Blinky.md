@@ -16,6 +16,18 @@ The setup is VERY simple and all the hardware that can meet the following can im
 
 Functionality like registers, events and decision matrix functionality is built around these hardware functionality.
 
+## What a Blinky device do
+
+  - You can communicate with the devive using one or sverasl of the VSCP supported transports.
+  - The device will send heartbeats to show it is available.
+  - The device has registers that make it possibel to contol.
+  - The device has a decsion matrix so dynamic control can be setup.
+  - The device has a button that can send events.
+  - The devive have a LED that can be controlled, blink, on, off.
+  - The device have a counter that can be read and written.
+
+This may deos seeme as much but the functuionality is intentionally kept low to make impelemntions understandable.
+
 [[Blinky Documentation]]
 
 ## List of available Blinky projects
