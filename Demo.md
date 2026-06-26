@@ -8,3 +8,8 @@ A lot of events from different machines are posted to the demo server. This is a
 
   - VSCP Demo GUID's [[VSCP-Demo-GUID's]]
 
+## Demo Hardware
+
+Demo hardware is hardware + firmware built on different platforms to demonstrate VSCP functionality.
+
+[[Blinky]]
