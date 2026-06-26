@@ -1,7 +1,5 @@
 # Blinky Dokumentation
 
-[ToC]
-
 For a Blinky implementation using the VSCP link protocol, the number of simultaneous connections may vary. Some limited devices can have only one simultaneous connection, meaning that higher-level software like VSCP Works needs to poll the device, which gives a less than optimal user experience. For new implementations, two or more simultaneous connections give the best result.
  
 All information given here is available in the MDF and the device, like all other VSCP devices, itself holds information about its functionality and can present this to a user that needs it at any time.
@@ -26,6 +24,7 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 | 0 | 10 | Content of byte 0 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 11 | Button zone. Content of byte 1 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 12 | Button zone. Content of byte 2 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 60-92 | Decision matrix. Four rows. |
 
 Set blink interval to zero to stop blinking (or use the control register).
 
@@ -71,4 +70,7 @@ The standard registers start at offset 0x80 for a level I device. For level II d
 | 0x84-0x88 | Five user registers. Can be set by the user for things like a coded location of the device or similar. Values written here are persistent and will be preserved after a reboot. |
 | 0x91 | Node id. This is the LSB byte of the GUID of the device. Values written here are persistent and will be preserved after a reboot. |
 
+## Remote variables
+
+Remote variables are a way to present a register space in a higher level way for higher level devices. It presents information is a form that user 
 
