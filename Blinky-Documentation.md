@@ -15,8 +15,8 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 | 0 | 1 | **Subzone** for module. Identifier of a device or a group of similar devices. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 2 | **[Status](#status-bits)**. Device status bits that show current status for the LED and the button. see [[]] |
 | 0 | 3 | **[Control](#control-bits)**.  A bit that controls the behavior of the module components. Values written here are persistent and will be preserved after a reboot. | 
-| 0 | 4 | MSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. |
-| 0 | 5 | LSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 4 | MSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. Default value is 0x01, 500 ms blink. |
+| 0 | 5 | LSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. Default value is 0xf4, 500 ms blink. |
 | 0 | 6 | Byte 0 (MSB) of milliseconds counter. |
 | 0 | 7 | Byte 1 of milliseconds counter |
 | 0 | 8 | Byte 2 of milliseconds counter |
@@ -72,5 +72,12 @@ The standard registers start at offset 0x80 for a level I device. For level II d
 
 ## Remote variables
 
-Remote variables are a way to present a register space in a higher level way for higher level devices. It presents information is a form that user 
+Remote variables are a way to present a register space in a higher level way for higher level devices. It presents information in a form that user are used to. The following remote variables are defined for the Bliny device
+
+| Type | Description |
+| :------: | ----------- |
+| uint16_t | LED blink interval in milliseconds |
+| uint32_t | Millisecond counter value |
+
+
 
