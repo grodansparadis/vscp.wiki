@@ -2,9 +2,9 @@
 
 [ToC]
 
-For a Blinky implementation using the VSCP link protocol, the number of simultaneous connections may vary. Some limited devices can have only one simultaneous connection, meaning that higher level software like VSCP Works needs to poll the device, which gives a less then optimal user experience. For new implementations, two or more simultaneous connections give the best result.
+For a Blinky implementation using the VSCP link protocol, the number of simultaneous connections may vary. Some limited devices can have only one simultaneous connection, meaning that higher-level software like VSCP Works needs to poll the device, which gives a less than optimal user experience. For new implementations, two or more simultaneous connections give the best result.
  
-All information given here is available in the MDF and the device, as all other VSCP devices, itself holds information about its functionality and can present this to a user that needs it at any time.
+All information given here is available in the MDF and the device, like all other VSCP devices, itself holds information about its functionality and can present this to a user that needs it at any time.
 
 ## MDF
 The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format and [here](https://eusosource.se/blinky0.xml) on XML format. The MDF is loaded automatically if you use the configuration functionality of [VSCP Works](https://github.com/grodansparadis/vscp-works-qt)
@@ -13,10 +13,25 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 
 | Page | Offset | Description |
 | :----: | :------: | ----------- |
-| 0 | 0 | **Zone** for module. Identifier for a device or a group of similar devices. |
-| 0 | 1 | **Subzone** for module. Identifier for a device or a group of similar devices. |
+| 0 | 0 | **Zone** for module. Identifier of a device or a group of similar devices. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 1 | **Subzone** for module. Identifier of a device or a group of similar devices. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 2 | **[Status](#status-bits)**. Device status bits that show current status for the LED and the button. see [[]] |
-| 0 | 3 | **[Control](#control-bits)**.  A bit that control the behavior of the module components. | 
+| 0 | 3 | **[Control](#control-bits)**.  A bit that controls the behavior of the module components. Values written here are persistent and will be preserved after a reboot. | 
+| 0 | 4 | MSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 5 | LSB of LED blink interval in milliseconds. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 6 | Byte 0 (MSB) of milliseconds counter. |
+| 0 | 7 | Byte 1 of milliseconds counter |
+| 0 | 8 | Byte 2 of milliseconds counter |
+| 0 | 9 | Byte 3 (LSB) of milliseconds counter |
+| 0 | 10 | Content of byte 0 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 11 | Button zone. Content of byte 1 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
+| 0 | 12 | Button zone. Content of byte 2 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
+
+Set blink interval to zero to stop blinking (or use the control register).
+
+The millisecond counter is updated every millisecond if enabled in the control register.
+
+Write any value to any of the millisecond counter registers to set the millisecond counter value to zero.
 
 ### Status Bits
 
@@ -35,11 +50,25 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 
 | Bit | Description |
 | :---: | ----------- |
-| 7 | Not used |
-| 6 | Not used |
+| 7 | Enable LED. Control functionality will be active if set to one. |
+| 6 | Enable Button. Button will perform it's functionality if set to one. |
 | 7 | Not used |
 | 8 | Not used |
-| 3 | Not used |
-| 4 | Not used |
-| 1 |  |
-| 0 |  |
+| 3 | Send Turn-ON event when the button is pressed |
+| 4 | Send START event when the button is pressed  |
+| 1 | Send STOP event when the button is released |
+| 0 | Enable millisecond counter |
+
+## Writable standard registers
+
+All VSCP devices have [standard registers](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_register_abstraction_model?id=register_abstraction_model) as part of the register abstracting model. GUID, URL for the MDF and other information can be obtained from this area. Most registers here are read only, but a few can be written.
+
+The standard registers start at offset 0x80 for a level I device. For level II devices which use 32-bit address registers, they are at an offset of 0xFFFFFF80. 
+
+| Offset | Description |
+| :------: | ----------- |
+| 0x80 |  Alarm status. Read the register to reset all bits. Not used in the Blinky demo. |
+| 0x84-0x88 | Five user registers. Can be set by the user for things like a coded location of the device or similar. Values written here are persistent and will be preserved after a reboot. |
+| 0x91 | Node id. This is the LSB byte of the GUID of the device. Values written here are persistent and will be preserved after a reboot. |
+
+
