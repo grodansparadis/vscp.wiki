@@ -1,3 +1,3 @@
-# Blinky register 3 - Status
+# Blinky register 2 - Status
 
 Go back to [[Blinky-Documentation]]
