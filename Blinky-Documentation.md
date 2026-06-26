@@ -84,4 +84,16 @@ Remote variables are a way to present a register space in a higher level way for
 The MDF of a Blinky points to pages defined below for information about a specific MDF item. This inf can be available in different languages just at the descriptions but currently only English inf is available.
 
   - [[blinky-info-url-register-0]]
+  - [[blinky-info-url-register-1]]
+  - [[blinky-info-url-register-2]]
+  - [[blinky-info-url-register-3]]
+  - [[blinky-info-url-register-4]]
+  - [[blinky-info-url-register-5]]
+  - [[blinky-info-url-register-6]]
+  - [[blinky-info-url-register-6]]
+  - [[blinky-info-url-register-6]]
+  - [[blinky-info-url-register-6]]
+  - [[blinky-info-url-register-10]]
+  - [[blinky-info-url-register-11]]
+  - [[blinky-info-url-register-12]]
 
