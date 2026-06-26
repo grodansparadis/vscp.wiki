@@ -79,5 +79,9 @@ Remote variables are a way to present a register space in a higher level way for
 | uint16_t | LED blink interval in milliseconds |
 | uint32_t | Millisecond counter value |
 
+## Blinky inf URL's (English)
 
+The MDF of a Blinky points to pages defined below for information about a specific MDF item. This inf can be available in different languages just at the descriptions but currently only English inf is available.
+
+  - [[blinky-info-url-register-0]]
 
