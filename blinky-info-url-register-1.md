@@ -1,4 +1,4 @@
-# Blinky register 0 - Subzone
+# Blinky register 1 - Subzone
 
 Go back to [[Blinky-Documentation]]
 
