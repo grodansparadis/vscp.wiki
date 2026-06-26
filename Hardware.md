@@ -2,6 +2,7 @@
 
 There is a lot of VSCP hardware available. 
 
+ - [[Blinky]] demo hardware.
  - [Hardware form Grodans Paradis AB](https://www.grodansparadis.com/products.html)
  - [Rusoku: USB CAN adapter and more](https://www.rusoku.com/)
 
