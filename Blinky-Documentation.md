@@ -15,10 +15,10 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 | :----: | :------: | ----------- |
 | 0 | 0 | **Zone** for module. Identifier for a device or a group of similar devices. |
 | 0 | 1 | **Subzone** for module. Identifier for a device or a group of similar devices. |
-| 0 | 2 | **Status**. Device status bits that show current status for the LED and the button. see [[]] |
-| 0 | 3 | **Control**.  A bit that control the behavior of the module components. | 
+| 0 | 2 | **[Status](#status-bits)**. Device status bits that show current status for the LED and the button. see [[]] |
+| 0 | 3 | **[Control](#control-bits)**.  A bit that control the behavior of the module components. | 
 
-### Status bits
+### Status Bits
 
 | Bit | Description |
 | :---: | ----------- |
@@ -31,7 +31,7 @@ The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format a
 | 1 | Holds the state of the LED. 1 if the LED is lit, 0 if the LED is not lit. |
 | 0 | Holds the state of the button. 1 if down, 0 if up. |
 
-### Control bits
+### Control Bits
 
 | Bit | Description |
 | :---: | ----------- |
