@@ -1,8 +1,12 @@
-# Blinky Dokumentation
+# Blinky Documentation
 
-For a Blinky implementation using the VSCP link protocol, the number of simultaneous connections may vary. Some limited devices can have only one simultaneous connection, meaning that higher-level software like VSCP Works needs to poll the device, which gives a less than optimal user experience. For new implementations, two or more simultaneous connections give the best result.
+Blinky is a really simple standard VSCP demo firmware that demonstrates most aspects of the VSCP framework. The functionality is just a LED that can be controlled (blink, be on, be off) and a button that can send events (messages). Nothing more. But it is built to demonstrate VSCP functionality and VSCP registers are available, an MDF (module description file) is there, remote variables are in place and it has a decision matrix. With all its limited functionality, it is still a full-fledged VSCP device that can be used to experiment with to understand VSCP or be used as a starting point for your own VSCP project. 
+
+For a specific Blinky implementation using the VSCP link protocol, the number of simultaneous connections may vary. Some limited devices can have only one simultaneous connection, meaning that higher-level software like VSCP Works needs to poll the device, which gives a less than optimal user experience. For new implementations, two or more simultaneous connections give the best result.
  
-All information given here is available in the MDF and the device, like all other VSCP devices, itself holds information about its functionality and can present this to a user that needs it at any time.
+All the information given here in the full documentation is also available in the MDF of the device. Like all other VSCP devices, the device itself holds information about the functionality of the device and can present this to a user that needs it at any time.
+
+Every device can be seen as a black box. When you get the black box in your hands you know nothing about its functionality. Normally you need a manual to get this information. When using VSCP all the information you need to find at this stage is what communication method the device uses. 
 
 ## MDF
 The MDF is available [here](https://eusosource.se/blinky0.json) on JSON format and [here](https://eusosource.se/blinky0.xml) on XML format. The MDF is loaded automatically if you use the configuration functionality of [VSCP Works](https://github.com/grodansparadis/vscp-works-qt)
