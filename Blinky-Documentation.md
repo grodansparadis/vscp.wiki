@@ -100,4 +100,6 @@ The MDF of a Blinky points to pages defined below for information about a specif
   - [[blinky-info-url-register-10]]
   - [[blinky-info-url-register-11]]
   - [[blinky-info-url-register-12]]
+  - [[blinky-info-url-remotevar-interval]]
+  - [[blinky-info-url-remotevar-counter]]
 
