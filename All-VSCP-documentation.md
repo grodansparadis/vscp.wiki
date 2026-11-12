@@ -142,5 +142,5 @@
   * [VSCP4HASS - VSCP communication for Home Assistant](https://github.com/mzanders/vscp4hass)
 
 # Auto gengenerated files 
-  * [Latest](https://vscp.org/events/) - Auto generated files  for VSCP class/type definitions as headers, databases, etc is always downloadable and up to date with the specification at https://vscp.org/events/erated files
+  * [Latest](https://vscp.org/events/) - Auto generated files  for VSCP class/type definitions as headers, databases, etc is always downloadable and up to date with the specification at [https://vscp.org/events/erated files](https://vscp.org/events/)
   * 
