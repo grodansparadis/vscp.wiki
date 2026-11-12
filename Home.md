@@ -1,5 +1,6 @@
 # The VSCP wiki
 
+ - [[VSCP-releases]]
  - [[Development]]
  - [[Hardware]]
  - [[VSCP Works]]
