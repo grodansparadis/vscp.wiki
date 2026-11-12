@@ -1,40 +1,48 @@
 
-# General documents
+## General documents
 
-## VSCP Specification
+### VSCP Specification
   * Latest: https://grodansparadis.github.io/vscp-doc-spec/
 
-## CANAL - CAN Abstraction Layer
+### CANAL - CAN Abstraction Layer
   * Latest: [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
 
-# Daemon software
+## Software
 
-## The VSCP MQTT Daemon
+### VSCP works+
+  * Latest: https://grodansparadis.github.io/vscp-works-qt/#/
+  
+### VSCP Simulator
+  * Latest: https://grodansparadis.github.io/vscp-simulator/#/  
+
+## Daemon software
+
+### The VSCP MQTT Daemon
   * Latest: The VSCP MQTT Daemon
 
-## The VSCP tcp/ip Daemon
+### The VSCP tcp/ip Daemon
   * Latest: https://grodansparadis.github.io/vscp-tcpip-daemon/#/
 
-# Development
+## Development
 
-## The VSCP common code
+### The VSCP common code
   * Latest:  https://grodansparadis.github.io/vscp/#/
 
-## The VSCP Firmware API
+### The VSCP Firmware API
   * Latest: https://grodansparadis.github.io/vscp-doc-firmware/
 
-## The VSCP Helper library
+### The VSCP Helper library
   * Latest: https://grodansparadis.github.io/vscp-helper-lib/#/
 
-## Development resources
+### Development resources
 
-### C/C++
+#### C/C++
   * [Frimware (API/Tools)](https://grodansparadis.github.io/vscp-doc-firmware/)
   * [VSCP Helper library](https://docs.vscp.org/#vscphelper)
   * [sockettcp](https://grodansparadis.github.io/sockettcp/#/)
   * [VSCP events](https://vscp.org/events/)
 
-### Python
+#### Python
   * [pyvscp](https://grodansparadis.github.io/pyvscp)
   * [pyvscphelper](https://grodansparadis.github.io/pyvscphelper)
   * [pyvscpclasses](https://grodansparadis.github.io/pyvscpclasses)
@@ -42,7 +50,7 @@
   * [vscp-python-sensor-bme680](https://github.com/grodansparadis/vscp-python-sensor-bme680)
   * [VSCP events](https://vscp.org/events/)
 
-### node.js
+#### node.js
   * [node-vscp](https://www.npmjs.com/package/node-vscp)
   * [node-vscp-class](https://www.npmjs.com/package/node-vscp-class)
   * [node-vscp-type](https://www.npmjs.com/package/node-vscp-type)
@@ -50,26 +58,22 @@
   * [node-canal](https://www.npmjs.com/package/node-canal)
   * [VSCP events](https://vscp.org/events/)
 
-### node-red
+#### node-red
   * [node-red-contrib-socketcan](https://www.npmjs.com/package/node-red-contrib-socketcan)
   * [node-red-contrib-vscp](https://www.npmjs.com/package/node-red-contrib-socketcan)
   * [node-red-contrib-canal](https://www.npmjs.com/package/node-red-contrib-canal)
   * [node-red-contrib-vscp-tcp](https://www.npmjs.com/package/node-red-contrib-vscp-tcp)
   * [VSCP events](https://vscp.org/events/)
 
-### General Javascript
+#### General Javascript
   * [VSCP Javascript library](https://grodansparadis.github.io/vscp-js/#/)
   * [VSCP events](https://vscp.org/events/)
 
-## VSCP works+
-  * Latest: https://grodansparadis.github.io/vscp-works-qt/#/
-  
-## VSCP Simulator
-  * Latest: https://grodansparadis.github.io/vscp-simulator/#/  
 
-## Drivers
 
-### Level 1
+### Drivers
+
+#### Level 1
       
 | Driver | Description |
 | ------ | ----------- |
@@ -94,7 +98,7 @@
 | [vscpl1drv-apox](https://github.com/grodansparadis/vscpl1drv-apox) 	| Apox CAN adapter support
 | [vscpl1drv-lirc](https://github.com/grodansparadis/vscpl1drv-lirc) 	| Lirc support
 
-### Level 2
+#### Level 2
       
 | Driver | Description | 
 | ------ | ----------- | 
