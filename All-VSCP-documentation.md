@@ -1,12 +1,18 @@
 
-### VSCP Specification
+## VSCP Specification
   * Latest: https://grodansparadis.github.io/vscp-doc-spec/
 
-### CANAL - CAN Abstraction Layer
+---
+
+## CANAL - CAN Abstraction Layer
   * Latest: [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
+
+---
 
 ## The VSCP MQTT Daemon
   * Latest: The VSCP MQTT Daemon
+
+---
 
 ## The VSCP tcp/ip Daemon
   * Latest: https://grodansparadis.github.io/vscp-tcpip-daemon/#/
