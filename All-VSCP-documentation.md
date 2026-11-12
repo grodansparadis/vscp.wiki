@@ -1,39 +1,34 @@
 
-## General documents
+# General documents
 
   * [VSCP Specification](https://grodansparadis.github.io/vscp-doc-spec/)
   * [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
 
-## Software
+# Software
 
   * [VSCP works+](https://grodansparadis.github.io/vscp-works-qt/#/)
   * [VSCP Simulator](https://grodansparadis.github.io/vscp-simulator/#/)
 
-## Daemon software
+# Daemon software
 
   * [The VSCP MQTT Daemon](https://grodansparadis.github.io/vscp-mqtt-daemon/#/)
   * [The VSCP tcp/ip Daemon](https://grodansparadis.github.io/vscp-tcpip-daemon/#/)
 
-## Development
+# Development tools
 
-### The VSCP common code
-  * Latest:  https://grodansparadis.github.io/vscp/#/
+  * [The VSCP common code](https://grodansparadis.github.io/vscp/#/)
+  * [The VSCP Firmware API](https://grodansparadis.github.io/vscp-doc-firmware/)
+  * [The VSCP Helper library](https://grodansparadis.github.io/vscp-helper-lib/#/)
 
-### The VSCP Firmware API
-  * Latest: https://grodansparadis.github.io/vscp-doc-firmware/
+# Development resources
 
-### The VSCP Helper library
-  * Latest: https://grodansparadis.github.io/vscp-helper-lib/#/
-
-### Development resources
-
-#### C/C++
+## C/C++
   * [Frimware (API/Tools)](https://grodansparadis.github.io/vscp-doc-firmware/)
   * [VSCP Helper library](https://docs.vscp.org/#vscphelper)
   * [sockettcp](https://grodansparadis.github.io/sockettcp/#/)
   * [VSCP events](https://vscp.org/events/)
 
-#### Python
+## Python
   * [pyvscp](https://grodansparadis.github.io/pyvscp)
   * [pyvscphelper](https://grodansparadis.github.io/pyvscphelper)
   * [pyvscpclasses](https://grodansparadis.github.io/pyvscpclasses)
@@ -41,7 +36,7 @@
   * [vscp-python-sensor-bme680](https://github.com/grodansparadis/vscp-python-sensor-bme680)
   * [VSCP events](https://vscp.org/events/)
 
-#### node.js
+## node.js
   * [node-vscp](https://www.npmjs.com/package/node-vscp)
   * [node-vscp-class](https://www.npmjs.com/package/node-vscp-class)
   * [node-vscp-type](https://www.npmjs.com/package/node-vscp-type)
@@ -49,22 +44,24 @@
   * [node-canal](https://www.npmjs.com/package/node-canal)
   * [VSCP events](https://vscp.org/events/)
 
-#### node-red
+## node-red
   * [node-red-contrib-socketcan](https://www.npmjs.com/package/node-red-contrib-socketcan)
   * [node-red-contrib-vscp](https://www.npmjs.com/package/node-red-contrib-socketcan)
   * [node-red-contrib-canal](https://www.npmjs.com/package/node-red-contrib-canal)
   * [node-red-contrib-vscp-tcp](https://www.npmjs.com/package/node-red-contrib-vscp-tcp)
   * [VSCP events](https://vscp.org/events/)
 
-#### General Javascript
+## General Javascript
   * [VSCP Javascript library](https://grodansparadis.github.io/vscp-js/#/)
   * [VSCP events](https://vscp.org/events/)
 
+## Arduino
+  * [VscpTcpClient](https://grodansparadis.github.io/arduino-vscptcpclient) 	
+  * [vscp-arduino](https://github.com/BlueAndi/vscp-arduino) 	
 
+# Drivers
 
-### Drivers
-
-#### Level 1
+## Level 1
       
 | Driver | Description |
 | ------ | ----------- |
@@ -89,7 +86,7 @@
 | [vscpl1drv-apox](https://github.com/grodansparadis/vscpl1drv-apox) 	| Apox CAN adapter support
 | [vscpl1drv-lirc](https://github.com/grodansparadis/vscpl1drv-lirc) 	| Lirc support
 
-#### Level 2
+## Level 2
       
 | Driver | Description | 
 | ------ | ----------- | 
@@ -112,11 +109,38 @@
 | [vscpl2drv-btdetect](https://github.com/grodansparadis/vscpl2drv-btdetect) 	| VSCP bluetooth detect support | 
 | [vscpl2drv-1wire](https://github.com/grodansparadis/vscpl2drv-1wire) 	| VSCP 1-wire support | 
 | [vscpl2drv-rpimax6675](https://github.com/grodansparadis/vscpl2drv-rpimax6675) | 	VSCP max-6675 interfacing support for Raspberry Pi | 
-[vscpl2drv-rpilcd](https://github.com/grodansparadis/vscpl2drv-rpilcd) 	| VSCP LCD interfacing support for Raspberry Pi | 
-[vscpl2drv-rpigpio](https://github.com/grodansparadis/vscpl2drv-rpigpio) | 	VSCP GPIO interfacing support for Raspberry Pi | 
-[vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | 	Interface to power meter P1 interface (HANPORT) | 
+| [vscpl2drv-rpilcd](https://github.com/grodansparadis/vscpl2drv-rpilcd) 	| VSCP LCD interfacing support for Raspberry Pi | 
+| [vscpl2drv-rpigpio](https://github.com/grodansparadis/vscpl2drv-rpigpio) | 	VSCP GPIO interfacing support for Raspberry Pi | 
+| [vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | 	Interface to power meter P1 interface (HANPORT) | 
 
 
+# Reference hardware and firmware
+  * [Paris - Relay Module ](https://www.grodansparadis.com/paris/paris.html)
+  * [Kelvin NTC10KA](https://www.grodansparadis.com/kelvinntc10k/kelvin_ntc10ka.html)
+  * [Kelvin 1-Wire](https://www.grodansparadis.com/kelvin1w/index.html)
+  * [Frankfurt RS-232](https://www.grodansparadis.com/frankfurt/rs232/frankfurt-rs232.html)
+  * [Odessa](https://www.grodansparadis.com/odessa/odessa.html)
+  * [Beijing](https://www.grodansparadis.com/beijing/beijing.html)
+  * [Accra](https://www.grodansparadis.com/accra/accra.html)
+  * [Vilnius](https://www.grodansparadis.com/vilnius/vilnius.html)
+  * [San Fransisco](https://www.grodansparadis.com/sanfransisco/sanfransisco.html)
+  * [CAN4VSCP Power Injecto](https://www.grodansparadis.com/powerinjector/can4vscp_big/powerinjector.html)
+  * [A baremetal port of VSCP firmware to Kinetis](https://github.com/gallowaa/can4vscp_frdm_bm)
+  * [MQX RTOS port of VSCP firmware to Kinetis](https://github.com/gallowaa/can4vscp_frdm_rtos)
+
+# Misc. scripts
+  * [vscp-python-sensor-bme680](https://github.com/grodansparadis/vscp-python-sensor-bme680) 	Python interface script for the BME-680 sensor.
+  * [pyvscp-p1-power-meter](https://pypi.org/project/pyvscp-p1-power-meter/) Support for HANPORT/P1 power meter interface
+  * [vscp-python-sensorpuck](https://github.com/grodansparadis/vscp-python-sensorpuck) Interface to Silicom Labs Sensorpuck (Live demo included)
 
 
-  
+# Third party documentation
+  * [vscp-framework](https://github.com/BlueAndi/vscp-framework)
+  * [vscp-arduino](https://github.com/BlueAndi/vscp-arduino)
+  * [uvscpd](https://github.com/mzanders/uvscpd)
+  * [VSCP SWALI framework](https://github.com/mzanders/swali)
+  * [VSCP4HASS - VSCP communication for Home Assistant](https://github.com/mzanders/vscp4hass)
+
+# Auto gengenerated files 
+  * [Latest](https://vscp.org/events/) - Auto generated files  for VSCP class/type definitions as headers, databases, etc is always downloadable and up to date with the specification at https://vscp.org/events/erated files
+  * 
