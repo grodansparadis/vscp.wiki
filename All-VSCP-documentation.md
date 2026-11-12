@@ -89,6 +89,33 @@
 | [vscpl1drv-lirc](https://github.com/grodansparadis/vscpl1drv-lirc) 	| Lirc support
 
 ## Level 2
+      
+| Driver | Description | 
+| ------ | ----------- | 
+| [vscpl2drv-tcpiplink](https://github.com/grodansparadis/vscpl2drv-tcpiplink) 	| VSCP tcp/ip link support | 
+| [vscpl2drv-tcpipsrv](https://github.com/grodansparadis/vscpl2drv-tcpipsrv) 	| VSCP tcp/ip link server support | 
+| [vscpl2drv-websocksrv](https://github.com/grodansparadis/vscpl2drv-websocksrv) | 	Support for websocket(ws1/ws2) interface | 
+| [vscpl2drv-websrv](https://github.com/grodansparadis/vscpl2drv-websrv) 	| Support for web interface | 
+| [vscpl2drv-automation](https://github.com/grodansparadis/vscpl2drv-automation) | 	VSCP automation support | 
+| [vscpl2drv-logger](https://github.com/grodansparadis/vscpl2drv-logger) 	| VSCP logging support | 
+| [vscpl2drv-sim](https://github.com/grodansparadis/vscpl2drv-sim) 	| VSCP simulation support | 
+| [vscpl2drv-raweth](https://github.com/grodansparadis/vscpl2drv-raweth) 	| VSCP raw ethernet support | 
+| [vscpl2drv-socketcan](https://github.com/grodansparadis/vscpl2drv-socketcan) 	| VSCP socketcan support | 
+| [vscpl2drv-lmsensors](https://github.com/grodansparadis/vscpl2drv-lmsensors) 	| VSCP file sensor (like lm-sensors) support | 
+| [vscpl2drv-table](https://github.com/grodansparadis/vscpl2drv-table) 	| VSCP measurement value database functionality | 
+| [vscpl2drv-mqtt](https://github.com/grodansparadis/vscpl2drv-mqtt) 	| VSCP MQTT | 
+| [vscpl2drv-dm](https://github.com/grodansparadis/vscpl2drv-dm) 	| VSCP decision matrix support | 
+| [vscpl2drv-variable](https://github.com/grodansparadis/vscpl2drv-variable) 	| VSCP remote variable support | 
+| [vscpl2drv-udp](https://github.com/grodansparadis/vscpl2drv-udp) 	| VSCP UDP support | 
+| [vscpl2drv-parallel](https://github.com/grodansparadis/vscpl2drv-parallel) 	| VSCP parallel port support | 
+| [vscpl2drv-btdetect](https://github.com/grodansparadis/vscpl2drv-btdetect) 	| VSCP bluetooth detect support | 
+| [vscpl2drv-1wire](https://github.com/grodansparadis/vscpl2drv-1wire) 	| VSCP 1-wire support | 
+| [vscpl2drv-rpimax6675](https://github.com/grodansparadis/vscpl2drv-rpimax6675) | 	VSCP max-6675 interfacing support for Raspberry Pi | 
+[vscpl2drv-rpilcd](https://github.com/grodansparadis/vscpl2drv-rpilcd) 	| VSCP LCD interfacing support for Raspberry Pi | 
+[vscpl2drv-rpigpio](https://github.com/grodansparadis/vscpl2drv-rpigpio) | 	VSCP GPIO interfacing support for Raspberry Pi | 
+[vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | 	Interface to power meter P1 interface (HANPORT) | 
+
+
 
 
   
