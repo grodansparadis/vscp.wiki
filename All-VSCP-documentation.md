@@ -1,27 +1,18 @@
 
 ## General documents
 
-### VSCP Specification
-  * Latest: https://grodansparadis.github.io/vscp-doc-spec/
-
-### CANAL - CAN Abstraction Layer
-  * Latest: [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
+  * [VSCP Specification](https://grodansparadis.github.io/vscp-doc-spec/)
+  * [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
 
 ## Software
 
-### VSCP works+
-  * Latest: https://grodansparadis.github.io/vscp-works-qt/#/
-  
-### VSCP Simulator
-  * Latest: https://grodansparadis.github.io/vscp-simulator/#/  
+  * [VSCP works+](https://grodansparadis.github.io/vscp-works-qt/#/)
+  * [VSCP Simulator](https://grodansparadis.github.io/vscp-simulator/#/)
 
 ## Daemon software
 
-### The VSCP MQTT Daemon
-  * Latest: The VSCP MQTT Daemon
-
-### The VSCP tcp/ip Daemon
-  * Latest: https://grodansparadis.github.io/vscp-tcpip-daemon/#/
+  * [The VSCP MQTT Daemon](https://grodansparadis.github.io/vscp-mqtt-daemon/#/)
+  * [The VSCP tcp/ip Daemon](https://grodansparadis.github.io/vscp-tcpip-daemon/#/)
 
 ## Development
 
