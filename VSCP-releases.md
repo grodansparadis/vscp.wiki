@@ -2,6 +2,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- | ------- | ---- |
+| vscpl2drv-template | 261115 | v26.11.10 | https://github.com/grodansparadis/vscpl2drv-template |
 | vscpl1drv-template | 261115 | v26.11.1 | https://github.com/grodansparadis/vscpl1drv-template/releases/tag/v26.11.1 |
 | vscp-firmware | 261112 | v26.11.4 | https://github.com/grodansparadis/vscp-firmware |
 | vscpl2drv-template | 261110 | v26.11.1 | https://github.com/grodansparadis/vscpl2drv-template/releases/tag/v2026.11.1 |
