@@ -1,7 +1,8 @@
 # VSCP Releases 
 
 | Release part | date | version | note |
-| ------------ | ---- | ------- | ---- |
+| ------------ | ---- |------- | ---- |
+| vscp-tcpip-daemon | 261116 | v26.11.116 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.11.116 |
 | vscp-helper | 261115 | v16.0.0.288 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.288 |
 | vscp | 261115 | v26.11.15.122 | https://github.com/grodansparadis/vscp/releases/tag/v26.11.15.122 |
 | vscpl2drv-template | 261115 | v26.11.10 | https://github.com/grodansparadis/vscpl2drv-template |
