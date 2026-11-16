@@ -2,6 +2,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- | ------- | ---- |
+| vscp-helper | 261115 | v16.0.0.288 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.288 |
 | vscp | 261115 | v26.11.15.122 | https://github.com/grodansparadis/vscp/releases/tag/v26.11.15.122 |
 | vscpl2drv-template | 261115 | v26.11.10 | https://github.com/grodansparadis/vscpl2drv-template |
 | vscpl1drv-template | 261115 | v26.11.1 | https://github.com/grodansparadis/vscpl1drv-template/releases/tag/v26.11.1 |
