@@ -26,7 +26,7 @@ Functionality like registers, events and decision matrix functionality is built 
   - The device have a LED that can be controlled, blink, on, off.
   - The device have a counter that can be read and written.
 
-This may does not seem to be as much but the functionality is intentionally kept low to make implements understandable.
+This may not seem to be much but the functionality is intentionally kept low to make implements understandable.
 
 [[Blinky Documentation]]
 
