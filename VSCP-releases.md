@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-cli | 261117 | v261112 | https://github.com/grodansparadis/vscp-cli/releases/tag/v261112 |
 | vscp-mqtt-daemon | 261116 |  v26.11.103 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.11.103 |
 | vscp-tcpip-daemon | 261116 | v26.11.116 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.11.116 |
 | vscp-helper | 261115 | v16.0.0.288 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.288 |
