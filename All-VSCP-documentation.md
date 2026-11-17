@@ -7,6 +7,7 @@
 # Software
 
   * [VSCP works+](https://grodansparadis.github.io/vscp-works-qt/#/)
+  * [vscp-cli](https://grodansparadis.github.io/vscp-cli/#/)
   * [VSCP Simulator](https://grodansparadis.github.io/vscp-simulator/#/)
 
 # Daemon software
