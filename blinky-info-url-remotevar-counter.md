@@ -1,0 +1,1 @@
+Millisecond counter value (uint32_t)
