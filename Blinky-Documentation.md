@@ -63,6 +63,14 @@ Write any value to any of the millisecond counter registers to set the milliseco
 | 1 | Send STOP event when the button is released |
 | 0 | Enable millisecond counter |
 
+### Alarm Bits
+
+| Bit | Description |
+| :---: | ----------- |
+| 7 | Counter has reached limit |
+| 6 | Reserved |
+| 5..0 | unassiged |
+
 ## Writable standard registers
 
 All VSCP devices have [standard registers](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_register_abstraction_model?id=register_abstraction_model) as part of the register abstracting model. GUID, URL for the MDF and other information can be obtained from this area. Most registers here are read only, but a few can be written.
