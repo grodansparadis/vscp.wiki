@@ -113,7 +113,7 @@ The MDF of a Blinky points to pages defined below for information about a specif
   - [[blinky-info-url-remotevar-counter]]  
   - [[blinky-info-url-alarm7]]
   - [[blinky-info-url-alarm6]]
-  - [[blinky-info-url-event-10-9]]
+  - [[blinky-info-url-event-20-9]]
   - [[blinky-info-url-event-1026-2]]
   - [[blinky-info-url-event-1024-20]]
   - [[blinky-info-url-dmatrix]]
