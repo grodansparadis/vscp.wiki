@@ -9,7 +9,7 @@ All the information given here in the full documentation is also available in th
 Every device can be seen as a black box. When you get the black box in your hands you know nothing about its functionality. Normally you need a manual to get this information. When using VSCP all the information you need to find at this stage is what communication method the device uses. 
 
 ## MDF
-  - The MDF is available [here](https://eurosource.se/blinky0.json) in JSON format and [here](https://eusosource.se/blinky0.xml) on XML format. 
+  - The MDF is available [here](https://eurosource.se/blinky0.json) in JSON format and [here](https://eurosource.se/blinky0.xml) on XML format. 
   - The MDF is loaded automatically if you use the configuration functionality of [VSCP Works](https://github.com/grodansparadis/vscp-works-qt)
 
 ## Registers
@@ -29,7 +29,7 @@ Every device can be seen as a black box. When you get the black box in your hand
 | 0 | 10 | Content of byte 0 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 11 | Button zone. Content of byte 1 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
 | 0 | 12 | Button zone. Content of byte 2 when the button is pressed and [Turn-on events](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) are sent. Values written here are persistent and will be preserved after a reboot. |
-| 0 | 60-92 | Decision matrix. Four rows. |
+| 0 | 0x60-0x7F | Decision matrix. Four Level I rows of eight bytes (origin, flags, class mask, class filter, type mask, type filter, action, action parameter). Values written here are persistent and will be preserved after a reboot. |
 
 Set blink interval to zero to stop blinking (or use the control register).
 
@@ -41,27 +41,23 @@ Write any value to any of the millisecond counter registers to set the milliseco
 
 | Bit | Description |
 | :---: | ----------- |
-| 7 | Not used |
-| 6 | Not used |
-| 7 | Not used |
-| 8 | Not used |
-| 3 | Not used |
-| 4 | Not used |
-| 1 | Holds the state of the LED. 1 if the LED is lit, 0 if the LED is not lit. |
-| 0 | Holds the state of the button. 1 if down, 0 if up. |
+| 7-2 | Not used |
+| 1 | Holds the state of the LED. 1 if the LED is lit, 0 if the LED is not lit. Write 1/0 to turn the LED on/off (when the LED is enabled in the control register). |
+| 0 | Holds the state of the button. 1 if down, 0 if up. Read only. |
 
 ### Control Bits
 
 | Bit | Description |
 | :---: | ----------- |
-| 7 | Enable LED. Control functionality will be active if set to one. |
-| 6 | Enable Button. Button will perform it's functionality if set to one. |
-| 7 | Not used |
-| 8 | Not used |
-| 3 | Send Turn-ON event when the button is pressed |
-| 4 | Send START event when the button is pressed  |
+| 7 | Enable LED. Control functionality (blinking, decision matrix LED actions) is active if set to one. |
+| 6 | Enable Button. Button will perform its functionality if set to one. |
+| 5-4 | Not used |
+| 3 | Send Turn-ON event when the button is pressed and Turn-OFF event when it is released |
+| 2 | Send START event when the button is pressed |
 | 1 | Send STOP event when the button is released |
 | 0 | Enable millisecond counter |
+
+The default value is 0b11001110 (0xCE): everything enabled except the millisecond counter.
 
 ### Alarm Bits
 
@@ -69,7 +65,20 @@ Write any value to any of the millisecond counter registers to set the milliseco
 | :---: | ----------- |
 | 7 | Counter has reached limit |
 | 6 | Reserved |
-| 5..0 | unassiged |
+| 5..0 | Unassigned |
+
+The counter limit alarm is set when the millisecond counter wraps from 0xFFFFFFFF to zero.
+
+## Events
+
+| Event | When |
+| ----- | ---- |
+| [CLASS1.INFORMATION ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3) / [OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type4) | The LED was turned on/off by a decision matrix action or a status register write (not for each blink). Data: index 0, zone, subzone. |
+| [CLASS1.CONTROL TURN-ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) / [TURN-OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) | The button was pressed/released (control bit 3). Data: registers 10-12. |
+| [CLASS1.INFORMATION START](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type25) / [STOP](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type24) | The button was pressed (control bit 2) / released (control bit 1). Data: 0, button zone, button subzone. |
+| Heartbeat | Every minute: [CLASS1.INFORMATION HEARTBEAT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type9) on a Level I device, [CLASS2.INFORMATION node heartbeat](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.information?id=type2) and [CLASS2.PROTOCOL capabilities](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.protocol?id=type20) on a Level II device. |
+
+Decision matrix actions: 0 no operation, 1 LED off/on/toggle (parameter 0/1/2), 2 LED on, 3 LED off, 4 toggle LED, 5 start blinking with the interval in registers 4-5, 6 stop blinking, 7 clear the millisecond counter. On, off and toggle stop blinking.
 
 ## Writable standard registers
 
