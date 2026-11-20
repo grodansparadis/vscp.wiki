@@ -1,1 +1,1 @@
-LED blink interval in milliseconds
+LED blink interval in milliseconds (uint16_t)
