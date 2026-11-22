@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-demo-w55rp20-evb-pico-blinky | 261122 | v01.0 | https://github.com/grodansparadis/vscp-demo-w55rp20-evb-pico-blinky |
 | vscp-works-qt | 261118 | v26.11.291 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.11.291 |
 | vscp-cli | 261117 | v26.11.12 | https://github.com/grodansparadis/vscp-cli/releases/tag/v261112 |
 | vscp-mqtt-daemon | 261116 |  v26.11.103 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.11.103 |
