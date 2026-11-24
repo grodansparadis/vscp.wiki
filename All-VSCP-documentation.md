@@ -78,7 +78,7 @@
 | [vscpl1drv-tellstick](https://github.com/grodansparadis/vscpl1drv-tellstick) 	| Tellstick API interface (deprecated) 
 | [vscpl1drv-syslog](https://github.com/grodansparadis/vscpl1drv-syslog) 	| Syslog interface |
 | [vscpl1drv-serial](https://github.com/grodansparadis/vscpl1drv-serial) 	| General serial line interface |
-| [vscpl1drv-rs485](https://grodansparadis.github.io/vscpl1drv-rs485/) 	| RS-485 master bus driver |
+| [vscpl1drv-rs485](https://github.com/grodansparadis/vscpl1drv-rs485) 	| RS-485 master bus driver |
 | [vscpl1drv-proximity](https://github.com/grodansparadis/vscpl1drv-proximity) 	| Proximity |
 | [vscpl1drv-peak](https://github.com/grodansparadis/vscpl1drv-peak) 	| PEAK CAN adapter support |
 | [vscpl1drv-lincan](https://github.com/grodansparadis/vscpl1drv-lincan) 	| Lincan adapter support |
@@ -113,7 +113,7 @@
 | [vscpl2drv-rpilcd](https://github.com/grodansparadis/vscpl2drv-rpilcd) 	| VSCP LCD interfacing support for Raspberry Pi | 
 | [vscpl2drv-rpigpio](https://github.com/grodansparadis/vscpl2drv-rpigpio) | 	VSCP GPIO interfacing support for Raspberry Pi | 
 | [vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | Interface to power meter P1 interface (HANPORT) | 
-| [vscpl2drv-rs485](https://grodansparadis.github.io/vscpl2drv-rs485/) | RS-485 master bus driver |
+| [vscpl2drv-rs485](https://github.com/grodansparadis/vscpl2drv-rs485) | RS-485 master bus driver |
 
 
 # Reference hardware and firmware
