@@ -113,7 +113,7 @@
 | [vscpl2drv-rpilcd](https://github.com/grodansparadis/vscpl2drv-rpilcd) 	| VSCP LCD interfacing support for Raspberry Pi | 
 | [vscpl2drv-rpigpio](https://github.com/grodansparadis/vscpl2drv-rpigpio) | 	VSCP GPIO interfacing support for Raspberry Pi | 
 | [vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | Interface to power meter P1 interface (HANPORT) | 
-| [[vscpl2drv-rs485](https://github.com/grodansparadis/vscpl2drv-rs485/tree/master)](https://grodansparadis.github.io/vscpl2drv-rs485/) | RS-485 master driver |
+| [[vscpl2drv-rs485](https://grodansparadis.github.io/vscpl2drv-rs485/) | RS-485 master bus driver |
 
 
 # Reference hardware and firmware
