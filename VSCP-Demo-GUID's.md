@@ -438,15 +438,15 @@ From 1-Wire sensor on Raspberry Pi
 
 | GUID | Description |
 | ---- | --------------------------- |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | **VP Calculated Set Point**<br><br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br> unit=0, Temperature (C) |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02`  | VP Out |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03`  | VP Return |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04`  | VP Diff |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:05`  | Brine In |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:06`  | Brine Out |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07`  | Brine Diff |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08`  | Outdoor temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09`  | Comfort setting |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | **VP Calculated Set Point**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02`  | **VP Out**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03`  | **VP Return**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04`  | **VP Diff**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:05`  | **Brine In**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:06`  | **Brine Out**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07`  | **Brine Diff**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08`  | **Outdoor temperature**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09`  | **Comfort setting**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A`  | Immersion heater 0,3,6,9  (kW) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B`  | Compressor Speed (rpm) - Sent as Frequency |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | Compressor Speed % |
