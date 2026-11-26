@@ -438,29 +438,29 @@ From 1-Wire sensor on Raspberry Pi
 
 | GUID | Description |
 | ---- | --------------------------- |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01  | VP Calculated Set Point |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02  | VP Out |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03  | VP Return |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04  | VP Diff |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:05  | Brine In |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:06  | Brine Out |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07  | Brine Diff |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08  | Outdoor temperature |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09  | Comfort setting |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A  | Immersion heater 0,3,6,9 |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B  | Compressor Speed (rpm) - Sent as Frequency |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C  | Compressor Speed % |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D  | Brine pump speed % |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E  | Circulation pump speed % |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F  | Immersion heater state (0,2) |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -P |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -I |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -D |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -CI |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -CP |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11  | Power consumed (kW) |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12  | Power out (kW) |
-| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:13  | COP |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | VP Calculated Set Point |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02`  | VP Out |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03`  | VP Return |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04`  | VP Diff |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:05`  | Brine In |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:06`  | Brine Out |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07`  | Brine Diff |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08`  | Outdoor temperature |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09`  | Comfort setting |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A`  | Immersion heater 0,3,6,9 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B`  | Compressor Speed (rpm) - Sent as Frequency |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | Compressor Speed % |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D`  | Brine pump speed % |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E`  | Circulation pump speed % |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F`  | Immersion heater state (0,2) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10`  | PID -P |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11`  | PID -I |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12`  | PID -D |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:13`  | PID -CI |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:14`  | PID -CP |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:15`  | Power consumed (kW) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:16`  | Power out (kW) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:17`  | COP |
 
 
 ---
