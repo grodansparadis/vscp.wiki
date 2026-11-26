@@ -438,7 +438,7 @@ From 1-Wire sensor on Raspberry Pi
 
 | GUID | Description |
 | ---- | --------------------------- |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | VP Calculated Set Point |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | VP Calculated Set Point | [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6 ](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6) | 0 | Temperature (C) | |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02`  | VP Out |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03`  | VP Return |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04`  | VP Diff |
@@ -447,7 +447,7 @@ From 1-Wire sensor on Raspberry Pi
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07`  | Brine Diff |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08`  | Outdoor temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09`  | Comfort setting |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A`  | Immersion heater 0,3,6,9 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A`  | Immersion heater 0,3,6,9  (kW) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B`  | Compressor Speed (rpm) - Sent as Frequency |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | Compressor Speed % |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D`  | Brine pump speed % |
