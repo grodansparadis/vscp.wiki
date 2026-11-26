@@ -451,8 +451,8 @@ From 1-Wire sensor on Raspberry Pi
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B`  | **Compressor Speed** (rpm), <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_FREQUENCY=9](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type9)<br> unit=3, rpm , Sensor index=0 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | **Compressor Speed** %<br> CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D`  | **Brine pump speed** %<br> CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E`  | **Circulation pump speed** % <br> CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F`  | **Immersion heater state** (0,2) <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_GENERAL=0](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type0)<br> unit=0, (%), Sensor index=0 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E`  | **Circulation pump speed** % <br> CLASS1.DATA=15, CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F`  | **Immersion heater state** (0,2) <br> VSCP_TYPE_DATA_STATE |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10`  | **PID-P** |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11`  | **PID-I** |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12`  | **PID-D** |
