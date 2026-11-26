@@ -153,7 +153,7 @@ The sensor data is published to the _demo.vscp.org_ broker and also to the _test
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:00` | [Pi5](pi5) heartbeat |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:01` | [Pi5](pi5) CPU temperature |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:02` | [Pi5](pi5) GPU temperature |
-| `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:CF:3A:15:00:03` | [Pi5](pi5) Furnace smoke gas temperature. |
+
 
 #### Modules
 
@@ -176,11 +176,11 @@ Reading from Kelvin NTC10K module
 
 | Sensor index | Description |
 | ----- | ----------- |
-| 1 | Boiler core temperature in degrees Celsius. |
-| 2 | Boiler container temperature in degrees Celsius. |
-| 3 | Warm water out temperature in degrees Celsius. |
-| 4 | Cold water out temperature in degrees Celsius. |
-| 5 | Washing room temperature in degrees. |
+| 1 | Currently not used. |
+| 2 | Currently not used. |
+| 3 | Currently not used. |
+| 4 | Currently not used. |
+| 5 | Currently not used. |
 
 
 
@@ -434,20 +434,34 @@ From 1-Wire sensor on Raspberry Pi
 
 ---
 
-## Sensor puck
+### Thermia Atlas 18 heatpump
 
-| GUID | Description  |
+| GUID | Description |
 | ---- | --------------------------- |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:00` | Readings from a Silicon Labs Bluetooth Sensorpuck. RSSI, Humidity, Temperature, Ambient light, UV index and Battery voltage in our server room. Note that this GUID is fully transparently based on the Bluetooth id of the Sensor puck.
-Software is here https://github.com/grodansparadis/vscp-python-sensorpuck |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:01` | Temperature |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:02` | Humidity  |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:03` | Light intensity |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:04` | UV Index |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:05` | Battery voltage |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:06` | Dew point  |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:07` | Reserved |
-| `FF:FF:FF:FF:FF:FF:FF:F7:D4:81:CA:E1:4A:AA:00:08` | RSSI |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01  | VP Calculated Set Point |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02  | VP Out |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03  | VP Return |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04  | VP Diff |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:05  | Brine In |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:06  | Brine Out |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:07  | Brine Diff |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:08  | Outdoor temperature |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09  | Comfort setting |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A  | Immersion heater 0,3,6,9 |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B  | Compressor Speed (rpm) - Sent as Frequency |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C  | Compressor Speed % |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D  | Brine pump speed % |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E  | Circulation pump speed % |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F  | Immersion heater state (0,2) |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -P |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -I |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -D |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -CI |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10  | PID -CP |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11  | Power consumed (kW) |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12  | Power out (kW) |
+| FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:13  | COP |
+
 
 ---
 
