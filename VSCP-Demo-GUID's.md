@@ -438,7 +438,7 @@ From 1-Wire sensor on Raspberry Pi
 
 | GUID | Description |
 | ---- | --------------------------- |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | **VP Calculated Set Point**</br></br> CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6, https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6</br> unit=0, Temperature (C)</br> [test](http://www.vscp.org)|
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:01`  | **VP Calculated Set Point**</br></br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)</br> unit=0, Temperature (C)</br> [test](http://www.vscp.org)|
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:02`  | VP Out |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:03`  | VP Return |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:04`  | VP Diff |
