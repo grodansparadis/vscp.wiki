@@ -136,6 +136,17 @@ WantedBy=multi-user.target
 name it mosquitto.service and save it in /etc/systemv/system
 
 
+# Debug
+
+Issue
+
+>sudo journalctl -xe | grep -i mosquitto
+
+to see errors
+
+
+
+
 
 
 
