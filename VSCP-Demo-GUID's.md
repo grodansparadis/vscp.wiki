@@ -219,6 +219,11 @@ Warm water usage counter value. One count for every ten liters.
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:05` | Reserved |
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
 
+#### Electricity
+| GUID | Description |
+| ---- | --------------------------- |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
+
 #### Modules
 
 #### Events
