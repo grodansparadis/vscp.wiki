@@ -220,9 +220,45 @@ Warm water usage counter value. One count for every ten liters.
 | `FF:FF:FF:FF:FF:FF:FF:FE:B8:27:EB:8B:57:15:00:06` | Pi6 UV Index (0-15) |
 
 #### Electricity
+
+Readings from the electricity meter's P1/HAN port, read by the [energy-p1 driver](https://github.com/grodansparadis/vscpl2drv-energy-p1). The driver has GUID `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:00`, and the last byte of each event's GUID is the `guid-lsb` of the reading, which equals its sensor index.
+
 | GUID | Description |
 | ---- | --------------------------- |
-| `25:00:00:00:00:00:00:00:00:00:00:00:08:00:xx:xx` | [Pi6 VSCP Daemon](pi6) |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:xx:xx` | Pi6 - [energy-p1 driver](https://github.com/grodansparadis/vscpl2drv-energy-p1) (electricity meter) |
+
+##### Events
+
+An event is sent each time the meter reports a new value. The value is sent as a string, in the unit given in the last column.
+
+| GUID | Sensor index | OBIS code | Description | Class/Type | Unit |
+| ---- | :----------: | :-------: | ----------- | ---------- | :--: |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:00` | 0 | `1-0:1.8.0` | Active energy out (total) | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | kWh |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:01` | 1 | `1-0:2.8.0` | Active energy in (total) | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | kWh |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:02` | 2 | `1-0:3.8.0` | Reactive energy out (total) | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_ENERGY=65](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type65) | kvarh |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:03` | 3 | `1-0:4.8.0` | Reactive energy in (total) | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_ENERGY=65](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type65) | kvarh |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:04` | 4 | `1-0:1.7.0` | Active power out | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type14) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:05` | 5 | `1-0:2.7.0` | Active power in | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:06` | 6 | `1-0:3.7.0` | Reactive power out | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:07` | 7 | `1-0:4.7.0` | Reactive power in | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:08` | 8 | `1-0:21.7.0` | Active power out L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type14) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:09` | 9 | `1-0:41.7.0` | Active power out L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type14) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0A` | 10 | `1-0:61.7.0` | Active power out L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type14) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0B` | 11 | `1-0:22.7.0` | Active power in L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0C` | 12 | `1-0:42.7.0` | Active power in L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0D` | 13 | `1-0:62.7.0` | Active power in L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ENERGY=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type13) | W |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0E` | 14 | `1-0:23.7.0` | Reactive power out L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:0F` | 15 | `1-0:43.7.0` | Reactive power out L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:10` | 16 | `1-0:63.7.0` | Reactive power out L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:11` | 17 | `1-0:24.7.0` | Reactive power in L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:12` | 18 | `1-0:44.7.0` | Reactive power in L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:13` | 19 | `1-0:64.7.0` | Reactive power in L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_REACTIVE_POWER=64](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type64) | kvar |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:14` | 20 | `1-0:32.7.0` | Voltage L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRICAL_POTENTIAL=16](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type16) | V |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:15` | 21 | `1-0:52.7.0` | Voltage L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRICAL_POTENTIAL=16](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type16) | V |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:16` | 22 | `1-0:72.7.0` | Voltage L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRICAL_POTENTIAL=16](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type16) | V |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:17` | 23 | `1-0:31.7.0` | Current L1 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRIC_CURRENT=5](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type5) | A |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:18` | 24 | `1-0:51.7.0` | Current L2 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRIC_CURRENT=5](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type5) | A |
+| `25:00:00:00:00:00:00:00:00:00:00:00:08:0D:00:19` | 25 | `1-0:71.7.0` | Current L3 | [CLASS2.MEASUREMENT_STR=1040, VSCP_TYPE_MEASUREMENT_ELECTRIC_CURRENT=5](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type5) | A |
 
 #### Modules
 
