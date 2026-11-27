@@ -142,6 +142,11 @@ Issue
 
 >sudo journalctl -xe | grep -i mosquitto
 
+or
+
+>journalctl -u mosquitto -n 20 --no-pager
+
+
 to see errors
 
 
