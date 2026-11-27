@@ -456,8 +456,6 @@ From 1-Wire sensor on Raspberry Pi
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10`  | **PID-P** |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11`  | **PID-I** |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12`  | **PID-D** |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:13`  | **PID-CI** |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:14`  | **PID-CP** |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:15`  | **Power consumed** (kW) <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type14)<br> unit=0, (kW), Sensor index=0|
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:16`  | **Power out** (kW) <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type14)<br> unit=0, (kW), Sensor index=0|
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:17`  | **COP** |
