@@ -4,6 +4,9 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| node-vscp-tcp | 261201 | v1.1.6 | https://www.npmjs.com/package/node-vscp-tcp |
+| node-vscp-helper | 261201 | v1.0.5 | https://www.npmjs.com/package/node-vscp-helper |
+| node-vscp | 261201 | v1.3.1 | https://www.npmjs.com/package/node-vscp |
 | node-vscp-class | 261201 | v1.0.24 | https://www.npmjs.com/package/node-vscp-class |
 | node-vscp-type | 261201 | v1.0.23 | https://www.npmjs.com/package/node-vscp-type |
 | vscpl2drv-alarm | 261201 | v26.12.0 | https://github.com/grodansparadis/vscpl2drv-alarm/releases/tag/v26.12.0 |
