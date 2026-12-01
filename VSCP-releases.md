@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| node-red-contrib-vscp-ws2 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-red-contrib-vscp-ws2 |
+| node-red-contrib-vscp-ws1 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-red-contrib-vscp-ws1 |
 | node-vscp-ws2 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-vscp-ws2 |
 | node-vscp-ws1 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-vscp-ws1 |
 | node-red-contrib-vscp-tcp | 261201 | v1.2.19 | https://www.npmjs.com/package/node-red-contrib-vscp-tcp |
