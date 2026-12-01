@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| node-vscp-class | 261201 | v1.0.24 | https://www.npmjs.com/package/node-vscp-class |
+| node-vscp-type | 261201 | v1.0.23 | https://www.npmjs.com/package/node-vscp-type |
 | vscpl2drv-alarm | 261201 | v26.12.0 | https://github.com/grodansparadis/vscpl2drv-alarm/releases/tag/v26.12.0 |
 | vscpl2drv-websocksrv | 261201 | v2026.12.4 | https://github.com/grodansparadis/vscpl2drv-websocksrv/releases/tag/v2026.12.4 |
 | vscpl2drv-socketcan | 261201 | v2026.12.2 | https://github.com/grodansparadis/vscpl2drv-socketcan/releases/tag/v2026.12.2 |
