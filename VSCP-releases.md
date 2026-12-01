@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-socketcan | 261201 | v2026.12.2 | https://github.com/grodansparadis/vscpl2drv-socketcan/releases/tag/v2026.12.2 |
 | vscpl2drv-tcpipsrv | 261201 | v15.2.0 | https://github.com/grodansparadis/vscpl2drv-tcpipsrv/releases/tag/v15.2.0 |
 | vscpl2drv-websrv | 261201 | v15.1.0 | https://github.com/grodansparadis/vscpl2drv-websrv/releases/tag/v15.1.0 |
 | vscpl2drv-tcpiplink | 261201 | v15.1.0 | https://github.com/grodansparadis/vscpl2drv-tcpiplink/releases/tag/v15.1.0 |
