@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-db | 261201 | v26.12.3 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.3 |
 | vscp | 261201 | v26.12.1.3 | https://github.com/grodansparadis/vscp/releases/tag/v26.12.1.3 |
 | vscpl2drv-db | 261201 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.2 |
 | vscpl2drv-db | 261201 | v26.12.1 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.1 |
