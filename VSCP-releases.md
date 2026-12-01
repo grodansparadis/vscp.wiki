@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp | 261201 | v26.12.1.3 | https://github.com/grodansparadis/vscp/releases/tag/v26.12.1.3 |
 | vscpl2drv-db | 261201 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.2 |
 | vscpl2drv-db | 261201 | v26.12.1 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.1 |
 | vscp-demo-esp32-wifi-blinky | 261122 | v0.1.0 | https://github.com/grodansparadis/vscp-demo-esp32-wifi-blinky/releases/tag/v0.1.0 |
