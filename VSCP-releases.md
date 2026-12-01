@@ -4,6 +4,9 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-works-qt | 261201 | v26.12.0 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.0 |
+| vscp-helper-lib | 261201 | v16.0.0.304 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.304 |
+| vscp-firmware | 261201 | v26.12.0 | https://github.com/grodansparadis/vscp-firmware/releases/tag/v26.12.0 |
 | vscpl2drv-db | 261201 | v26.12.3 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.3 |
 | vscp | 261201 | v26.12.1.3 | https://github.com/grodansparadis/vscp/releases/tag/v26.12.1.3 |
 | vscpl2drv-db | 261201 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.2 |
