@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-db | 261201 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.2 |
+| vscpl2drv-db | 261201 | v26.12.1 | https://github.com/grodansparadis/vscpl2drv-db/releases/tag/v26.12.1 |
 | vscp-demo-esp32-wifi-blinky | 261122 | v0.1.0 | https://github.com/grodansparadis/vscp-demo-esp32-wifi-blinky/releases/tag/v0.1.0 |
 | vscp-demo-link-stm32f401-wiz-ip20-blinky | 261122 | v0.1.0 | https://github.com/grodansparadis/vscp-demo-link-stm32f401-wiz-ip20-blinky |
 | vscp-demo-w55rp20-evb-pico-blinky | 261122 | v01.0 | https://github.com/grodansparadis/vscp-demo-w55rp20-evb-pico-blinky |
