@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-tcpip-daemon | 261201 | v26.12.140 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.140 |
 | vscp-works-qt | 261201 | v26.12.0 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.0 |
 | vscp-helper-lib | 261201 | v16.0.0.304 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.304 |
 | vscp-firmware | 261201 | v26.12.0 | https://github.com/grodansparadis/vscp-firmware/releases/tag/v26.12.0 |
