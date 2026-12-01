@@ -115,7 +115,7 @@
 | [vscpl2drv-energy-p1](https://github.com/grodansparadis/vscpl2drv-energy-p1) | Interface to power meter P1 interface (HANPORT) | 
 | [vscpl2drv-rs485](https://github.com/grodansparadis/vscpl2drv-rs485) | RS-485 master bus driver |
 | [vscpl2drv-db](https://github.com/grodansparadis/vscpl2drv-db) | Saves selected VSCP events in a database: SQLite, PostgreSQL, MariaDB/MySQL or Microsoft SQL Server (through ODBC) |
-| [vscpl2drv-alarm](https://github.com/grodansparadis/vscpl2drv-alarm) | A VSCP Level II driver that raises alarms from VSCP events |
+| [vscpl2drv-alarm](https://github.com/grodansparadis/vscpl2drv-alarm) | [docs](https://grodansparadis.github.io/vscpl2drv-alarm) | A VSCP Level II driver that raises alarms from VSCP events |
 
 
 # Reference hardware and firmware
