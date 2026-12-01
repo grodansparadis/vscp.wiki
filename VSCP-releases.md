@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| node-red-contrib-vscp | 261201 | v1.3.3 | https://www.npmjs.com/package/node-red-contrib-vscp |
+| node-canal | 261201 | v1.0.17 | https://www.npmjs.com/package/node-canal |
 | node-vscp-tcp | 261201 | v1.1.6 | https://www.npmjs.com/package/node-vscp-tcp |
 | node-vscp-helper | 261201 | v1.0.5 | https://www.npmjs.com/package/node-vscp-helper |
 | node-vscp | 261201 | v1.3.1 | https://www.npmjs.com/package/node-vscp |
