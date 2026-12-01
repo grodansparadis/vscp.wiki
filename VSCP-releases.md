@@ -4,6 +4,11 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-tcpipsrv | 261201 | v15.2.0 | https://github.com/grodansparadis/vscpl2drv-tcpipsrv/releases/tag/v15.2.0 |
+| vscpl2drv-websrv | 261201 | v15.1.0 | https://github.com/grodansparadis/vscpl2drv-websrv/releases/tag/v15.1.0 |
+| vscpl2drv-tcpiplink | 261201 | v15.1.0 | https://github.com/grodansparadis/vscpl2drv-tcpiplink/releases/tag/v15.1.0 |
+| vscpl2drv-logger | 261201 | v15.2.0 | https://github.com/grodansparadis/vscpl2drv-logger/releases/tag/v15.2.0 |
+| vscpl2drv-energy-p1 | 261201 | v26.12.1 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.1 |
 | vscpl2drv-template | 261201 | v2026.12.1 | https://github.com/grodansparadis/vscpl2drv-template/releases/tag/v2026.12.1 |
 | vscp-mqtt-daemon | 261201 | v26.12.109 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.109 |
 | vscp-tcpip-daemon | 261201 | v26.12.140 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.140 |
