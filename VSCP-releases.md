@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-template | 261201 | v2026.12.1 | https://github.com/grodansparadis/vscpl2drv-template/releases/tag/v2026.12.1 |
+| vscp-mqtt-daemon | 261201 | v26.12.109 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.109 |
 | vscp-tcpip-daemon | 261201 | v26.12.140 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.140 |
 | vscp-works-qt | 261201 | v26.12.0 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.0 |
 | vscp-helper-lib | 261201 | v16.0.0.304 | https://github.com/grodansparadis/vscp-helper-lib/releases/tag/v16.0.0.304 |
