@@ -119,18 +119,19 @@
 
 
 # Reference hardware and firmware
-  * [Paris - Relay Module ](https://www.grodansparadis.com/paris/paris.html)
-  * [Kelvin NTC10KA](https://www.grodansparadis.com/kelvinntc10k/kelvin_ntc10ka.html)
-  * [Kelvin 1-Wire](https://www.grodansparadis.com/kelvin1w/index.html)
-  * [Frankfurt RS-232](https://www.grodansparadis.com/frankfurt/rs232/frankfurt-rs232.html)
-  * [Odessa](https://www.grodansparadis.com/odessa/odessa.html)
-  * [Beijing](https://www.grodansparadis.com/beijing/beijing.html)
-  * [Accra](https://www.grodansparadis.com/accra/accra.html)
-  * [Vilnius](https://www.grodansparadis.com/vilnius/vilnius.html)
-  * [San Fransisco](https://www.grodansparadis.com/sanfransisco/sanfransisco.html)
-  * [CAN4VSCP Power Injecto](https://www.grodansparadis.com/powerinjector/can4vscp_big/powerinjector.html)
-  * [A baremetal port of VSCP firmware to Kinetis](https://github.com/gallowaa/can4vscp_frdm_bm)
+  * [Paris - Relay Module ](http://grodansparadis.github.io/can4vscp-paris/)
+  * [Kelvin NTC10KA](http://grodansparadis.github.io/can4vscp-kelvin-ntc10k/#/)
+  * [Kelvin 1-Wire](http://grodansparadis.github.io/can4vscp-kelvin-1wire/#/)
+  * [Frankfurt RS-232](http://grodansparadis.github.io/can4vscp-frankfurt-rs232/#/)
+  * [Odessa](http://grodansparadis.github.io/can4vscp-odessa/#/)
+  * [Beijing](http://grodansparadis.github.io/can4vscp-beijing/#/)
+  * [Accra](http://grodansparadis.github.io/can4vscp-accra/#/)
+  * [Vilnius](http://grodansparadis.github.io/can4vscp-vilnius/#/)
+  * [San Fransisco](http://grodansparadis.github.iocan4vscp-sanfrancisco-barometer/#/)
+  * [CAN4VSCP Power Injector](http://grodansparadis.github.io/can4vscp-power-injector/#/)
+  * [A bare metal port of VSCP firmware to Kinetis](https://github.com/gallowaa/can4vscp_frdm_bm)
   * [MQX RTOS port of VSCP firmware to Kinetis](https://github.com/gallowaa/can4vscp_frdm_rtos)
+  * [vscp-smart-han-port-interface](https://grodansparadis.github.io/vscp-smart-han-port-interface/#/)
 
 # Misc. scripts
   * [vscp-python-sensor-bme680](https://github.com/grodansparadis/vscp-python-sensor-bme680) 	Python interface script for the BME-680 sensor.
