@@ -490,16 +490,16 @@ From 1-Wire sensor on Raspberry Pi
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:09`  | **Comfort setting**<br> [CLASS1.MEASUREMENT=10, VSCP_TYPE_MEASUREMENT_TEMPERATURE=6](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type6)<br>unit=0 (C), sensor index=0 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0A`  | **Immersion heater** 0,3,6,9 <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type14)<br> unit=0, (kW), Sensor index=0 |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0B`  | **Compressor Speed** (rpm), <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_FREQUENCY=9](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type9)<br> unit=3, rpm , Sensor index=0 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | **Compressor Speed** %<br> CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D`  | **Brine pump speed** %<br> CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E`  | **Circulation pump speed** % <br> CLASS1.DATA=15, CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8 |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F`  | **Immersion heater state** (0,2) <br> VSCP_TYPE_DATA_STATE |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10`  | **PID-P** |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11`  | **PID-I** |
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12`  | **PID-D** |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0C`  | **Compressor Speed** %<br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type8) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0D`  | **Brine pump speed** %<br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type8) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0E`  | **Circulation pump speed** % <br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type8) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:0F`  | **Immersion heater state** (0,2) <br> [CLASS1.DATA=15, VSCP_TYPE_DATA_STATE=9](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type9) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:10`  | **PID-P** <br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PID_P=11](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type9) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:11`  | **PID-I** <br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PID_I=12](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type9) |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:12`  | **PID-D** <br> [CLASS1.DATA=15, VSCP_TYPE_DATA_PID_D=13](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type9) |
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:15`  | **Power consumed** (kW) <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type14)<br> unit=0, (kW), Sensor index=0|
 | `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:16`  | **Power out** (kW) <br> [CLASS1.MEASUREMENT=10,VSCP_TYPE_MEASUREMENT_POWER=14](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type14)<br> unit=0, (kW), Sensor index=0|
-| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:17`  | **COP** |
+| `FF:FF:FF:FF:FF:FF:FF:FE:98:F0:7B:03:47:61:00:17`  | **COP** <br>[CLASS1.DATA=15, VSCP_TYPE_DATA_PARTS_PER_X=8](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.data?id=type8) Divide by 100 to get COP |
 
 
 ---
