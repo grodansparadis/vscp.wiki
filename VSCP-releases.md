@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-raweth | 261209 | v1.1.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.1.0 |
 | vscpl2drv-raweth | 261208 | v1.0.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.0.0 |
 | node-red-contrib-vscp-ws2 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-red-contrib-vscp-ws2 |
 | node-red-contrib-vscp-ws1 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-red-contrib-vscp-ws1 |
