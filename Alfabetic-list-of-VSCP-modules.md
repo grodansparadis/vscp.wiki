@@ -22,7 +22,7 @@ _If you make VSCP modules, feel free to add them here._
 ## E 
 
 ## F 
-  * [Frankfurt RS-232](http://www.grodansparadis.com/frankfurt/rs232/frankfurt-rs232.html) - RS-232 to CAN4VSCP.
+  * [Frankfurt RS-232](https://grodansparadis.github.io/can4vscp-frankfurt-rs232/) - RS-232 to CAN4VSCP.
   * **Frankfurt RS-485** - RS-485 <-> CAN4VSCP.
   * **Frankfurt GPRS** - GPRS/SMS <-> CAN4VSCP.
   * **Frankfurt USB** - USB <-> CAN4VSCP
