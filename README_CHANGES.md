@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Module list and demo GUIDs: replaced dead product page links
 - VSCP releases: added can4vscp-frankfurt-rs232 v1.2.1 and v1.2.0
 - Updated VSCP Demo GUID's (markdown) (3deef97)
 - Updated VSCP Demo GUID's (markdown) (ce54c5c)

@@ -6,12 +6,12 @@ _If you make VSCP modules, feel free to add them here._
 
 
 ## A 
-  * [Accra](http://www.grodansparadis.com/accra/accra.html) - General CAN4VSCP based counter module.
+  * [Accra](https://grodansparadis.github.io/can4vscp-accra/) - General CAN4VSCP based counter module.
   * **Alfta** - Power injector for a CAN4VSCP based bus.
 
 ## B 
-  * [Beijing](http://www.grodansparadis.com/bejing/bejing.html) - CAN4VSCP based general I/O module.
-  * [Blitz](http://www.grodansparadis.com/blitz/blitz.html) - Wifi/Ethernet/USB/CAN4VSCP/RF module.
+  * [Beijing](https://grodansparadis.github.io/can4vscp-beijing/) - CAN4VSCP based general I/O module.
+  * [Blitz](https://github.com/grodansparadis/vscp-blitz) - Wifi/Ethernet/USB/CAN4VSCP/RF module.
   * **Bryssels** - Zeus extension pinout interface with hygrometer/thermometer.
   * **Budapest** - Zeus extension pinout interface with [[http://en.wikipedia.org/wiki/UEXT|UEXT]] expansion socket.
 
@@ -39,7 +39,7 @@ _If you make VSCP modules, feel free to add them here._
   * Jackie - Wireless switch for cable mount.
 ## K 
   * **Kelvin 1-wire** - CAN4VSCP based 1-wire temperature measurement module with hygrometer interface.
-  * [Kelvin NTC10K](http://www.grodansparadis.com/kelvinntc10k/kelvin_ntc10ka.html) - CAN4VSCP based NTC temperature measurement module for 10K thermistors.
+  * [Kelvin NTC10K](https://grodansparadis.github.io/can4vscp-kelvin-ntc10k/) - CAN4VSCP based NTC temperature measurement module for 10K thermistors.
   * **Kelvin Thermocouple** - Kelvin module that interface a K-type thermocouple.
   * **Kelvin 9700** - Kelvin module that interface the [[MCP9700|http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en022289]]
   * **Kelvin Smart** - Kelvin module that interface the [[SMT-160|http://www.smartec.nl/pdf/DSSMT16030.PDF]] family of sensors.
@@ -60,10 +60,10 @@ _If you make VSCP modules, feel free to add them here._
   * **New Dehli** - CAN4VSCP <-> Wifi
 
 ## O 
-  * [Odessa](http://www.grodansparadis.com/odessa/odessa.html) - CAN4VSCP based module with Zeus extension pinout interface.
+  * [Odessa](https://grodansparadis.github.io/can4vscp-odessa/) - CAN4VSCP based module with Zeus extension pinout interface.
 
 ## P 
-  * [Paris](http://www.grodansparadis.com/paris/paris.html) - CAN4VSCP based relay control module.
+  * [Paris](https://grodansparadis.github.io/can4vscp-paris/) - CAN4VSCP based relay control module.
 
 ## Q 
 
@@ -80,7 +80,7 @@ _If you make VSCP modules, feel free to add them here._
 ## U 
 
 ## V 
-  * [Vilnius](http://www.grodansparadis.com/vilnius/vilnius.html) - General CAN4VSCP based analog to digital module.
+  * [Vilnius](https://grodansparadis.github.io/can4vscp-vilnius/) - General CAN4VSCP based analog to digital module.
   * Vingåker - Energy pulse (S0) monitor
 
 ## W 
