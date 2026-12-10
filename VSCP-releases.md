@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| can4vscp-frankfurt-rs232 | 261210 | v1.2.1 | https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases/tag/v1.2.1 |
+| can4vscp-frankfurt-rs232 | 261209 | v1.2.0 | https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases/tag/v1.2.0 |
 | vscpl2drv-raweth | 261209 | v1.1.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.1.0 |
 | vscpl2drv-raweth | 261208 | v1.0.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.0.0 |
 | node-red-contrib-vscp-ws2 | 261201 | v1.0.0 | https://www.npmjs.com/package/node-red-contrib-vscp-ws2 |
