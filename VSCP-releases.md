@@ -4,7 +4,9 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl1drv-can4vscp | 261210 | v26.12.37 | https://github.com/grodansparadis/vscpl1drv-can4vscp/releases/tag/v26.12.37 |
 | can4vscp-frankfurt-rs232 | 261210 | v1.2.1 | https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases/tag/v1.2.1 |
+| vscpl1drv-can4vscp | 261209 | v26.12.11 | https://github.com/grodansparadis/vscpl1drv-can4vscp/releases/tag/v26.12.11 |
 | can4vscp-frankfurt-rs232 | 261209 | v1.2.0 | https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases/tag/v1.2.0 |
 | vscpl2drv-raweth | 261209 | v1.1.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.1.0 |
 | vscpl2drv-raweth | 261208 | v1.0.0 | https://github.com/grodansparadis/vscpl2drv-raweth/releases/tag/v1.0.0 |
