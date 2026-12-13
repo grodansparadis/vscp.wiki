@@ -4,6 +4,10 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-works-qt | 261213 | v26.12.8 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.8 |
+| vscpl1drv-virtualcan | 261213 | v26.12.2 | https://github.com/grodansparadis/vscpl1drv-virtualcan/releases/tag/v26.12.2 |
+| vscpl1drv-logger | 261213 | v26.12.0 | https://github.com/grodansparadis/vscpl1drv-logger/releases/tag/v26.12.0 |
+| vscpl1drv-socketcan | 261213 | v26.12.0 | https://github.com/grodansparadis/vscpl1drv-socketcan/releases/tag/v26.12.0 |
 | vscpl1drv-can4vscp | 261210 | v26.12.37 | https://github.com/grodansparadis/vscpl1drv-can4vscp/releases/tag/v26.12.37 |
 | can4vscp-frankfurt-rs232 | 261210 | v1.2.1 | https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases/tag/v1.2.1 |
 | vscpl1drv-can4vscp | 261209 | v26.12.11 | https://github.com/grodansparadis/vscpl1drv-can4vscp/releases/tag/v26.12.11 |
