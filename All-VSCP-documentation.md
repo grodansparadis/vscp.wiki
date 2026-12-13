@@ -66,10 +66,10 @@
       
 | Driver (repository) | Documentation link | Description |
 | ------ | ------------------ | ----------- |
-| [vscpl1drv-socketcan](https://github.com/grodansparadis/vscpl1drv-socketcan) | | Socketcan interface |
-| [vscpl1drv-can232](https://github.com/grodansparadis/vscpl1drv-can232) | | CAN232 (slcan) interface |
-| [vscpl1drv-logger](https://github.com/grodansparadis/vscpl1drv-logger) | | Logging |
-| [vscpl1drv-can4vscp](https://github.com/grodansparadis/vscpl1drv-can4vscp) | | CAN4VSCP interface |
+| [vscpl1drv-socketcan](https://github.com/grodansparadis/vscpl1drv-socketcan) | [docs](https://grodansparadis.github.io/vscpl1drv-socketcan) | Linux SocketCAN interfaces |
+| [vscpl1drv-can232](https://github.com/grodansparadis/vscpl1drv-can232) | [docs](https://grodansparadis.github.io/vscpl1drv-can232) | Lawicel CAN232 and other slcan serial adapters |
+| [vscpl1drv-logger](https://github.com/grodansparadis/vscpl1drv-logger) | [docs](https://grodansparadis.github.io/vscpl1drv-logger) | Logs the frames sent to it to a file |
+| [vscpl1drv-can4vscp](https://github.com/grodansparadis/vscpl1drv-can4vscp) | [docs](https://grodansparadis.github.io/vscpl1drv-can4vscp) | CAN4VSCP serial devices (Frankfurt RS-232 and others) |
 | [vscpl1drv-peak](https://github.com/grodansparadis/vscpl1drv-peak) | [docs](https://grodansparadis.github.io/vscpl1drv-peak) | PEAK-System CAN interfaces (PCAN-Basic), CAN FD. Windows, Linux, macOS |
 | [vscpl1drv-vector](https://github.com/grodansparadis/vscpl1drv-vector) | [docs](https://grodansparadis.github.io/vscpl1drv-vector) | Vector Informatik CAN interfaces (XL Driver Library), CAN FD. Windows |
 | [vscpl1drv-systeccan](https://github.com/grodansparadis/vscpl1drv-systeccan) | [docs](https://grodansparadis.github.io/vscpl1drv-systeccan) | SYS TEC USB-CANmodul interfaces. Windows |
@@ -77,16 +77,16 @@
 | [vscpl1drv-virtualcan](https://github.com/grodansparadis/vscpl1drv-virtualcan) | [docs](https://grodansparadis.github.io/vscpl1drv-virtualcan) | The Qt virtual CAN bus (shared with Qt CAN bus programs), CAN FD. Windows, Linux, macOS |
 | [vscpl1drv-template](https://github.com/grodansparadis/vscpl1drv-template) | [docs](https://grodansparadis.github.io/vscpl1drv-template) | Template for new Level I drivers (a loopback driver) |
 | [vscpl1drv-xap](https://github.com/grodansparadis/vscpl1drv-xap) | | XAP support (deprecated) |
-| [vscpl1drv-zanthic](https://github.com/grodansparadis/vscpl1drv-zanthic) | | Zanthic CAN adapter interface |
+| [vscpl1drv-zanthic](https://github.com/grodansparadis/vscpl1drv-zanthic) | [docs](https://grodansparadis.github.io/vscpl1drv-zanthic) | Zanthic CAN-4-USB adapter interface |
 | [vscpl1drv-vectorxl](https://github.com/grodansparadis/vscpl1drv-vectorxl) | | Vector XL CAN adapter interface (archived, use vscpl1drv-vector) |
-| [vscpl1drv-usb2can](https://github.com/grodansparadis/vscpl1drv-usb2can) | | USB2CAN adapter interface |
+| [vscpl1drv-usb2can](https://github.com/grodansparadis/vscpl1drv-usb2can) | [docs](https://grodansparadis.github.io/vscpl1drv-usb2can) | 8devices USB2CAN adapter interface |
 | [vscpl1drv-tellstick](https://github.com/grodansparadis/vscpl1drv-tellstick) | | Tellstick API interface (deprecated) |
-| [vscpl1drv-syslog](https://github.com/grodansparadis/vscpl1drv-syslog) | | Syslog interface |
+| [vscpl1drv-syslog](https://github.com/grodansparadis/vscpl1drv-syslog) | [docs](https://grodansparadis.github.io/vscpl1drv-syslog) | Turns syslog messages (isdn4linux calls) into VSCP events |
 | [vscpl1drv-serial](https://github.com/grodansparadis/vscpl1drv-serial) | | General serial line interface |
 | [vscpl1drv-rs485](https://github.com/grodansparadis/vscpl1drv-rs485) | [docs](https://grodansparadis.github.io/vscpl1drv-rs485) | RS-485 master bus driver |
-| [vscpl1drv-proximity](https://github.com/grodansparadis/vscpl1drv-proximity) | | Proximity |
+| [vscpl1drv-proximity](https://github.com/grodansparadis/vscpl1drv-proximity) | [docs](https://grodansparadis.github.io/vscpl1drv-proximity) | Bluetooth proximity (unfinished experiment, not a working driver) |
 | [vscpl1drv-lincan](https://github.com/grodansparadis/vscpl1drv-lincan) | | Lincan adapter support |
-| [vscpl1drv-ixxatvc2](https://github.com/grodansparadis/vscpl1drv-ixxatvc2) | | IXXAT VC2 CAN adapter support |
+| [vscpl1drv-ixxatvc2](https://github.com/grodansparadis/vscpl1drv-ixxatvc2) | [docs](https://grodansparadis.github.io/vscpl1drv-ixxatvc2) | IXXAT CAN adapters through the IXXAT VCI 2 driver |
 | [vscpl1drv-css](https://github.com/grodansparadis/vscpl1drv-css) | | CCS CAN adapter support |
 | [vscpl1drv-apox](https://github.com/grodansparadis/vscpl1drv-apox) | | Apox CAN adapter support |
 | [vscpl1drv-lirc](https://github.com/grodansparadis/vscpl1drv-lirc) | | Lirc support |
