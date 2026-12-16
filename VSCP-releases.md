@@ -4,6 +4,11 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-wire1 | 261216 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-wire1/releases/tag/v2026.12.3-alpha |
+| vscpl2drv-rpilcd | 261216 | v2026.12.6-alpha | https://github.com/grodansparadis/vscpl2drv-rpilcd/releases/tag/v2026.12.6-alpha |
+| vscpl2drv-rpigpio | 261216 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-rpigpio/releases/tag/v2026.12.5-alpha |
+| vscpl2drv-rpimax6675 | 261216 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-rpimax6675/releases/tag/v2026.12.5-alpha |
+| vscpl2drv-parallel | 261216 | v2026.12.9 | https://github.com/grodansparadis/vscpl2drv-parallel/releases/tag/v2026.12.9 |
 | vscpl2drv-rpilcd | 261216 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpilcd/releases/tag/v2026.12.3-alpha |
 | vscpl2drv-rpigpio | 261216 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpigpio/releases/tag/v2026.12.3-alpha |
 | vscpl2drv-rpimax6675 | 261216 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpimax6675/releases/tag/v2026.12.3-alpha |
