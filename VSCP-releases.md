@@ -5,7 +5,7 @@
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
 | vscp-tcpip-daemon | 261217 | v26.12.169 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.169 |
-| vscp-mqtt-daemon | 261217 | v26.12.124 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.124 |
+| vscp-mqtt-daemon | 261217 | v26.12.126 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.126 |
 | vscpl1drv-can4vscp | 261217 | v26.12.45 | https://github.com/grodansparadis/vscpl1drv-can4vscp/releases/tag/v26.12.45 |
 | vscpl1drv-can232 | 261217 | v1.1.3 | https://github.com/grodansparadis/vscpl1drv-can232/releases/tag/v1.1.3 |
 | vscp-tcpip-daemon | 261217 | v26.12.164 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.164 |
