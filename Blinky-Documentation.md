@@ -8,6 +8,8 @@ All the information given here in the full documentation is also available in th
 
 Every device can be seen as a black box. When you get the black box in your hands you know nothing about its functionality. Normally you need a manual to get this information. When using VSCP all the information you need to find at this stage is what communication method the device uses. 
 
+No hardware? The [VSCP Simulator](https://github.com/grodansparadis/vscp-simulator) runs a Blinky node as described here (`vscpsim -m blinky`), see [[Blinky]].
+
 ## MDF
   - The MDF is available [here](https://eurosource.se/blinky0.json) in JSON format and [here](https://eurosource.se/blinky0.xml) on XML format. 
   - The MDF is loaded automatically if you use the configuration functionality of [VSCP Works](https://github.com/grodansparadis/vscp-works-qt)
