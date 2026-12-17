@@ -4,6 +4,8 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-tcpip-daemon | 261217 | v26.12.154 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.154 |
+| vscp-tcpip-daemon | 261217 | v26.12.152 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.152 |
 | vscpl2drv-dm | 261216 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-dm/releases/tag/v2026.12.5-alpha |
 | vscpl2drv-automation | 261216 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-automation/releases/tag/v2026.12.5-alpha |
 | vscpl2drv-automation | 261216 | v2026.12.3 | https://github.com/grodansparadis/vscpl2drv-automation/releases/tag/v2026.12.3 |
