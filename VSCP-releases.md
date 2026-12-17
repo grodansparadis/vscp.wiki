@@ -4,6 +4,7 @@
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-nordpool | 261217 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-nordpool/releases/tag/v26.12.2 |
 | vscpl2drv-energy-p1 | 261217 | v26.12.11 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.11 |
 | vscpl2drv-energy-p1 | 261217 | v26.12.9 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.9 |
 | vscpl2drv-energy-p1 | 261217 | v26.12.5 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.5 |
