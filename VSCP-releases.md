@@ -96,6 +96,7 @@
 | can4vscp-beijing | 261215 | v1.2.1 | https://github.com/grodansparadis/can4vscp-beijing/releases/tag/v1.2.1 |
 | can4vscp-accra | 261215 | v1.0.5 | https://github.com/grodansparadis/can4vscp-accra/releases/tag/v1.0.5 |
 | arduino-vscptcpclient | 261215 | v1.1.2 | https://github.com/grodansparadis/arduino-vscptcpclient/releases/tag/v1.1.2 |
+| vscp-smart-han-port-interface | 261217 | v0.0.2 | https://github.com/grodansparadis/vscp-smart-han-port-interface/releases/tag/v0.0.2 |
 | vscp-smart-han-port-interface | 261215 | v0.0.1 | https://github.com/grodansparadis/vscp-smart-han-port-interface/releases/tag/v0.0.1 |
 | vscp-firmware | 261215 | v26.12.6 | https://github.com/grodansparadis/vscp-firmware/releases/tag/v26.12.6 |
 | vscp-works-qt | 261213 | v26.12.8 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.8 |
