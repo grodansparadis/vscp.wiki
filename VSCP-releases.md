@@ -8,6 +8,7 @@
 | vscpl2drv-energy-p1 | 261217 | v26.12.5 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.5 |
 | vscp-mqtt-daemon | 261217 | v26.12.128 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.128 |
 | vscp-tcpip-daemon | 261217 | v26.12.171 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.171 |
+| vscpl2drv-mqtt | 261217 | v26.12.3 (alpha) | https://github.com/grodansparadis/vscpl2drv-mqtt/releases/tag/v26.12.3 |
 | vscpl2drv-mqtt | 261217 | v26.12.1 (alpha) | https://github.com/grodansparadis/vscpl2drv-mqtt/releases/tag/v26.12.1 |
 | vscp-tcpip-daemon | 261217 | v26.12.169 | https://github.com/grodansparadis/vscp-tcpip-daemon/releases/tag/v26.12.169 |
 | vscp-mqtt-daemon | 261217 | v26.12.126 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.126 |
