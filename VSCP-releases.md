@@ -6,6 +6,11 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-classes | 261218 | v20261218170655597183 | https://github.com/grodansparadis/vscp-classes/releases/tag/v20261218170655597183 |
+| pyvscptypes | 261218 | v0.0.12 | https://github.com/grodansparadis/pyvscptypes/releases/tag/v0.0.12 |
+| pyvscpclasses | 261218 | v0.0.13 | https://github.com/grodansparadis/pyvscpclasses/releases/tag/v0.0.13 |
+| node-vscp-type | 261218 | v1.0.24 | https://www.npmjs.com/package/node-vscp-type/v/1.0.24 |
+| node-vscp-class | 261218 | v1.0.25 | https://www.npmjs.com/package/node-vscp-class/v/1.0.25 |
 | vscpl2drv-btdetect | 261217 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-btdetect/releases/tag/v26.12.2 |
 | vscpl2drv-nordpool | 261217 | v26.12.2 | https://github.com/grodansparadis/vscpl2drv-nordpool/releases/tag/v26.12.2 |
 | vscpl2drv-energy-p1 | 261217 | v26.12.11 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.11 |
