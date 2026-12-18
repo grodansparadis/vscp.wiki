@@ -6,6 +6,7 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-works-qt | 261218 | v26.12.19 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.19 |
 | vscp-classes | 261218 | v20261218170655597183 | https://github.com/grodansparadis/vscp-classes/releases/tag/v20261218170655597183 |
 | pyvscptypes | 261218 | v0.0.12 | https://github.com/grodansparadis/pyvscptypes/releases/tag/v0.0.12 |
 | pyvscpclasses | 261218 | v0.0.13 | https://github.com/grodansparadis/pyvscpclasses/releases/tag/v0.0.13 |
