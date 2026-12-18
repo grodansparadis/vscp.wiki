@@ -1,5 +1,7 @@
 # VSCP Releases 
 
+All released Debian packages can be installed with `apt` from https://apt.vscp.org, see [[VSCP apt repository]].
+
 ## 2026
 
 | Release part | date | version | note |

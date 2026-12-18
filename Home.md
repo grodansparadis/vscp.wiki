@@ -2,6 +2,7 @@
 
  - [[All VSCP documentation]]
  - [[VSCP-releases]]
+ - [[VSCP apt repository]]
  - [[Development]]
  - [[Hardware]]
  - [[VSCP Works]]
