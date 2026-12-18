@@ -4,6 +4,10 @@
   * [VSCP Specification](https://grodansparadis.github.io/vscp-doc-spec/)
   * [CANAL - CAN Abstraction Layer](https://grodansparadis.github.io/vscp-doc-canal)
 
+# Installing VSCP software
+
+  * [VSCP apt repository](https://github.com/grodansparadis/vscp/wiki/VSCP-apt-repository): all released VSCP Debian packages for Debian, Raspberry Pi OS and Ubuntu, from https://apt.vscp.org ([manual](https://grodansparadis.github.io/vscp-apt-repo/))
+
 # Software
 
   * [VSCP works+](https://grodansparadis.github.io/vscp-works-qt/#/)
