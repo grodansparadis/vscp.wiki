@@ -6,6 +6,8 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-rpi-veml7700 | 261219 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-veml7700/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bh1750 | 261219 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bh1750/releases/tag/v2026.12.2-alpha |
 | vscp-mqtt-daemon | 261218 | v26.12.141 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.141 |
 | vscp-works-qt | 261218 | v26.12.19 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.19 |
 | vscp-classes | 261218 | v20261218170655597183 | https://github.com/grodansparadis/vscp-classes/releases/tag/v20261218170655597183 |
