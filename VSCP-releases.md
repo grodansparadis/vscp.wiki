@@ -6,6 +6,7 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-rpi-bh1750 | 261222 | v2026.12.4-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bh1750/releases/tag/v2026.12.4-alpha |
 | vscpl2drv-rpi-bhi | 261222 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bhi/releases/tag/v2026.12.3-alpha |
 | vscpl2drv-rpi-bno055 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bno055/releases/tag/v2026.12.2-alpha |
 | vscpl2drv-rpi-bmi08x | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmi08x/releases/tag/v2026.12.2-alpha |
