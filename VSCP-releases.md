@@ -6,6 +6,18 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscpl2drv-rpi-bhi | 261222 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bhi/releases/tag/v2026.12.3-alpha |
+| vscpl2drv-rpi-bno055 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bno055/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bmi08x | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmi08x/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bmi323 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmi323/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bmi270 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmi270/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bmi160 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmi160/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bme280 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bme280/releases/tag/v2026.12.2-alpha |
+| vscpl2drv-rpi-bmm | 261222 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmm/releases/tag/v2026.12.3-alpha |
+| vscpl2drv-rpi-bma | 261222 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bma/releases/tag/v2026.12.3-alpha |
+| vscpl2drv-rpi-bmp5 | 261222 | v2026.12.4-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bmp5/releases/tag/v2026.12.4-alpha |
+| vscpl2drv-rpi-bme688 | 261222 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bme688/releases/tag/v2026.12.5-alpha |
+| vscpl2drv-rpi-bme680 | 261222 | v2026.12.4-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bme680/releases/tag/v2026.12.4-alpha |
 | vscpl2drv-rpi-veml7700 | 261219 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-veml7700/releases/tag/v2026.12.2-alpha |
 | vscpl2drv-rpi-bh1750 | 261219 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bh1750/releases/tag/v2026.12.2-alpha |
 | vscp-mqtt-daemon | 261218 | v26.12.141 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.141 |
