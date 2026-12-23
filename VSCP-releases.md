@@ -6,6 +6,21 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-mqtt-daemon | 261223 | v26.12.145 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.145 |
+| vscpl2drv-websocksrv | 261223 | v2026.12.14 | https://github.com/grodansparadis/vscpl2drv-websocksrv/releases/tag/v2026.12.14 |
+| vscpl2drv-websrv | 261223 | v15.1.1 | https://github.com/grodansparadis/vscpl2drv-websrv/releases/tag/v15.1.1 |
+| vscpl2drv-wire1 | 261223 | v2026.12.5-alpha | https://github.com/grodansparadis/vscpl2drv-wire1/releases/tag/v2026.12.5-alpha |
+| vscpl2drv-logger | 261223 | v15.2.2 | https://github.com/grodansparadis/vscpl2drv-logger/releases/tag/v15.2.2 |
+| vscpl2drv-tcpiplink | 261223 | v15.1.1 | https://github.com/grodansparadis/vscpl2drv-tcpiplink/releases/tag/v15.1.1 |
+| vscpl2drv-socketcan | 261223 | v2026.12.3 | https://github.com/grodansparadis/vscpl2drv-socketcan/releases/tag/v2026.12.3 |
+| vscpl2drv-energy-p1 | 261223 | v26.12.14 | https://github.com/grodansparadis/vscpl2drv-energy-p1/releases/tag/v26.12.14 |
+| vscpl2drv-rs485 | 261223 | v2026.12.8 | https://github.com/grodansparadis/vscpl2drv-rs485/releases/tag/v2026.12.8 |
+| vscpl2drv-parallel | 261223 | v2026.12.11 | https://github.com/grodansparadis/vscpl2drv-parallel/releases/tag/v2026.12.11 |
+| vscpl2drv-template | 261223 | v2026.12.9 | https://github.com/grodansparadis/vscpl2drv-template/releases/tag/v2026.12.9 |
+| vscpl2drv-rpi-veml7700 | 261223 | v2026.12.4-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-veml7700/releases/tag/v2026.12.4-alpha |
+| vscpl2drv-rpimax6675 | 261223 | v2026.12.7-alpha | https://github.com/grodansparadis/vscpl2drv-rpimax6675/releases/tag/v2026.12.7-alpha |
+| vscpl2drv-rpilcd | 261223 | v2026.12.8-alpha | https://github.com/grodansparadis/vscpl2drv-rpilcd/releases/tag/v2026.12.8-alpha |
+| vscpl2drv-rpigpio | 261223 | v2026.12.7-alpha | https://github.com/grodansparadis/vscpl2drv-rpigpio/releases/tag/v2026.12.7-alpha |
 | vscpl2drv-rpi-bh1750 | 261222 | v2026.12.4-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bh1750/releases/tag/v2026.12.4-alpha |
 | vscpl2drv-rpi-bhi | 261222 | v2026.12.3-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bhi/releases/tag/v2026.12.3-alpha |
 | vscpl2drv-rpi-bno055 | 261222 | v2026.12.2-alpha | https://github.com/grodansparadis/vscpl2drv-rpi-bno055/releases/tag/v2026.12.2-alpha |
