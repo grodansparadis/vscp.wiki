@@ -6,6 +6,7 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-works-qt | 261223 | v26.12.22 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.22 |
 | vscp-mqtt-daemon | 261223 | v26.12.145 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.145 |
 | vscpl2drv-websocksrv | 261223 | v2026.12.14 | https://github.com/grodansparadis/vscpl2drv-websocksrv/releases/tag/v2026.12.14 |
 | vscpl2drv-websrv | 261223 | v15.1.1 | https://github.com/grodansparadis/vscpl2drv-websrv/releases/tag/v15.1.1 |
