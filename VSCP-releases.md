@@ -6,6 +6,7 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-works-qt | 261224 | v26.12.31 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.31 |
 | vscp-works-qt | 261224 | v26.12.27 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.27 |
 | vscp-works-qt | 261224 | v26.12.25 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.25 |
 | vscp-works-qt | 261223 | v26.12.22 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.22 |
