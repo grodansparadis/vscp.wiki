@@ -6,6 +6,7 @@ All released Debian packages can be installed with `apt` from https://apt.vscp.o
 
 | Release part | date | version | note |
 | ------------ | ---- |------- | ---- |
+| vscp-mqtt-daemon | 261226 | v26.12.159 | https://github.com/grodansparadis/vscp-mqtt-daemon/releases/tag/v26.12.159 |
 | vscp-works-qt | 261225 | v26.12.35 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.35 |
 | vscp-works-qt | 261225 | v26.12.33 | https://github.com/grodansparadis/vscp-works-qt/releases/tag/v26.12.33 |
 | vscp-cli | 261225 | v261225 | https://github.com/grodansparadis/vscp-cli/releases/tag/v261225 |
